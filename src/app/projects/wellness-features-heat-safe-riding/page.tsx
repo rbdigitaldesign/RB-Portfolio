@@ -118,7 +118,7 @@ export default function WellnessFeaturesPage() {
       {/* At a glance */}
       <section aria-labelledby="glance-heading" className="mb-12">
         <h2 id="glance-heading" className="sr-only">At a glance</h2>
-        <p className="text-sm text-muted-foreground mb-4">Concept project. A prototype developed for a Humanitech brief from the Australian Red Cross, not shipped. TODO: confirm whether this was an Academy XI course brief and label accordingly.</p>
+        <p className="text-sm text-muted-foreground mb-4">Concept project. Academy XI student brief set by Humanitech (Australian Red Cross), not shipped. Research and testing were real, the client relationship was part of the course.</p>
         <dl className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 border-y border-border py-6 text-sm">
           <div>
             <dt className="text-muted-foreground mb-1">Outcome</dt>

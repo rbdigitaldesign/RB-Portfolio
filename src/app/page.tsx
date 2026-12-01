@@ -45,9 +45,9 @@ export default function Home() {
           <div className="mt-10 flex flex-wrap gap-6 items-center">
             <Link
               href="/projects"
-              className="inline-flex items-center gap-2 bg-white text-foreground px-6 py-3 text-sm font-medium hover:bg-white/90 transition-opacity rounded-sm"
+              className="inline-flex items-center gap-2 bg-white text-neutral-900 px-6 py-3 text-sm font-medium hover:bg-neutral-100 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black/40"
             >
-              View selected work <ArrowRight size={15} />
+              View selected work <ArrowRight size={15} aria-hidden="true" />
             </Link>
             <div className="flex flex-wrap gap-x-5 gap-y-1 text-base font-medium text-white/90" style={{ textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
               <span>15+ years across tech, UX and learning</span>
