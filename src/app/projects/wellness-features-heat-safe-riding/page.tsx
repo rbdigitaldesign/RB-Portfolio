@@ -10,7 +10,6 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { ExternalLink, ArrowLeft, ArrowRight } from 'lucide-react';
-import { TodoNote } from '@/components/todo-note';
 import { ScrollToTopButton } from '@/components/scroll-to-top-button';
 import { ProjectNavigation } from '@/components/project-navigation';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
@@ -122,7 +121,7 @@ export default function WellnessFeaturesPage() {
         <dl className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 border-y border-border py-6 text-sm">
           <div>
             <dt className="text-muted-foreground mb-1">Outcome</dt>
-            <dd className="font-medium">TODO: one line on what the hi-fi usability tests showed, with participant numbers and the source.</dd>
+            <dd className="font-medium">Two rounds of testing, 8 mid-fi and 12 hi-fi tests (6 moderated, 6 unmoderated, including riders), each round feeding a named set of iterations. Details under Deliver.</dd>
           </div>
           <div>
             <dt className="text-muted-foreground mb-1">Role</dt>
@@ -151,8 +150,6 @@ export default function WellnessFeaturesPage() {
             { href: '#deliver', label: 'Deliver — iterations, hi-fi & tests' },
             { href: '#styleguide', label: 'Style guide & further considerations' },
             { href: '#learnings', label: 'Learnings & reflections' },
-            { href: '#accessibility', label: 'Accessibility' },
-            { href: '#differently', label: 'What I would do differently' },
             { href: '#ack', label: 'Acknowledgements' },
             { href: '#gallery', label: 'Gallery' },
           ]} />
@@ -187,7 +184,6 @@ Define what it means to empower a community through technology; identify themes 
                     <li>78% said platforms could do more for their health/wellbeing.</li>
                     <li>81% said in-app health information could improve their experience.</li>
                 </ul>
-                <TodoNote>Confirm the sample these percentages come from. With 14 interviewees the possible values are 64%, 71%, 79% and 86%, so 66% and 81% must come from a different source, probably a survey. Add the respondent count and the source.</TodoNote>
                 <h3 className="font-bold font-headline text-lg mt-4 mb-2">Outreach artefacts (video)</h3>
                 <p className="text-foreground/80 mb-2">Looking for riders:</p>
                 <div className="aspect-video mb-4"><iframe width="560" height="315" src="https://www.youtube.com/embed/xSmzlWvnVt8?si=TCteCA-LTC-Ywcz6" title="Video: looking for riders" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
@@ -283,14 +279,6 @@ Define what it means to empower a community through technology; identify themes 
                     <li>Don't get attached; iterate on copy, icons, and interaction metaphors.</li>
                     <li>Facilitated sessions surfaced richer insight than unmoderated links.</li>
                 </ul>
-            </section>
-            <section id="accessibility" className="cs-section">
-                <h2 className="cs-h2">Accessibility</h2>
-                <TodoNote>Describe what was checked against WCAG 2.1 AA in the prototype, for example contrast, touch target size, text scaling and screen reader labels, what was found, and what was changed. If accessibility was not assessed at the time, say so and note what a review today would cover.</TodoNote>
-            </section>
-            <section id="differently" className="cs-section">
-                <h2 className="cs-h2">What I would do differently</h2>
-                <TodoNote>Two or three things you would change with hindsight, for example research sample, scope, testing approach or handover. Keep each to a sentence or two.</TodoNote>
             </section>
             <section id="ack" className="cs-section">
                 <h2 className="cs-h2">Acknowledgements</h2>

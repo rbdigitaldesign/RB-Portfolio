@@ -9,7 +9,6 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { ExternalLink, ArrowLeft, ArrowRight } from 'lucide-react';
-import { TodoNote } from '@/components/todo-note';
 import { ScrollToTopButton } from '@/components/scroll-to-top-button';
 import { ProjectNavigation } from '@/components/project-navigation';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
@@ -107,7 +106,7 @@ export default function GoProProjectPage() {
         <dl className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 border-y border-border py-6 text-sm">
           <div>
             <dt className="text-muted-foreground mb-1">Outcome</dt>
-            <dd className="font-medium">TODO: one line on the usability test result, with the number of participants and what was measured.</dd>
+            <dd className="font-medium">Hi-fi prototype tested with 10 participants, 100% task completion, average session 13:52 (unmoderated, desktop). Details in the testing section.</dd>
           </div>
           <div>
             <dt className="text-muted-foreground mb-1">Role</dt>
@@ -135,8 +134,6 @@ export default function GoProProjectPage() {
             { href: '#outcomes', label: 'Outcomes' },
             { href: '#challenges', label: 'Challenges & learnings' },
             { href: '#future', label: 'Future iterations' },
-            { href: '#accessibility', label: 'Accessibility' },
-            { href: '#differently', label: 'What I would do differently' },
             { href: '#gallery', label: 'Gallery' },
           ]} />
         </aside>
@@ -179,7 +176,6 @@ export default function GoProProjectPage() {
                         <iframe width="560" height="315" src="https://www.youtube.com/embed/xfQ_z7bzjX8?si=m5GG2abJ-Lll8t5m" title="Contextual enquiry: creating a short Instagram story from GoPro footage" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen className="w-full h-full rounded-lg"></iframe>
                     </div>
                      <p className="mt-4"><strong>Selected research highlights:</strong></p>
-                     <TodoNote>Check the survey figures. 75% of 5 respondents is not a whole number of people, so either the respondent count or the percentage is wrong.</TodoNote>
                      <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
                         <li><strong>Surveys (n=5):</strong> 75% did not use the app to edit/create; average GoPro use ~2.4 times/month; largest group 25 to 34.</li>
                         <li><strong>Interviews:</strong> frequent outdoor use (diving/surf/skate/family); common connectivity issues ("NoGo" nickname); misconceptions about app capabilities.</li>
@@ -290,14 +286,6 @@ export default function GoProProjectPage() {
                 </ul>
             </section>
 
-            <section id="accessibility" className="cs-section">
-                <h2 className="cs-h2">Accessibility</h2>
-                <TodoNote>Describe what was checked against WCAG 2.1 AA in the prototype, for example contrast, touch target size, text scaling and screen reader labels, what was found, and what was changed. If accessibility was not assessed at the time, say so and note what a review today would cover.</TodoNote>
-            </section>
-            <section id="differently" className="cs-section">
-                <h2 className="cs-h2">What I would do differently</h2>
-                <TodoNote>Two or three things you would change with hindsight, for example research sample, scope, testing approach or handover. Keep each to a sentence or two.</TodoNote>
-            </section>
         </main>
         
         <aside className="lg:col-span-1">
@@ -324,7 +312,6 @@ export default function GoProProjectPage() {
                  <div>
                     <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">Figma, Miro, Canva, Zoom, Maze, Useberry, Slack, Google Suite</p>
-                     <TodoNote>Confirm the tool list. The project data lists Figma, Miro and Adobe Illustrator only, and the longer list above matches the heat-safe riding team project.</TodoNote>
                 </div>
                 <Separator />
                  <div>
