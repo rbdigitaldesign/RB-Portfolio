@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { ExternalLink, ArrowLeft, ArrowRight } from 'lucide-react';
+import { TodoNote } from '@/components/todo-note';
 import { ScrollToTopButton } from '@/components/scroll-to-top-button';
 import { ProjectNavigation } from '@/components/project-navigation';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
@@ -160,6 +161,7 @@ Define what it means to empower a community through technology; identify themes 
                     <li>78% said platforms could do more for their health/wellbeing.</li>
                     <li>81% said in-app health information could improve their experience.</li>
                 </ul>
+                <TodoNote>Confirm the sample these percentages come from. With 14 interviewees the possible values are 64%, 71%, 79% and 86%, so 66% and 81% must come from a different source, probably a survey. Add the respondent count and the source.</TodoNote>
                 <h4 className="font-bold font-headline text-lg mt-4 mb-2">Outreach artefacts (video)</h4>
                 <p className="text-foreground/80 mb-2">Looking for riders:</p>
                 <div className="aspect-video mb-4"><iframe width="560" height="315" src="https://www.youtube.com/embed/xSmzlWvnVt8?si=TCteCA-LTC-Ywcz6" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>

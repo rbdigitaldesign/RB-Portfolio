@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { ExternalLink, ArrowLeft, ArrowRight } from 'lucide-react';
+import { TodoNote } from '@/components/todo-note';
 import { ScrollToTopButton } from '@/components/scroll-to-top-button';
 import { ProjectNavigation } from '@/components/project-navigation';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
@@ -152,8 +153,9 @@ export default function GoProProjectPage() {
                         <iframe width="560" height="315" src="https://www.youtube.com/embed/xfQ_z7bzjX8?si=m5GG2abJ-Lll8t5m" title="Contextual enquiry: creating a short Instagram story from GoPro footage" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen className="w-full h-full rounded-lg"></iframe>
                     </div>
                      <p className="mt-4"><strong>Selected research highlights:</strong></p>
+                     <TodoNote>Check the survey figures. 75% of 5 respondents is not a whole number of people, so either the respondent count or the percentage is wrong.</TodoNote>
                      <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
-                        <li><strong>Surveys (n=5):</strong> 75% did not use the app to edit/create; average GoPro use ~2.4 times/month; largest group 25–34.</li>
+                        <li><strong>Surveys (n=5):</strong> 75% did not use the app to edit/create; average GoPro use ~2.4 times/month; largest group 25 to 34.</li>
                         <li><strong>Interviews:</strong> frequent outdoor use (diving/surf/skate/family); common connectivity issues ("NoGo" nickname); misconceptions about app capabilities.</li>
                         <li><strong>Contextual task:</strong> end-to-end ~25 minutes with rising frustration—clear scope for simplification.</li>
                         <li><strong>Competitors:</strong> most free/freemium; auto-movie features present elsewhere; value in third-party cloud import, music options, video/music editors; overlap with hardware-linked apps (DJI GO 4, Dive+).</li>
@@ -282,12 +284,13 @@ export default function GoProProjectPage() {
                  <Separator />
                 <div>
                     <h4 className="font-semibold mb-1">Role</h4>
-                    <p className="text-muted-foreground">Team Leader & Client Contact; UX Researcher; UI Designer; Collaborative Presenter</p>
+                    <p className="text-muted-foreground">Solo project: UX research, wireframing, UI design, prototyping and usability testing</p>
                 </div>
                 <Separator />
                  <div>
                     <h4 className="font-semibold mb-1">Tools</h4>
                      <p className="text-muted-foreground">Figma, Miro, Canva, Zoom, Maze, Useberry, Slack, Google Suite</p>
+                     <TodoNote>Confirm the tool list. The project data lists Figma, Miro and Adobe Illustrator only, and the longer list above matches the heat-safe riding team project.</TodoNote>
                 </div>
                 <Separator />
                  <div>

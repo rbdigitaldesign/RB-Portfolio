@@ -230,49 +230,32 @@ export default function Home() {
               </Link>
             </div>
 
-            {/* Desktop list */}
-            <div className="hidden md:block divide-y divide-border">
+            {/* One list for every viewport, so assistive tech and reader mode see each post once */}
+            <ul className="divide-y divide-border list-none m-0 p-0">
               {recentPosts.map((post) => (
-                <Link
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  className="group flex items-baseline gap-10 py-7 hover:bg-muted/20 -mx-6 px-6 transition-colors"
-                >
-                  <span className="text-sm font-mono text-muted-foreground whitespace-nowrap w-10 shrink-0">
-                    {new Date(post.date).getFullYear()}
-                  </span>
-                  <div className="flex-1 min-w-0">
-                    <span className="font-headline font-semibold text-xl group-hover:text-accent transition-colors leading-snug">
-                      {post.title}
+                <li key={post.slug}>
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    className="group flex flex-col md:flex-row md:items-baseline gap-2 md:gap-10 py-6 md:py-7 hover:bg-muted/20 -mx-6 px-6 transition-colors"
+                  >
+                    <span className="text-sm font-mono text-muted-foreground whitespace-nowrap md:w-10 shrink-0">
+                      {new Date(post.date).getFullYear()}
                     </span>
-                    <p className="text-sm text-muted-foreground mt-1 line-clamp-1">{post.summary}</p>
-                  </div>
-                  <ArrowRight
-                    size={16}
-                    className="text-muted-foreground/30 group-hover:text-accent transition-colors shrink-0"
-                  />
-                </Link>
+                    <span className="flex-1 min-w-0">
+                      <span className="font-headline font-semibold text-lg md:text-xl group-hover:text-accent transition-colors leading-snug block">
+                        {post.title}
+                      </span>
+                      <span className="text-sm text-muted-foreground mt-1 block line-clamp-2 md:line-clamp-1">{post.summary}</span>
+                    </span>
+                    <ArrowRight
+                      size={16}
+                      aria-hidden="true"
+                      className="hidden md:block text-muted-foreground/30 group-hover:text-accent transition-colors shrink-0"
+                    />
+                  </Link>
+                </li>
               ))}
-            </div>
-
-            {/* Mobile horizontal scroll cards */}
-            <div className="md:hidden flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory -mx-6 px-6">
-              {recentPosts.map((post) => (
-                <Link
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  className="snap-start shrink-0 w-72 border border-border p-6 hover:border-accent/50 transition-colors rounded-sm"
-                >
-                  <span className="text-xs font-mono text-muted-foreground block mb-3">
-                    {new Date(post.date).getFullYear()}
-                  </span>
-                  <span className="font-headline font-semibold text-lg leading-snug block mb-2">
-                    {post.title}
-                  </span>
-                  <p className="text-sm text-muted-foreground line-clamp-3">{post.summary}</p>
-                </Link>
-              ))}
-            </div>
+            </ul>
           </section>
         </ScrollReveal>
       )}
