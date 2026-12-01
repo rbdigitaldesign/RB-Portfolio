@@ -177,7 +177,7 @@ export default function GoProProjectPage() {
                     </div>
                      <p className="mt-4"><strong>Selected research highlights:</strong></p>
                      <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
-                        <li><strong>Surveys (n=5):</strong> 75% did not use the app to edit/create; average GoPro use ~2.4 times/month; largest group 25 to 34.</li>
+                        <li><strong>Surveys (n=5):</strong> 4 of 5 (80%) did not use the app to edit or create; average GoPro use ~2.4 times/month; largest group 25 to 34.</li>
                         <li><strong>Interviews:</strong> frequent outdoor use (diving/surf/skate/family); common connectivity issues ("NoGo" nickname); misconceptions about app capabilities.</li>
                         <li><strong>Contextual task:</strong> end-to-end ~25 minutes with rising frustration—clear scope for simplification.</li>
                         <li><strong>Competitors:</strong> most free/freemium; auto-movie features present elsewhere; value in third-party cloud import, music options, video/music editors; overlap with hardware-linked apps (DJI GO 4, Dive+).</li>
