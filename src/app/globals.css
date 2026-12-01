@@ -17,7 +17,7 @@
     --secondary-foreground: 20  5%  7%;
     --muted:                37 20% 93%;   /* slightly lighter sand     */
     --muted-foreground:     20 10% 40%;
-    --accent:               14 55% 50%;   /* #C0593A warm terracotta   */
+    --accent:               14 55% 44%;   /* #B04A2E terracotta, 5.1:1 on background, 4.6:1 on muted */
     --accent-foreground:    60 20% 98%;
     --destructive:           0 84%  60%;
     --destructive-foreground: 0 0% 98%;
@@ -105,11 +105,12 @@
   }
   blockquote > p { margin: 0; }
   blockquote cite {
+    color: hsl(var(--muted-foreground));
     display: block;
     margin-top: 0.5rem;
     font-style: normal;
     font-size: 0.875rem;
-    opacity: 0.7;
+    opacity: 1;
   }
 }
 

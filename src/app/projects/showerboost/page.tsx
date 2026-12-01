@@ -312,7 +312,7 @@ export default function ShowerBoostPage() {
         <main className="lg:col-span-2 space-y-12">
           {/* Overview */}
           <section id="overview">
-            <h3 className="cs-h2">Project overview</h3>
+            <h2 className="cs-h2">Project overview</h2>
             <p className="text-foreground/80">{content.overview}</p>
             <div className="mt-4">
               <Button asChild>
@@ -331,7 +331,7 @@ export default function ShowerBoostPage() {
 
           {/* Ideation screenshot */}
           <section id="ideation" className="cs-section">
-            <h3 className="cs-h2">Where it started — ChatGPT ideation</h3>
+            <h2 className="cs-h2">Where it started — ChatGPT ideation</h2>
             <p className="text-foreground/80 mb-4">
               The concept began with a research conversation with ChatGPT to explore whether a
               product like this already existed in the market — and to map the problem space before
@@ -354,7 +354,7 @@ export default function ShowerBoostPage() {
 
           {/* Context */}
           <section id="context" className="cs-section">
-            <h3 className="cs-h2">Context — the problem space & audience</h3>
+            <h2 className="cs-h2">Context — the problem space & audience</h2>
             <p className="text-foreground/80">{content.context}</p>
           </section>
 
@@ -362,7 +362,7 @@ export default function ShowerBoostPage() {
 
           {/* Constraints */}
           <section id="constraints" className="cs-section">
-            <h3 className="cs-h2">Problem & constraints</h3>
+            <h2 className="cs-h2">Problem & constraints</h2>
             <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
               {content.constraints.map((c, i) => (
                 <li key={i}>{c}</li>
@@ -374,7 +374,7 @@ export default function ShowerBoostPage() {
 
           {/* Design Cycles */}
           <section id="design-cycles" className="cs-section">
-            <h3 className="cs-h2">Approach & evolution — design cycles</h3>
+            <h2 className="cs-h2">Approach & evolution — design cycles</h2>
             <p className="text-foreground/80 mb-6">
               Six iterative design cycles shaped the final prototype, each building on the last:
             </p>
@@ -385,7 +385,7 @@ export default function ShowerBoostPage() {
                     {i + 1}
                   </span>
                   <div>
-                    <h4 className="cs-h3 mb-1">{cycle.title}</h4>
+                    <h3 className="cs-h3 mb-1">{cycle.title}</h3>
                     <p className="text-foreground/80 text-sm">{cycle.desc}</p>
                   </div>
                 </li>
@@ -397,11 +397,11 @@ export default function ShowerBoostPage() {
 
           {/* Design Decisions */}
           <section id="design-decisions" className="cs-section">
-            <h3 className="cs-h2">Key design decisions</h3>
+            <h2 className="cs-h2">Key design decisions</h2>
             <div className="space-y-6">
               {content.designDecisions.map((d, i) => (
                 <div key={i} className="cs-callout">
-                  <h4 className="cs-h3 mb-1">{d.title}</h4>
+                  <h3 className="cs-h3 mb-1">{d.title}</h3>
                   <p className="text-foreground/80 text-sm">{d.desc}</p>
                 </div>
               ))}
@@ -412,7 +412,7 @@ export default function ShowerBoostPage() {
 
           {/* Tools */}
           <section id="tools" className="cs-section">
-            <h3 className="cs-h2">Tools & technology</h3>
+            <h2 className="cs-h2">Tools & technology</h2>
             <ul className="space-y-3">
               {content.tools.map((t, i) => (
                 <li key={i} className="flex gap-3 text-sm">
@@ -427,7 +427,7 @@ export default function ShowerBoostPage() {
 
           {/* Learnings */}
           <section id="learnings" className="cs-section">
-            <h3 className="cs-h2">What I learned</h3>
+            <h2 className="cs-h2">What I learned</h2>
             <ul className="list-disc list-outside space-y-3 pl-5 text-foreground/80">
               {content.learnings.map((l, i) => (
                 <li key={i}>{l}</li>
@@ -439,7 +439,7 @@ export default function ShowerBoostPage() {
 
           {/* Next Steps */}
           <section id="next-steps" className="cs-section">
-            <h3 className="cs-h2">Next steps</h3>
+            <h2 className="cs-h2">Next steps</h2>
             <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
               {content.nextSteps.map((s, i) => (
                 <li key={i}>{s}</li>
@@ -451,7 +451,7 @@ export default function ShowerBoostPage() {
 
           {/* AI Disclosure */}
           <section id="ai-disclosure" className="cs-section">
-            <h3 className="cs-h2">Disclosure on AI use</h3>
+            <h2 className="cs-h2">Disclosure on AI use</h2>
             <div className="cs-callout">
               <p className="text-foreground/80 text-sm italic">{content.aiDisclosure}</p>
             </div>
@@ -466,41 +466,41 @@ export default function ShowerBoostPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
               <div>
-                <h4 className="font-semibold mb-1">Type</h4>
+                <h3 className="font-semibold mb-1">Type</h3>
                 <p className="text-muted-foreground">AI-assisted product concept prototype</p>
               </div>
               <Separator />
               <div>
-                <h4 className="font-semibold mb-1">Year</h4>
+                <h3 className="font-semibold mb-1">Year</h3>
                 <p className="text-muted-foreground">2025</p>
               </div>
               <Separator />
               <div>
-                <h4 className="font-semibold mb-1">Timeline</h4>
+                <h3 className="font-semibold mb-1">Timeline</h3>
                 <p className="text-muted-foreground">Idea to prototype in ~1 day</p>
               </div>
               <Separator />
               <div>
-                <h4 className="font-semibold mb-1">Role</h4>
+                <h3 className="font-semibold mb-1">Role</h3>
                 <p className="text-muted-foreground">
                   Concept Designer & AI Prompt Engineer
                 </p>
               </div>
               <Separator />
               <div>
-                <h4 className="font-semibold mb-1">Stack</h4>
+                <h3 className="font-semibold mb-1">Stack</h3>
                 <p className="text-muted-foreground">
                   React · TypeScript · Tailwind · Framer Motion · Shadcn/UI
                 </p>
               </div>
               <Separator />
               <div>
-                <h4 className="font-semibold mb-1">AI tools</h4>
+                <h3 className="font-semibold mb-1">AI tools</h3>
                 <p className="text-muted-foreground">Lovable · ChatGPT</p>
               </div>
               <Separator />
               <div>
-                <h4 className="font-semibold mb-1">Status</h4>
+                <h3 className="font-semibold mb-1">Status</h3>
                 <p className="text-muted-foreground">
                   Live prototype — concept/validation phase
                 </p>

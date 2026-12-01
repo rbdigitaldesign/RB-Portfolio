@@ -145,21 +145,21 @@ export default function WellnessProjectPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="brief">
-                <h3 className="cs-h2">Project brief</h3>
+                <h2 className="cs-h2">Project brief</h2>
                 <p className="text-foreground/80">{projectContent.brief}</p>
             </section>
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">The problem</h3>
+                <h2 className="cs-h2">The problem</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.problem.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="opportunity" className="cs-section">
-                <h3 className="cs-h2">The opportunity</h3>
+                <h2 className="cs-h2">The opportunity</h2>
                 <div className="cs-callout"><p className="text-foreground/80">{projectContent.opportunity}</p></div>
             </section>
             <section id="solution" className="cs-section">
-                <h3 className="cs-h2">The solution</h3>
+                <h2 className="cs-h2">The solution</h2>
                 <ol className="list-decimal list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.solution.map((item, i) => 
                      <li key={i} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
@@ -168,24 +168,24 @@ export default function WellnessProjectPage() {
                 <p className="mt-4 text-sm text-muted-foreground">{projectContent.solutionNote}</p>
             </section>
             <section id="approach" className="cs-section">
-                <h3 className="cs-h2">Design approach</h3>
+                <h2 className="cs-h2">Design approach</h2>
                 <div className="space-y-4">
                     <div>
-                        <h4 className="cs-h3">Research</h4>
+                        <h3 className="cs-h3">Research</h3>
                         <p className="text-foreground/80" dangerouslySetInnerHTML={{ __html: projectContent.approach.research.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
                     </div>
                     <div>
-                        <h4 className="cs-h3">Synthesis</h4>
+                        <h3 className="cs-h3">Synthesis</h3>
                         <p className="text-foreground/80">{projectContent.approach.synthesis}</p>
                     </div>
                     <div>
-                        <h4 className="cs-h3">Prototyping & tests</h4>
+                        <h3 className="cs-h3">Prototyping & tests</h3>
                         <p className="text-foreground/80">{projectContent.approach.prototyping}</p>
                     </div>
                 </div>
             </section>
             <section id="outcomes" className="cs-section">
-                <h3 className="cs-h2">Outcomes & insight</h3>
+                <h2 className="cs-h2">Outcomes & insight</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.outcomes.map((item, i) => 
                         <li key={i} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
@@ -193,7 +193,7 @@ export default function WellnessProjectPage() {
                 </ul>
             </section>
             <section id="reflection" className="cs-section">
-                <h3 className="cs-h2">Reflection & next steps</h3>
+                <h2 className="cs-h2">Reflection & next steps</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li><strong className="font-semibold">What worked:</strong> {projectContent.reflection.worked}</li>
                     <li><strong className="font-semibold">Challenges:</strong> {projectContent.reflection.challenges}</li>
@@ -201,7 +201,7 @@ export default function WellnessProjectPage() {
                 </ul>
             </section>
             <section id="prototype" className="cs-section">
-                 <h3 className="cs-h2">Interactive prototype</h3>
+                 <h2 className="cs-h2">Interactive prototype</h2>
                  <p className="text-foreground/80 mb-4">Try the mid-fi/hi-fi flows.</p>
                  <div className="flex flex-wrap gap-4 items-center">
                     <Button asChild>
@@ -230,37 +230,37 @@ export default function WellnessProjectPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Client/Brief</h4>
+                    <h3 className="font-semibold mb-1">Client/Brief</h3>
                     <p className="text-muted-foreground">Humanitech (Australian Red Cross) — Climate Change & Urban Heat</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Team</h4>
+                    <h3 className="font-semibold mb-1">Team</h3>
                     <p className="text-muted-foreground">Rich Bartlett (Team Lead), Osama Mah, Ash Cheuk</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">Team Leader/Client Contact, UX Researcher, UI Designer, Collaborative Presenter</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">Figma, Miro, Canva, Useberry, Zoom, Trello, Slack, Google Suite</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                      <p className="text-muted-foreground">6 weeks (Discover/Define/Develop/Deliver — ~1.5 weeks each)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Audience</h4>
+                    <h3 className="font-semibold mb-1">Audience</h3>
                      <p className="text-muted-foreground">Delivery riders (Uber Eats, Deliveroo) in hot urban environments</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Research Sample</h4>
+                    <h3 className="font-semibold mb-1">Research Sample</h3>
                      <p className="text-muted-foreground">14 rider interviews across Perth, Adelaide, Hong Kong</p>
                 </div>
             </CardContent>
@@ -309,7 +309,7 @@ export default function WellnessProjectPage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Bring wellness into platforms riders already use</h3>
+        <h2 className="cs-h2">Bring wellness into platforms riders already use</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">Interested in the cross-sector model (platforms + retailers + charities)? I can walk through research artefacts and testing in detail.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

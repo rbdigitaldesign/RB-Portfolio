@@ -98,9 +98,9 @@ export default function CommunicationStylesQuizPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               Communication Styles Quiz
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               A static PDF activity was transformed into an accessible, embeddable web quiz for the Create. Connect. Communicate. course. Built in collaboration with Media, the tool adds clear micro-interactions, printable results, and a streamlined single-choice flow that works standalone or inside Canvas.
             </p>
@@ -125,59 +125,59 @@ export default function CommunicationStylesQuizPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="objective">
-                <h3 className="cs-h2">Objective</h3>
+                <h2 className="cs-h2">Objective</h2>
                 <p className="text-foreground/80">{projectContent.objective}</p>
             </section>
             
             <section id="collaboration" className="cs-section">
-                <h3 className="cs-h2">Collaboration summary</h3>
+                <h2 className="cs-h2">Collaboration summary</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.collaboration.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             
             <section id="quick-wins" className="cs-section">
-                <h3 className="cs-h2">Quick wins implemented</h3>
+                <h2 className="cs-h2">Quick wins implemented</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.quickWins.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
 
             <section id="not-adopted" className="cs-section">
-                <h3 className="cs-h2">Considered but not adopted (reasons)</h3>
+                <h2 className="cs-h2">Considered but not adopted (reasons)</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.notAdopted.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             
             <section id="constraints" className="cs-section">
-                <h3 className="cs-h2">Constraints</h3>
+                <h2 className="cs-h2">Constraints</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.constraints.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
 
             <section id="deliverable" className="cs-section">
-                <h3 className="cs-h2">Final deliverable</h3>
+                <h2 className="cs-h2">Final deliverable</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.deliverable.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
 
             <section id="outcome" className="cs-section">
-                <h3 className="cs-h2">Outcome & impact</h3>
+                <h2 className="cs-h2">Outcome & impact</h2>
                 <div className="cs-callout"><p>{projectContent.outcome}</p></div>
             </section>
 
              <section id="demo" className="cs-section">
-                <h3 className="cs-h2">Embedded Quiz (interactive)</h3>
+                <h2 className="cs-h2">Embedded Quiz (interactive)</h2>
                  <div className="w-full h-[750px]">
                     <iframe className="w-full h-full rounded-lg shadow-medium border" src="https://mediaproduction.adelaide.edu.au/hms-interactives/#/communication-styles-quiz" title="Communication Styles Quiz"></iframe>
                  </div>
             </section>
             
             <section id="gallery" className="cs-section">
-                <h3 className="cs-h2">Gallery</h3>
+                <h2 className="cs-h2">Gallery</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {galleryImages.map((img, index) => (
                     <div key={index} className="group relative cursor-pointer aspect-video rounded-md overflow-hidden shadow-medium transition-transform hover:scale-105"
@@ -218,7 +218,7 @@ export default function CommunicationStylesQuizPage() {
             </section>
             
             <section id="credits" className="cs-section">
-                <h3 className="cs-h2">Credits</h3>
+                <h2 className="cs-h2">Credits</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Media engineering & interaction: Hui Mu</li>
                     <li>UX/content & liaison: Rich Bartlett</li>
@@ -234,27 +234,27 @@ export default function CommunicationStylesQuizPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">Product/UX, copy review, academic liaison, QA</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Collaborators</h4>
+                    <h3 className="font-semibold mb-1">Collaborators</h3>
                      <p className="text-muted-foreground">Hui Mu (Media—engineering/interaction); Course Academics</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Context</h4>
+                    <h3 className="font-semibold mb-1">Context</h3>
                     <p className="text-muted-foreground">CCIP uplift (HMS); Canvas embed + standalone use</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                      <p className="text-muted-foreground">February 2024</p>
                 </div>
                  <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools & Tech</h4>
+                    <h3 className="font-semibold mb-1">Tools & Tech</h3>
                     <p className="text-muted-foreground">Custom JS/HTML/CSS interactive (HMS repo), Canvas LMS, Browser print-to-PDF</p>
                 </div>
             </CardContent>
@@ -263,7 +263,7 @@ export default function CommunicationStylesQuizPage() {
       </div>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Want to turn static content into engaging interactives?</h3>
+        <h2 className="cs-h2">Want to turn static content into engaging interactives?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">Happy to walk through the collaboration process between Learning Design and Media teams.</p>
         <Button asChild>
             <Link href="/contact" target="_blank" rel="noopener noreferrer">Contact me</Link>

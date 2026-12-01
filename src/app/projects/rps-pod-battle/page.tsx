@@ -142,9 +142,9 @@ export default function RpsPodBattlePage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               Rock, Paper, Scissors - online battle tournament
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               AI-assisted build with Firebase Studio for a 50+ person meeting
             </p>
@@ -172,31 +172,31 @@ export default function RpsPodBattlePage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="overview">
-                <h3 className="cs-h2">Project overview</h3>
+                <h2 className="cs-h2">Project overview</h2>
                 <div className="cs-callout"><p className="text-foreground/80">{projectContent.overview}</p></div>
             </section>
             <section id="context" className="cs-section">
-                <h3 className="cs-h2">Context — the division, the theme, and the audience</h3>
+                <h2 className="cs-h2">Context — the division, the theme, and the audience</h2>
                 <p className="text-foreground/80">{projectContent.context}</p>
             </section>
             <section id="early-approach" className="cs-section">
-                <h3 className="cs-h2">Early approach — Mentimeter and a rethink</h3>
+                <h2 className="cs-h2">Early approach — Mentimeter and a rethink</h2>
                  <p className="text-foreground/80">{projectContent.earlyApproach}</p>
             </section>
             <section id="pivot" className="cs-section">
-                <h3 className="cs-h2">Pivot — AI-assisted build with Firebase + Stackblitz</h3>
+                <h2 className="cs-h2">Pivot — AI-assisted build with Firebase + Stackblitz</h2>
                 <p className="text-foreground/80">{projectContent.pivot}</p>
             </section>
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">Problem and constraints</h3>
+                <h2 className="cs-h2">Problem and constraints</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.problem.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="approach" className="cs-section">
-                <h3 className="cs-h2">Approach and evolution</h3>
+                <h2 className="cs-h2">Approach and evolution</h2>
                 <div>
-                    <h4 className="cs-h3">{projectContent.approach.title}</h4>
+                    <h3 className="cs-h3">{projectContent.approach.title}</h3>
                     <ol className="list-decimal list-outside space-y-2 pl-5 mt-2 text-foreground/80">
                         {projectContent.approach.cycles.map((item, i) => 
                             <li key={i} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
@@ -205,7 +205,7 @@ export default function RpsPodBattlePage() {
                 </div>
             </section>
             <section id="design" className="cs-section">
-                <h3 className="cs-h2">Design and presentation</h3>
+                <h2 className="cs-h2">Design and presentation</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.design.map((item, i) => 
                         <li key={i} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
@@ -213,37 +213,37 @@ export default function RpsPodBattlePage() {
                 </ul>
             </section>
             <section id="testing" className="cs-section">
-                <h3 className="cs-h2">Testing and facilitation plan</h3>
+                <h2 className="cs-h2">Testing and facilitation plan</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.testing.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="deployment" className="cs-section">
-                <h3 className="cs-h2">Deployment</h3>
+                <h2 className="cs-h2">Deployment</h2>
                 <p className="text-foreground/80">{projectContent.deployment}</p>
             </section>
             <section id="learning" className="cs-section">
-                <h3 className="cs-h2">What I learned</h3>
+                <h2 className="cs-h2">What I learned</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.learning.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="next-steps" className="cs-section">
-                <h3 className="cs-h2">Next steps after the live run</h3>
+                <h2 className="cs-h2">Next steps after the live run</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.nextSteps.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="acknowledgements" className="cs-section">
-                <h3 className="cs-h2">Acknowledgements</h3>
+                <h2 className="cs-h2">Acknowledgements</h2>
                 <p className="text-foreground/80">{projectContent.acknowledgements}</p>
             </section>
             <section id="ai-disclosure" className="cs-section">
-                <h3 className="cs-h2">Disclosure on AI use</h3>
+                <h2 className="cs-h2">Disclosure on AI use</h2>
                 <p className="text-foreground/80">{projectContent.aiDisclosure}</p>
             </section>
             <section id="demo" className="cs-section">
-                 <h3 className="cs-h2">Interactive demo</h3>
+                 <h2 className="cs-h2">Interactive demo</h2>
                  <div className="flex flex-wrap gap-4 items-center">
                     <Button asChild>
                         <a href="https://www.leipodbattle.com.au" target="_blank" rel="noopener noreferrer">Open Tournament <ExternalLink className="ml-2 h-4 w-4" /></a>
@@ -262,37 +262,37 @@ export default function RpsPodBattlePage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">Product Owner, Facilitator, UX/UI, Prototyper</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">Firebase Studio, Firebase Hosting, AI</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                     <p className="text-muted-foreground">~1 week (evenings)</p>
                 </div>
                  <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Collaborators</h4>
+                    <h3 className="font-semibold mb-1">Collaborators</h3>
                     <p className="text-muted-foreground">Aaron (Developer Partner) — stabilised multiplayer and state</p>
                 </div>
                  <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Deployment</h4>
+                    <h3 className="font-semibold mb-1">Deployment</h3>
                     <p className="text-muted-foreground">leipodbattle.com.au on Firebase Hosting</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Status</h4>
+                    <h3 className="font-semibold mb-1">Status</h3>
                     <p className="text-muted-foreground">First live run on 27 Aug 2025; feedback to follow</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Audience</h4>
+                    <h3 className="font-semibold mb-1">Audience</h3>
                      <p className="text-muted-foreground">50+ colleagues on Microsoft Teams (pods represented by managers)</p>
                 </div>
             </CardContent>
@@ -347,7 +347,7 @@ export default function RpsPodBattlePage() {
               <p className="text-foreground/80 text-center">Following the first live tournament and colleague feedback, I shipped a small uplift to improve reliability, flow, and facilitation speed. These changes preserve the core experience while reducing accidental starts and streamlining the match loop.</p>
               
               <div>
-                <h4 className="font-bold font-headline text-xl mb-2">Why we iterated (from observations & feedback)</h4>
+                <h3 className="font-bold font-headline text-xl mb-2">Why we iterated (from observations & feedback)</h3>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                   <li>A few folks wanted to jump back in immediately after the first run, surfacing small friction points worth fixing.</li>
                   <li>We observed the risk of a tournament starting unexpectedly (accidental click or flaky state).</li>
@@ -356,7 +356,7 @@ export default function RpsPodBattlePage() {
               </div>
 
               <div>
-                <h4 className="font-bold font-headline text-xl mb-2">What changed in v1.1</h4>
+                <h3 className="font-bold font-headline text-xl mb-2">What changed in v1.1</h3>
                 <ol className="list-decimal list-outside space-y-4 pl-5 text-foreground/80">
                   <li>
                     <strong className="font-semibold text-foreground">Ready gate to prevent accidental starts</strong>
@@ -381,7 +381,7 @@ export default function RpsPodBattlePage() {
               </div>
 
               <div>
-                <h4 className="font-bold font-headline text-xl mb-2">Impact</h4>
+                <h3 className="font-bold font-headline text-xl mb-2">Impact</h3>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                   <li><strong className="font-semibold text-foreground">Reliability:</strong> Human-confirmed "Ready" gate stops accidental tournament starts.</li>
                   <li><strong className="font-semibold text-foreground">Clarity:</strong> Pod consolidation and bracket balancing keep play smooth.</li>
@@ -390,7 +390,7 @@ export default function RpsPodBattlePage() {
               </div>
               
                <div>
-                <h4 className="font-bold font-headline text-xl mb-2">What's next (still on the roadmap)</h4>
+                <h3 className="font-bold font-headline text-xl mb-2">What's next (still on the roadmap)</h3>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                   <li>Optional spectator mode</li>
                   <li>Subtle sound cues for match state transitions</li>
@@ -423,7 +423,7 @@ export default function RpsPodBattlePage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Interested in lightweight multiplayer for events?</h3>
+        <h2 className="cs-h2">Interested in lightweight multiplayer for events?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">I can walk through the Firebase Studio setup, state model, and facilitation pattern used for the live run.</p>
         <Button asChild>
             <Link href="/contact" target="_blank" rel="noopener noreferrer">Contact me</Link>

@@ -74,9 +74,9 @@ export default function EverydayToolsPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               Everyday tools for the online Learning Designer
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               A practical intro talk linking UX methods to online Learning Design (LX). We showed how to map & sequence content, design interactions, use H5P, and apply usability, schema theory and cognitive load. Attendance was low (torrential rain + light promo), which became a key lesson—great content still needs great distribution.
             </p>
@@ -100,51 +100,51 @@ export default function EverydayToolsPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="brief">
-                <h3 className="cs-h2">Project brief</h3>
+                <h2 className="cs-h2">Project brief</h2>
                 <div className="cs-callout"><p>{projectContent.brief}</p></div>
             </section>
             
             <section id="context" className="cs-section">
-                <h3 className="cs-h2">Context</h3>
+                <h2 className="cs-h2">Context</h2>
                 <p className="text-foreground/80">{projectContent.context}</p>
             </section>
             
             <section id="outline" className="cs-section">
-                <h3 className="cs-h2">Session outline</h3>
-                <h4 className="font-semibold text-lg mt-4 mb-2">UX → LX translations</h4>
+                <h2 className="cs-h2">Session outline</h2>
+                <h3 className="font-semibold text-lg mt-4 mb-2">UX → LX translations</h3>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.sessionOutline.uxTranslations.map((item, i) => <li key={i}>{item}</li>)}
                  </ul>
-                 <h4 className="font-semibold text-lg mt-4 mb-2">Learning science lenses</h4>
+                 <h3 className="font-semibold text-lg mt-4 mb-2">Learning science lenses</h3>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.sessionOutline.learningScience.map((item, i) => <li key={i}>{item}</li>)}
                  </ul>
-                 <h4 className="font-semibold text-lg mt-4 mb-2">Everyday tools</h4>
+                 <h3 className="font-semibold text-lg mt-4 mb-2">Everyday tools</h3>
                  <p className="text-foreground/80">{projectContent.sessionOutline.everydayTools}</p>
             </section>
 
             <section id="slides-highlights" className="cs-section">
-                <h3 className="cs-h2">Key slides (highlights)</h3>
+                <h2 className="cs-h2">Key slides (highlights)</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.slidesHighlights.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             
             <section id="activity" className="cs-section">
-                <h3 className="cs-h2">Hands-on activity</h3>
+                <h2 className="cs-h2">Hands-on activity</h2>
                 <p className="text-foreground/80">{projectContent.activity}</p>
             </section>
             
             <section id="slides" className="cs-section">
-                <h3 className="cs-h2">Slides</h3>
+                <h2 className="cs-h2">Slides</h2>
                 <div style={{position: 'relative', width: '100%', height: 0, paddingTop: '56.2500%', paddingBottom: 0, boxShadow: '0 2px 8px 0 rgba(63,69,81,0.16)', marginTop: '1.6em', marginBottom: '0.9em', overflow: 'hidden', borderRadius: '8px', willChange: 'transform'}}>
-                    <iframe loading="lazy" style={{position: 'absolute', width: '100%', height: '100%', top: 0, left: 0, border: 'none', padding: 0, margin: 0}} src="https://www.canva.com/design/DAGyp2uRW8I/GHrwR2G0VsV6JKL_43tSAw/view?embed" allowFullScreen={true} allow="fullscreen">
+                    <iframe title="Canva presentation: everyday tools for learning design" loading="lazy" style={{position: 'absolute', width: '100%', height: '100%', top: 0, left: 0, border: 'none', padding: 0, margin: 0}} src="https://www.canva.com/design/DAGyp2uRW8I/GHrwR2G0VsV6JKL_43tSAw/view?embed" allowFullScreen={true} allow="fullscreen">
                     </iframe>
                 </div>
             </section>
 
             <section id="outcome" className="cs-section">
-                <h3 className="cs-h2">Outcome & what we learned</h3>
+                <h2 className="cs-h2">Outcome & what we learned</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li><strong>Attendance miss:</strong> {projectContent.outcome.miss}</li>
                     <li><strong>Lesson:</strong> {projectContent.outcome.lesson}</li>
@@ -153,9 +153,9 @@ export default function EverydayToolsPage() {
             </section>
 
             <section id="credits" className="cs-section">
-                <h3 className="cs-h2">Credits</h3>
+                <h2 className="cs-h2">Credits</h2>
                 <p className="text-foreground/80">
-                    Thanks to Design For Humans for hosting (while it lasted), and <a href="https://www.linkedin.com/in/timklapdor/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Tim Klapdor</a> for co-designing and co-presenting.
+                    Thanks to Design For Humans for hosting (while it lasted), and <a href="https://www.linkedin.com/in/timklapdor/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Tim Klapdor</a> for co-designing and co-presenting.
                 </p>
             </section>
 
@@ -168,26 +168,26 @@ export default function EverydayToolsPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">Co-presenter (content + facilitation)</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Collaborators</h4>
+                    <h3 className="font-semibold mb-1">Collaborators</h3>
                     <p className="text-muted-foreground">
-                        <a href="https://www.linkedin.com/in/timklapdor/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Tim Klapdor</a> — Co-presenter
+                        <a href="https://www.linkedin.com/in/timklapdor/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Tim Klapdor</a> — Co-presenter
                     </p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Hosts</h4>
+                    <h3 className="font-semibold mb-1">Hosts</h3>
                      <p className="text-muted-foreground">
-                        <a href="https://www.linkedin.com/in/harshitha-rajashekara/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Harshitha Rajashekara</a> & <a href="https://www.linkedin.com/in/isaiashernandezb/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Isaias Hernandez</a> (Design for Humans)
+                        <a href="https://www.linkedin.com/in/harshitha-rajashekara/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Harshitha Rajashekara</a> & <a href="https://www.linkedin.com/in/isaiashernandezb/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Isaias Hernandez</a> (Design for Humans)
                     </p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Location</h4>
+                    <h3 className="font-semibold mb-1">Location</h3>
                     <p className="text-muted-foreground">The University of Adelaide - Student Hub Mezzanine</p>
                 </div>
             </CardContent>
@@ -196,7 +196,7 @@ export default function EverydayToolsPage() {
       </div>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Interested in translating UX to LX?</h3>
+        <h2 className="cs-h2">Interested in translating UX to LX?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">Happy to walk through the workshop materials and discuss how these methods can be applied in your context.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

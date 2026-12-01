@@ -77,9 +77,9 @@ export default function TuxForLearningDesignPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               UX Design Toolkit (TUX) for Learning Design
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               Practical UX methods adapted for course and learning design
             </p>
@@ -116,17 +116,17 @@ export default function TuxForLearningDesignPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="brief">
-                <h3 className="cs-h2">Project brief</h3>
+                <h2 className="cs-h2">Project brief</h2>
                 <div className="cs-callout"><p className="text-foreground/80">{projectContent.brief}</p></div>
             </section>
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">The problem</h3>
+                <h2 className="cs-h2">The problem</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.problem.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="solution" className="cs-section">
-                <h3 className="cs-h2">The solution — TUX</h3>
+                <h2 className="cs-h2">The solution — TUX</h2>
                 <ol className="list-decimal list-outside space-y-4 pl-5 text-foreground/80">
                    {projectContent.solution.map((item, i) => 
                      <li key={i}>
@@ -136,24 +136,24 @@ export default function TuxForLearningDesignPage() {
                 </ol>
             </section>
             <section id="design-approach" className="cs-section">
-                <h3 className="cs-h2">Design approach</h3>
+                <h2 className="cs-h2">Design approach</h2>
                 <div className="space-y-4">
                     <div>
-                        <h4 className="cs-h3">Research</h4>
+                        <h3 className="cs-h3">Research</h3>
                         <p className="text-foreground/80">{projectContent.designApproach.research}</p>
                     </div>
                     <div>
-                        <h4 className="cs-h3">Synthesis</h4>
+                        <h3 className="cs-h3">Synthesis</h3>
                         <p className="text-foreground/80">{projectContent.designApproach.synthesis}</p>
                     </div>
                     <div>
-                        <h4 className="cs-h3">Prototyping & tests</h4>
+                        <h3 className="cs-h3">Prototyping & tests</h3>
                         <p className="text-foreground/80">{projectContent.designApproach.prototyping}</p>
                     </div>
                 </div>
             </section>
             <section id="team" className="cs-section">
-                <h3 className="cs-h2">The team — &ldquo;Cheese Bags&rdquo;</h3>
+                <h2 className="cs-h2">The team — &ldquo;Cheese Bags&rdquo;</h2>
                 <p className="text-foreground/80 mb-4">
                     Alex dropped a meme in the team chat — a box of &ldquo;Stay Fresh Cheese Bags&rdquo; with the caption &ldquo;Found something new to say when I leave a room.&rdquo; That was it. Nobody planned it, nobody voted on it. It just became the sign-off, the vibe, the whole thing. Practical, a bit absurd, always fresh. Tim, Kelli, Alex and Rich — aka Cheese Bags.
                 </p>
@@ -170,20 +170,20 @@ export default function TuxForLearningDesignPage() {
                 </div>
             </section>
             <section id="prompt-to-prototype" className="cs-section">
-              <h3 className="cs-h2">From prompt to prototype (ChatGPT + GitHub)</h3>
+              <h2 className="cs-h2">From prompt to prototype (ChatGPT + GitHub)</h2>
               <div className="space-y-6">
                 <div>
-                  <h4 className="cs-h3">Overview</h4>
+                  <h3 className="cs-h3">Overview</h3>
                   <p className="text-foreground/80">{projectContent.promptToPrototype.overview}</p>
                 </div>
                 <div>
-                  <h4 className="cs-h3">The challenge</h4>
+                  <h3 className="cs-h3">The challenge</h3>
                   <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.promptToPrototype.challenge.map((item, i) => <li key={i}>{item}</li>)}
                   </ul>
                 </div>
                 <div>
-                  <h4 className="cs-h3">Process highlights</h4>
+                  <h3 className="cs-h3">Process highlights</h3>
                   <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                       <li><strong className="font-semibold text-foreground">Opening Pandora's Chatbox:</strong> {projectContent.promptToPrototype.processHighlights.chatbox}</li>
                       <li><strong className="font-semibold text-foreground">GitHub, my frenemy:</strong> {projectContent.promptToPrototype.processHighlights.github}</li>
@@ -192,23 +192,23 @@ export default function TuxForLearningDesignPage() {
                   </ul>
                 </div>
                 <div>
-                  <h4 className="cs-h3">Reflections on design process</h4>
+                  <h3 className="cs-h3">Reflections on design process</h3>
                   <p className="text-foreground/80">{projectContent.promptToPrototype.reflections}</p>
                 </div>
                 <div>
-                  <h4 className="cs-h3">The outcome</h4>
+                  <h3 className="cs-h3">The outcome</h3>
                   <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                       {projectContent.promptToPrototype.outcome.map((item, i) => <li key={i}>{item}</li>)}
                   </ul>
                 </div>
                  <div>
-                  <h4 className="cs-h3">Lessons learned</h4>
+                  <h3 className="cs-h3">Lessons learned</h3>
                   <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                       {projectContent.promptToPrototype.lessons.map((item, i) => <li key={i}>{item}</li>)}
                   </ul>
                 </div>
                  <div>
-                  <h4 className="cs-h3">Future directions</h4>
+                  <h3 className="cs-h3">Future directions</h3>
                   <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                       {projectContent.promptToPrototype.future.map((item, i) => <li key={i}>{item}</li>)}
                   </ul>
@@ -216,26 +216,26 @@ export default function TuxForLearningDesignPage() {
               </div>
             </section>
             <section id="toolkit-composition" className="cs-section">
-                <h3 className="cs-h2">Toolkit composition</h3>
+                <h2 className="cs-h2">Toolkit composition</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.toolkitComposition.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="outcomes" className="cs-section">
-                <h3 className="cs-h2">Outcomes</h3>
+                <h2 className="cs-h2">Outcomes</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.outcomes.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="reflection" className="cs-section">
-                <h3 className="cs-h2">Reflection & next steps</h3>
+                <h2 className="cs-h2">Reflection & next steps</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li><strong className="font-semibold text-foreground">What worked:</strong> {projectContent.reflection.worked}</li>
                     <li><strong className="font-semibold text-foreground">Constraints:</strong> {projectContent.reflection.constraints}</li>
                     <li><strong className="font-semibold text-foreground">Next steps:</strong> {projectContent.reflection.next}</li>
                 </ul>
                 <div className="mt-6">
-                    <h4 className="font-bold font-headline text-lg mb-2">Collaborative Toolkit Planning</h4>
+                    <h3 className="font-bold font-headline text-lg mb-2">Collaborative Toolkit Planning</h3>
                     <div 
                         className="group relative cursor-pointer aspect-video rounded-md overflow-hidden shadow-medium transition-transform hover:scale-105"
                         onClick={() => handleImageClick(galleryImages.findIndex(img => img.src === 'https://i.imgur.com/Py2dBmx.jpeg'))}
@@ -263,7 +263,7 @@ export default function TuxForLearningDesignPage() {
                 </div>
             </section>
              <section id="resources" className="cs-section">
-                <h3 className="cs-h2">Resources</h3>
+                <h2 className="cs-h2">Resources</h2>
                  <div className="flex flex-wrap gap-4">
                     <Button asChild><a href="https://rbdigitaldesign.github.io/ux-toolkit" target="_blank" rel="noopener noreferrer">View Live Site <ExternalLink className="ml-2 h-4 w-4" /></a></Button>
                     <Button asChild variant="outline"><a href="https://github.com/rbdigitaldesign/ux-toolkit" target="_blank" rel="noopener noreferrer"><Github className="mr-2 h-4 w-4" />View Repository</a></Button>
@@ -272,7 +272,7 @@ export default function TuxForLearningDesignPage() {
 
             {/* ── PHASE 1 GALLERY ───────────────────────────────────── */}
             <section id="gallery" className="cs-section">
-              <h3 className="cs-h2">Gallery</h3>
+              <h2 className="cs-h2">Gallery</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {galleryImages.slice(0, 6).map((img, index) => (
                   <div key={index} className="group relative cursor-pointer aspect-video rounded-md overflow-hidden shadow-medium transition-transform hover:scale-105"
@@ -328,7 +328,7 @@ export default function TuxForLearningDesignPage() {
 
             {/* ── CANVAS EVOLUTION ──────────────────────────────────── */}
             <section id="canvas-evolution" className="cs-section">
-              <h3 className="cs-h2">Taking TUX to Canvas</h3>
+              <h2 className="cs-h2">Taking TUX to Canvas</h2>
               <p className="text-foreground/80">{canvasContent.transition}</p>
               <div className="cs-callout mt-4">
                 <p>{canvasContent.pivotRationale}</p>
@@ -337,7 +337,7 @@ export default function TuxForLearningDesignPage() {
 
             {/* ── FIVE-STEP FRAMEWORK ───────────────────────────────── */}
             <section id="canvas-framework" className="cs-section">
-              <h3 className="cs-h2">Five-step testing process</h3>
+              <h2 className="cs-h2">Five-step testing process</h2>
               <ol className="list-decimal list-outside space-y-4 pl-5 text-foreground/80">
                 {canvasContent.fiveSteps.map((item, i) => (
                   <li key={i}>
@@ -346,7 +346,7 @@ export default function TuxForLearningDesignPage() {
                 ))}
               </ol>
               <div className="mt-8">
-                <h4 className="cs-h3">Process planning board</h4>
+                <h3 className="cs-h3">Process planning board</h3>
                 <p className="text-foreground/80 mb-4 text-sm">The Miro board below shows the structural planning work underpinning the five-step flow — including module mapping, content sequencing, and the minimum viable testing pathway.</p>
                 <div className="rounded-lg overflow-hidden shadow-medium border border-border">
                   <iframe
@@ -366,7 +366,7 @@ export default function TuxForLearningDesignPage() {
 
             {/* ── DESIGN THINKING ───────────────────────────────────── */}
             <section id="canvas-design-thinking" className="cs-section">
-              <h3 className="cs-h2">Design thinking as the backbone</h3>
+              <h2 className="cs-h2">Design thinking as the backbone</h2>
               <p className="text-foreground/80">{canvasContent.designThinking}</p>
               <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
                 {['Empathise', 'Define', 'Ideate', 'Prototype', 'Test & Evaluate'].map((stage, i) => (
@@ -380,7 +380,7 @@ export default function TuxForLearningDesignPage() {
 
             {/* ── SCOPE DECISIONS ───────────────────────────────────── */}
             <section id="canvas-scope" className="cs-section">
-              <h3 className="cs-h2">Scope & structure decisions</h3>
+              <h2 className="cs-h2">Scope & structure decisions</h2>
               <ul className="list-disc list-outside space-y-3 pl-5 text-foreground/80">
                 {canvasContent.scopeDecisions.map((item, i) => (
                   <li key={i}>{item}</li>
@@ -390,13 +390,13 @@ export default function TuxForLearningDesignPage() {
 
             {/* ── ETHICS & CONSENT ──────────────────────────────────── */}
             <section id="canvas-ethics" className="cs-section">
-              <h3 className="cs-h2">Ethics & consent</h3>
+              <h2 className="cs-h2">Ethics & consent</h2>
               <p className="text-foreground/80">{canvasContent.ethics}</p>
             </section>
 
             {/* ── STUDENT RECRUITMENT ───────────────────────────────── */}
             <section id="canvas-recruitment" className="cs-section">
-              <h3 className="cs-h2">Recruiting student testers</h3>
+              <h2 className="cs-h2">Recruiting student testers</h2>
               <p className="text-foreground/80">{canvasContent.recruitment}</p>
               <div className="cs-callout mt-4">
                 <p><strong>Students as Partners pathway:</strong> Staff provide requirements → SaP promotes via Student Leaders Network (560+ members) → Staff trains participants → Testing runs.</p>
@@ -405,13 +405,13 @@ export default function TuxForLearningDesignPage() {
 
             {/* ── NAMING ────────────────────────────────────────────── */}
             <section id="canvas-naming" className="cs-section">
-              <h3 className="cs-h2">What's in a name?</h3>
+              <h2 className="cs-h2">What's in a name?</h2>
               <p className="text-foreground/80">{canvasContent.naming}</p>
             </section>
 
             {/* ── CANVAS OUTCOMES ───────────────────────────────────── */}
             <section id="canvas-outcomes" className="cs-section">
-              <h3 className="cs-h2">Phase 2 outcomes so far</h3>
+              <h2 className="cs-h2">Phase 2 outcomes so far</h2>
               <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                 {canvasContent.canvasOutcomes.map((item, i) => (
                   <li key={i}>{item}</li>
@@ -427,42 +427,42 @@ export default function TuxForLearningDesignPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Context</h4>
+                    <h3 className="font-semibold mb-1">Context</h3>
                     <p className="text-muted-foreground">Learning Enhancement & Innovation (University of Adelaide)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">Rich Bartlett — Toolkit Author, Facilitator, UX/LD Integration</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Collaborators</h4>
+                    <h3 className="font-semibold mb-1">Collaborators</h3>
                     <p className="text-muted-foreground">Tim Churchward, Kelli Knuth, Alex Price</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">ChatGPT, Github Pages, Google Suite, Miro, HTML/CSS/JavaScript, Canvas LMS, SharePoint</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                      <p className="text-muted-foreground">Ongoing — Phase 2 active (Sep 2025–present)</p>
                 </div>
                  <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Audience</h4>
+                    <h3 className="font-semibold mb-1">Audience</h3>
                      <p className="text-muted-foreground">Learning Designers, Academics, Professional Staff</p>
                 </div>
                  <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Methods</h4>
+                    <h3 className="font-semibold mb-1">Methods</h3>
                      <p className="text-muted-foreground">Literature scan, practitioner interviews, pilot workshops, Students as Partners testing</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Status</h4>
+                    <h3 className="font-semibold mb-1">Status</h3>
                     <p className="text-muted-foreground">Phase 1 complete. Phase 2 in progress.</p>
                 </div>
             </CardContent>
@@ -500,7 +500,7 @@ export default function TuxForLearningDesignPage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Interested in the UX for Learning Design Toolkit?</h3>
+        <h2 className="cs-h2">Interested in the UX for Learning Design Toolkit?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">Happy to walk through the toolkit, workshop formats, and facilitation notes.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

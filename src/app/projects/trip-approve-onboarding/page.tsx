@@ -138,9 +138,9 @@ export default function TripApproveProjectPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               Trip Approve — designing a smooth user onboarding experience
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               Self-service for SMEs, guided setup for enterprise
             </p>
@@ -168,23 +168,23 @@ export default function TripApproveProjectPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="brief">
-                <h3 className="cs-h2">Project brief</h3>
+                <h2 className="cs-h2">Project brief</h2>
                 <div className="cs-callout"><p className="text-foreground/80">{projectContent.brief}</p></div>
             </section>
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">The problem</h3>
+                <h2 className="cs-h2">The problem</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.problem.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="objectives" className="cs-section">
-                <h3 className="cs-h2">Objectives</h3>
+                <h2 className="cs-h2">Objectives</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.objectives.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="solution" className="cs-section">
-                <h3 className="cs-h2">The solution</h3>
+                <h2 className="cs-h2">The solution</h2>
                 <ol className="list-decimal list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.solution.map((item, i) => 
                      <li key={i} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
@@ -192,54 +192,54 @@ export default function TripApproveProjectPage() {
                 </ol>
             </section>
             <section id="approach" className="cs-section">
-                <h3 className="cs-h2">Design approach</h3>
+                <h2 className="cs-h2">Design approach</h2>
                 <div className="space-y-4">
                     <div>
-                        <h4 className="cs-h3">Research</h4>
+                        <h3 className="cs-h3">Research</h3>
                         <p className="text-foreground/80">{projectContent.approach.research}</p>
                     </div>
                     <div>
-                        <h4 className="cs-h3">Synthesis</h4>
+                        <h3 className="cs-h3">Synthesis</h3>
                         <p className="text-foreground/80">{projectContent.approach.synthesis}</p>
                     </div>
                     <div>
-                        <h4 className="cs-h3">Prototyping & tests</h4>
+                        <h3 className="cs-h3">Prototyping & tests</h3>
                         <p className="text-foreground/80">{projectContent.approach.prototyping}</p>
                     </div>
                 </div>
             </section>
             <section id="manager-flow" className="cs-section">
-                <h3 className="cs-h2">Manager flow (summary)</h3>
+                <h2 className="cs-h2">Manager flow (summary)</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.managerFlow.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="employee-flow" className="cs-section">
-                <h3 className="cs-h2">Employee flow (summary)</h3>
+                <h2 className="cs-h2">Employee flow (summary)</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.employeeFlow.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="outcomes" className="cs-section">
-                <h3 className="cs-h2">Outcomes</h3>
+                <h2 className="cs-h2">Outcomes</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.outcomes.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="feedback" className="cs-section">
-                <h3 className="cs-h2">Client feedback</h3>
+                <h2 className="cs-h2">Client feedback</h2>
                 <blockquote className="border-l-2 pl-6 italic text-foreground/80">
                     "{projectContent.feedback}"
                 </blockquote>
             </section>
             <section id="accessibility" className="cs-section">
-                <h3 className="cs-h2">Accessibility & style</h3>
+                <h2 className="cs-h2">Accessibility & style</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.accessibility.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             <section id="reflection" className="cs-section">
-                <h3 className="cs-h2">Reflection & next steps</h3>
+                <h2 className="cs-h2">Reflection & next steps</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li><strong className="font-semibold">What worked:</strong> {projectContent.reflection.worked}</li>
                     <li><strong className="font-semibold">Challenges:</strong> {projectContent.reflection.challenges}</li>
@@ -247,7 +247,7 @@ export default function TripApproveProjectPage() {
                 </ul>
             </section>
             <section id="prototypes" className="cs-section">
-                 <h3 className="cs-h2">Interactive prototypes</h3>
+                 <h2 className="cs-h2">Interactive prototypes</h2>
                  <div className="flex flex-col sm:flex-row gap-4 items-start">
                     <Button asChild>
                         <a href="#" target="_blank" rel="noopener noreferrer">View Manager Flow Prototype <ExternalLink className="ml-2 h-4 w-4" /></a>
@@ -274,37 +274,37 @@ export default function TripApproveProjectPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Client/Brief</h4>
+                    <h3 className="font-semibold mb-1">Client/Brief</h3>
                     <p className="text-muted-foreground">TripApprove — smooth onboarding for hiring managers and employees</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Stakeholders</h4>
+                    <h3 className="font-semibold mb-1">Stakeholders</h3>
                     <p className="text-muted-foreground">Maria Borsaru, Duy Trinh</p>
                 </div>
                  <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Team</h4>
+                    <h3 className="font-semibold mb-1">Team</h3>
                     <p className="text-muted-foreground">Belinda Ha, Wendy Chen, Leonardo Montealegre, Yvonne (Feeney) Hill, Rich Bartlett</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">UX Researcher, UI Designer, Collaborative Presenter</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">Figma, Miro, Canva, Useberry, Zoom, Trello, Slack, Google Suite</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                      <p className="text-muted-foreground">19 April – 27 May 2021 (6 weeks)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Process</h4>
+                    <h3 className="font-semibold mb-1">Process</h3>
                      <p className="text-muted-foreground">Double Diamond; Convergent/Divergent; Agile; Multiple Iterations</p>
                 </div>
             </CardContent>
@@ -353,7 +353,7 @@ export default function TripApproveProjectPage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Want to streamline B2B onboarding?</h3>
+        <h2 className="cs-h2">Want to streamline B2B onboarding?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">I can walk through the research artefacts, test scripts, and the implementation-ready ui patterns for SME vs enterprise.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

@@ -77,7 +77,7 @@ export default function WhenNotToCodePage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="overview">
-                <h3 className="cs-h2">Project overview</h3>
+                <h2 className="cs-h2">Project overview</h2>
                 <p className="text-foreground/80">A short, fast exploration of ways to run an in-class vibe/mental-health check-in. I mocked up options in Mentimeter (using its AI tool), built a bespoke prototype in Firebase Studio ("VibeCheck"), and tested a first-time Miro approach created by Dr Elysia Sokolenko.</p>
                 <div className="cs-callout">
                   <p><strong>Headline insight:</strong> where an existing platform already fits the workflow (Canvas + Miro), building a custom app can be unnecessary overhead.</p>
@@ -87,7 +87,7 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="context" className="cs-section">
-                <h3 className="cs-h2">Context — the prompt and the constraints</h3>
+                <h2 className="cs-h2">Context — the prompt and the constraints</h2>
                 <p className="text-foreground/80">Academics asked for a quick way to sense how a cohort was feeling during workshops. Needs:</p>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
                     <li>Low friction for students;</li>
@@ -99,7 +99,7 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="mentimeter" className="cs-section">
-                <h3 className="cs-h2">Early approach — Mentimeter AI mocks</h3>
+                <h2 className="cs-h2">Early approach — Mentimeter AI mocks</h2>
                 <p className="text-foreground/80">Mentimeter's AI assistant produced a workable flow in minutes. It gave us slider-style prompts and optional reflection text.</p>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-4">
                     <img src="https://i.imgur.com/JuPBs0w.png" alt="Mentimeter mockup 1" className="rounded-md shadow-md" />
@@ -112,20 +112,20 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="firebase" className="cs-section">
-                <h3 className="cs-h2">Bespoke exploration — Firebase Studio "VibeCheck"</h3>
+                <h2 className="cs-h2">Bespoke exploration — Firebase Studio "VibeCheck"</h2>
                 <p className="text-foreground/80">In parallel I built a lightweight prototype to see what extra value a custom tool could offer: circumplex mood input, individual rows, class distribution, AI summary, and QR sharing.</p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
                     <img src="https://i.imgur.com/y6SH5D2.png" alt="VibeCheck first iteration home page" className="rounded-md shadow-md" />
                     <img src="https://i.imgur.com/Dd6ECHE.png" alt="VibeCheck first iteration results page" className="rounded-md shadow-md" />
                 </div>
-                <h4 className="cs-h3">Second iteration improvements</h4>
+                <h3 className="cs-h3">Second iteration improvements</h3>
                 <p className="text-foreground/80">Clearer UI and typography, aggregated cohort dot-plot, facilitator "AI-powered vibe summary", and a share modal with QR code.</p>
                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
                     <img src="https://i.imgur.com/UT5LkAU.png" alt="VibeCheck second iteration home page" className="rounded-md shadow-md" />
                     <img src="https://i.imgur.com/xQ7UcOY.png" alt="VibeCheck second iteration results page" className="rounded-md shadow-md" />
                     <img src="https://i.imgur.com/Yo6MIoX.png" alt="VibeCheck login" />
                 </div>
-                 <h4 className="cs-h3">Iteration to match the Miro heat map</h4>
+                 <h3 className="cs-h3">Iteration to match the Miro heat map</h3>
                  <p className="text-foreground/80">After seeing Elysia's heat-bar design in Miro, I forked the Firebase Studio project to test whether the bespoke tool could mirror that look and feel (gradients, simple sliders, relatable labels).</p>
                   <div className="my-4">
                     <img src="https://i.imgur.com/5CcD80E.png" alt="Firebase fork with gradient heat bars" className="rounded-md shadow-md" />
@@ -136,13 +136,13 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="miro" className="cs-section">
-                <h3 className="cs-h2">The parallel solution — Elysia's Miro board</h3>
+                <h2 className="cs-h2">The parallel solution — Elysia's Miro board</h2>
                 <p className="text-foreground/80">As a first-time Miro user, Elysia created a vibe-check board with draggable circles over gradient heat bars ("big bleh" → "11/10 awake & keen", "strong yikes" → "totally fine"). Students understood it instantly; it embedded into Canvas; QR sharing was trivial.</p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
                     <img src="https://i.imgur.com/aoNlNGl.png" alt="Miro heat maps overview" className="rounded-md shadow-md" />
                     <img src="https://i.imgur.com/k9JCff0.png" alt="Miro heat maps close-up" className="rounded-md shadow-md" />
                 </div>
-                <h4 className="cs-h3">Why it won for this context</h4>
+                <h3 className="cs-h3">Why it won for this context</h3>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
                     <li>Zero new logins or onboarding</li>
                     <li>One screen for the class; live movement is self-explanatory</li>
@@ -154,7 +154,7 @@ export default function WhenNotToCodePage() {
              <Separator />
 
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">Problem and constraints (across options)</h3>
+                <h2 className="cs-h2">Problem and constraints (across options)</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
                     <li>Keep student effort near-zero; anonymity toggle desirable</li>
                     <li>Show a cohort-level visual at a glance</li>
@@ -165,7 +165,7 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="approach" className="cs-section">
-                 <h3 className="cs-h2">Approach and evolution (quick cycles)</h3>
+                 <h2 className="cs-h2">Approach and evolution (quick cycles)</h2>
                   <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
                     <li><strong>Need shaping:</strong> define facilitator goal and outputs.</li>
                     <li><strong>Platform scan:</strong> Mentimeter AI prototypes; feasibility check.</li>
@@ -179,7 +179,7 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="decision" className="cs-section">
-                <h3 className="cs-h2">Decision and next steps</h3>
+                <h2 className="cs-h2">Decision and next steps</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
                     <li>Adopt Elysia's Miro board as a reusable template for workshops.</li>
                     <li>Pause Firebase Studio build; keep the repo as a reference for future needs (e.g., analytics, longitudinal trends).</li>
@@ -190,7 +190,7 @@ export default function WhenNotToCodePage() {
             <Separator />
 
              <section id="learning" className="cs-section">
-                <h3 className="cs-h2">What I learned</h3>
+                <h2 className="cs-h2">What I learned</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
                     <li>Sometimes not coding is the user-centred choice when an existing platform meets the need with less friction.</li>
                     <li>Visual parity ≠ usability parity; replicating "simple" behaviours often hides significant engineering effort.</li>
@@ -201,14 +201,14 @@ export default function WhenNotToCodePage() {
             <Separator />
 
             <section id="acknowledgements" className="cs-section">
-                <h3 className="cs-h2">Acknowledgements</h3>
+                <h2 className="cs-h2">Acknowledgements</h2>
                 <p className="text-foreground/80">Thanks to Dr Elysia Sokolenko, Dr Bonnie Williams, and Anna Leonard for the collaboration and rapid feedback.</p>
             </section>
 
             <Separator />
 
             <section id="ai-disclosure" className="cs-section">
-                 <h3 className="cs-h2">Disclosure on AI use</h3>
+                 <h2 className="cs-h2">Disclosure on AI use</h2>
                 <p className="text-foreground/80">Mentimeter's AI assisted the initial survey flow; Firebase Studio hosted the bespoke prototype; I used AI to accelerate copy and UI ideas. Final design and decisions were human-led.</p>
             </section>
 
@@ -221,32 +221,32 @@ export default function WhenNotToCodePage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">Learning Design, Prototyping, Facilitation Support</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                      <p className="text-muted-foreground">2–3 days (Aug 2025)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                     <p className="text-muted-foreground">Mentimeter (AI), Firebase Studio (App Hosting), Miro, Canvas (LMS)</p>
                 </div>
                  <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Status</h4>
+                    <h3 className="font-semibold mb-1">Status</h3>
                     <p className="text-muted-foreground">Miro template adopted; bespoke app paused</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Collaborators</h4>
+                    <h3 className="font-semibold mb-1">Collaborators</h3>
                     <p className="text-muted-foreground">Dr Elysia Sokolenko, Dr Bonnie Williams, Anna Leonard (School of Biomedicine)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Audience</h4>
+                    <h3 className="font-semibold mb-1">Audience</h3>
                     <p className="text-muted-foreground">Workshop cohorts in biomedicine</p>
                 </div>
             </CardContent>
@@ -296,7 +296,7 @@ export default function WhenNotToCodePage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Want to explore rapid prototyping for learning?</h3>
+        <h2 className="cs-h2">Want to explore rapid prototyping for learning?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">I can walk through the different prototypes and the decision-making framework used.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

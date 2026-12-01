@@ -79,14 +79,14 @@ export default function UxGroupUserTestingPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="background">
-                <h3 className="cs-h2">Project background</h3>
+                <h2 className="cs-h2">Project background</h2>
                 <p className="text-foreground/80">In early 2025 our UX subgroup formed to address a long-standing pain point: page titling and navigation clarity in Canvas, particularly where numbers couldn't be used because of stackable curriculum requirements.<br/><br/>We met weekly in Miro to collect examples, frame a shared design challenge, and prototype naming conventions that improved readability, accessibility, and wayfinding. As those explorations progressed, Tim Churchward produced an early Dynamic Home concept—an integrated course home page that surfaces the essentials (course info, modules, assessments) without forcing students to detour through Modules.<br/><br/>That pivot set us up to validate four approaches directly with students and let the evidence guide the next iteration of the template.</p>
             </section>
             
             <Separator />
             
             <section id="goals" className="cs-section">
-                <h3 className="cs-h2">Research goals</h3>
+                <h2 className="cs-h2">Research goals</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Check whether our home-page patterns are fit for purpose on desktop and mobile.</li>
                     <li>Identify navigation pain points and points of confusion.</li>
@@ -98,7 +98,7 @@ export default function UxGroupUserTestingPage() {
             <Separator />
 
             <section id="methods" className="cs-section">
-                <h3 className="cs-h2">Methods</h3>
+                <h2 className="cs-h2">Methods</h2>
                 <p className="text-foreground/80 mb-4">We used a mixed-methods approach:</p>
                 <ol className="list-decimal list-outside space-y-2 pl-5 text-foreground/80">
                     <li>1:1 usability tests (n≈10) with regional/online students.</li>
@@ -112,7 +112,7 @@ export default function UxGroupUserTestingPage() {
             <Separator />
             
             <section id="tested" className="cs-section">
-                <h3 className="cs-h2">What we tested</h3>
+                <h2 className="cs-h2">What we tested</h2>
                 <p className="text-foreground/80 mb-4">We put four elements in front of students:</p>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li><strong>Home page variants</strong> — the current template, a numbered/home variant, and Tim's Dynamic Home.</li>
@@ -125,10 +125,10 @@ export default function UxGroupUserTestingPage() {
             <Separator />
 
             <section id="findings" className="cs-section">
-                <h3 className="cs-h2">Key findings</h3>
+                <h2 className="cs-h2">Key findings</h2>
                 <div className="space-y-4">
                     <div>
-                        <h4 className="cs-h3">Home page</h4>
+                        <h3 className="cs-h3">Home page</h3>
                         <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-2">
                             <li>Clear preference for the Dynamic Home. Students described it as "easier on my brain," with better module & topic numbering and less visual clutter.</li>
                             <li>Mobile matters: many students access the LMS on phones; single-column layouts and compact sections help.</li>
@@ -136,7 +136,7 @@ export default function UxGroupUserTestingPage() {
                         </ul>
                     </div>
                      <div>
-                        <h4 className="cs-h3">Course information</h4>
+                        <h3 className="cs-h3">Course information</h3>
                         <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-2">
                             <li>80% preferred the tabbed page over three separate pages—fewer clicks, easier scanning.</li>
                             <li>Usability tests showed why: routing via the Modules page added an unexpected middle step and cognitive load.</li>
@@ -144,14 +144,14 @@ export default function UxGroupUserTestingPage() {
                         </ul>
                     </div>
                      <div>
-                        <h4 className="cs-h3">Course roadmap</h4>
+                        <h3 className="cs-h3">Course roadmap</h3>
                         <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-2">
                             <li>Roadmaps are valued (most students said they're useful) but readability created errors: some students misread event dates or couldn't spot due dates quickly.</li>
                             <li>Expectations: explicit dates/times for assessments, clickable items that lead to details, and lighter, snappier tables (some effects lagged on low-powered devices).</li>
                         </ul>
                     </div>
                      <div>
-                        <h4 className="cs-h3">Banners</h4>
+                        <h3 className="cs-h3">Banners</h3>
                         <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-2">
                             <li>No single visual winner. Many students preferred no image or authentic course-related images over marketing/stock.</li>
                             <li>Strong expectation that the course code appears on the banner.</li>
@@ -164,7 +164,7 @@ export default function UxGroupUserTestingPage() {
             <Separator />
             
             <section id="changes" className="cs-section">
-                <h3 className="cs-h2">Design changes we made</h3>
+                <h2 className="cs-h2">Design changes we made</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Adopt Dynamic Home as the default direction; refine for compactness and integrated on-page navigation (minimise page hops).</li>
                     <li>Course information: reorder to CLOs → PLOs, unify list styles, and rebuild tables for readability and mobile.</li>
@@ -176,7 +176,7 @@ export default function UxGroupUserTestingPage() {
             <Separator />
 
             <section id="reflection">
-                <h3 className="cs-h2">What we'd do differently next time</h3>
+                <h2 className="cs-h2">What we'd do differently next time</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Split testing into two tracks:
                         <ol className="list-decimal list-outside pl-5 my-2">
@@ -192,7 +192,7 @@ export default function UxGroupUserTestingPage() {
             <Separator />
             
             <section id="credits">
-                <h3 className="cs-h2">Acknowledgements</h3>
+                <h2 className="cs-h2">Acknowledgements</h2>
                 <p className="text-foreground/80">Final student-testing report compiled by Tim Churchward, with contributions from Rich Bartlett, Kelli Knuth, and Alex Price and support from Kat Alchin, Josh Cramp, and Andrew Beatton. Thanks to the Media Team for advice on banner production and template feasibility.</p>
             </section>
         </main>
@@ -204,27 +204,27 @@ export default function UxGroupUserTestingPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Audience</h4>
+                    <h3 className="font-semibold mb-1">Audience</h3>
                     <p className="text-muted-foreground">Undergraduate students (mixed on-campus and online)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Sample</h4>
+                    <h3 className="font-semibold mb-1">Sample</h3>
                     <p className="text-muted-foreground">42 students across survey, group discussions, and 1:1 tests</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Primary device usage</h4>
+                    <h3 className="font-semibold mb-1">Primary device usage</h3>
                     <p className="text-muted-foreground">High mobile usage observed; designs reviewed on desktop and phone</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Focus areas</h4>
+                    <h3 className="font-semibold mb-1">Focus areas</h3>
                      <p className="text-muted-foreground">Navigation, course information, roadmap clarity, banners</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Team & roles</h4>
+                    <h3 className="font-semibold mb-1">Team & roles</h3>
                     <p className="text-muted-foreground">
                         <strong>UX subgroup contributors:</strong><br/>
                         Tim Churchward — lead designer for the Dynamic Home<br/>
@@ -237,7 +237,7 @@ export default function UxGroupUserTestingPage() {
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Outcome</h4>
+                    <h3 className="font-semibold mb-1">Outcome</h3>
                      <p className="text-muted-foreground">Dynamic Home endorsed; roadmap and course-info patterns refined; banner tool updates proposed</p>
                 </div>
             </CardContent>

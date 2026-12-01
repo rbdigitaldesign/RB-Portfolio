@@ -62,25 +62,25 @@ export function CaseStudyHeader({ slug, coverImage }: CaseStudyHeaderProps) {
         <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs font-mono text-muted-foreground border-t border-border pt-4">
           {project.role && (
             <span>
-              <span className="text-foreground/50 uppercase tracking-wider mr-1.5">Role</span>
+              <span className="text-muted-foreground uppercase tracking-wider mr-1.5">Role</span>
               {project.role}
             </span>
           )}
           {project.year && (
             <span>
-              <span className="text-foreground/50 uppercase tracking-wider mr-1.5">Year</span>
+              <span className="text-muted-foreground uppercase tracking-wider mr-1.5">Year</span>
               {project.year}
             </span>
           )}
           {project.duration && (
             <span>
-              <span className="text-foreground/50 uppercase tracking-wider mr-1.5">Duration</span>
+              <span className="text-muted-foreground uppercase tracking-wider mr-1.5">Duration</span>
               {project.duration}
             </span>
           )}
           {project.team && (
             <span>
-              <span className="text-foreground/50 uppercase tracking-wider mr-1.5">Team</span>
+              <span className="text-muted-foreground uppercase tracking-wider mr-1.5">Team</span>
               {project.team}
             </span>
           )}

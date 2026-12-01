@@ -124,9 +124,9 @@ export default function BestieHealthClubProjectPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               Bestie Health Club — MVP discovery, user testing, and UI improvements
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               From minimum viable to minimum lovable for first-time dog owners
             </p>
@@ -153,14 +153,14 @@ export default function BestieHealthClubProjectPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="brief">
-                <h3 className="text-2xl font-bold font-headline mb-4">Project brief</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">Project brief</h2>
                 <p className="text-foreground/80">{projectContent.brief}</p>
             </section>
             
             <Separator />
             
             <section id="problem">
-                <h3 className="text-2xl font-bold font-headline mb-4">The problem</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">The problem</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.problem.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
@@ -169,14 +169,14 @@ export default function BestieHealthClubProjectPage() {
             <Separator />
 
              <section id="challenge">
-                <h3 className="text-2xl font-bold font-headline mb-4">The design challenge</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">The design challenge</h2>
                 <p className="text-foreground/80 italic">{projectContent.challenge}</p>
             </section>
 
             <Separator />
 
             <section id="solution">
-                <h3 className="text-2xl font-bold font-headline mb-4">The solution (overview)</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">The solution (overview)</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.solution.map((item, i) => 
                      <li key={i} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
@@ -188,19 +188,19 @@ export default function BestieHealthClubProjectPage() {
             <Separator />
 
             <section id="approach">
-                <h3 className="text-2xl font-bold font-headline mb-4">Process</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">Process</h2>
                  <p className="text-foreground/80 mb-4">Discovery → Synthesis → Prototyping & Tests (Double Diamond)</p>
                 <div className="space-y-4">
                     <div>
-                        <h4 className="font-bold font-headline text-lg">Discovery</h4>
+                        <h2 className="font-bold font-headline text-lg">Discovery</h2>
                         <p className="text-foreground/80">{projectContent.approach.discovery}</p>
                     </div>
                     <div>
-                        <h4 className="font-bold font-headline text-lg">Synthesis</h4>
+                        <h2 className="font-bold font-headline text-lg">Synthesis</h2>
                         <p className="text-foreground/80">{projectContent.approach.synthesis}</p>
                     </div>
                     <div>
-                        <h4 className="font-bold font-headline text-lg">Prototyping & tests</h4>
+                        <h2 className="font-bold font-headline text-lg">Prototyping & tests</h2>
                         <p className="text-foreground/80">{projectContent.approach.prototyping}</p>
                     </div>
                 </div>
@@ -209,7 +209,7 @@ export default function BestieHealthClubProjectPage() {
             <Separator />
 
             <section id="insights">
-                <h3 className="text-2xl font-bold font-headline mb-4">Key insights</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">Key insights</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.insights.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
@@ -218,7 +218,7 @@ export default function BestieHealthClubProjectPage() {
             <Separator />
 
             <section id="outcomes">
-                <h3 className="text-2xl font-bold font-headline mb-4">Outcomes</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">Outcomes</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.outcomes.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
@@ -227,14 +227,14 @@ export default function BestieHealthClubProjectPage() {
             <Separator />
 
             <section id="feedback">
-                <h3 className="text-2xl font-bold font-headline mb-4">Client feedback</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">Client feedback</h2>
                 <Testimonial {...projectContent.testimonial} />
             </section>
             
             <Separator />
 
             <section id="reflection">
-                <h3 className="text-2xl font-bold font-headline mb-4">Reflection & next steps</h3>
+                <h2 className="text-2xl font-bold font-headline mb-4">Reflection & next steps</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li><strong className="font-semibold">What worked:</strong> {projectContent.reflection.worked}</li>
                     <li><strong className="font-semibold">Challenges:</strong> {projectContent.reflection.challenges}</li>
@@ -250,32 +250,32 @@ export default function BestieHealthClubProjectPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h2 className="font-semibold mb-1">Role</h2>
                     <p className="text-muted-foreground">UX/UI Designer (Discovery, Testing, UI uplift)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Team</h4>
+                    <h2 className="font-semibold mb-1">Team</h2>
                     <p className="text-muted-foreground">Amanda Falconer (Founder), Jonathan Milgate (Dev), Jordan Boswood (Dev), Rich Bartlett (UX/UI)</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h2 className="font-semibold mb-1">Tools</h2>
                      <p className="text-muted-foreground">Canva, Zoom, Trello, Slack, Google Suite, Otter.ai, Figma</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h2 className="font-semibold mb-1">Timeline</h2>
                      <p className="text-muted-foreground">Discovery (30 Mar–11 Apr 2021) • Testing (18–23 May 2021) • UI uplift (24–28 May 2021)</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Audience</h4>
+                    <h2 className="font-semibold mb-1">Audience</h2>
                      <p className="text-muted-foreground">First-time dog owners in Australia</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Methods</h4>
+                    <h2 className="font-semibold mb-1">Methods</h2>
                      <p className="text-muted-foreground">8 interviews • 41-response survey • AU tele-vet competitive analysis (4)</p>
                 </div>
             </CardContent>
@@ -284,7 +284,7 @@ export default function BestieHealthClubProjectPage() {
       </div>
 
        <section id="gallery" className="mt-16">
-            <h3 className="text-3xl font-bold font-headline mb-6 text-center">Gallery</h3>
+            <h2 className="text-3xl font-bold font-headline mb-6 text-center">Gallery</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {galleryImages.map((img, index) => (
                 <div key={index} className="group relative cursor-pointer aspect-video rounded-md overflow-hidden shadow-medium transition-transform hover:scale-105"
@@ -324,7 +324,7 @@ export default function BestieHealthClubProjectPage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="text-2xl font-bold font-headline mb-2">Want help moving from MVP to minimum lovable?</h3>
+        <h2 className="text-2xl font-bold font-headline mb-2">Want help moving from MVP to minimum lovable?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">Happy to walk through discovery artefacts, test plans, and the implementation-ready UI kit.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

@@ -71,9 +71,9 @@ export default function ExpandableReferencesPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               Expandable References for Better UX
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               Applying progressive disclosure to simplify UI and reduce cognitive load.
             </p>
@@ -83,22 +83,22 @@ export default function ExpandableReferencesPage() {
       <div className="grid lg:grid-cols-3 gap-12">
         <main className="lg:col-span-2 space-y-12">
             <section id="overview">
-                <h3 className="cs-h2">Project Overview</h3>
+                <h2 className="cs-h2">Project Overview</h2>
                 <p className="text-foreground/80">{projectContent.overview}</p>
             </section>
 
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">The Problem</h3>
+                <h2 className="cs-h2">The Problem</h2>
                 <p className="text-foreground/80">{projectContent.problem}</p>
             </section>
 
             <section id="solution" className="cs-section">
-                <h3 className="cs-h2">The Solution</h3>
+                <h2 className="cs-h2">The Solution</h2>
                 <p className="text-foreground/80">{projectContent.solution}</p>
             </section>
 
             <section id="outcome" className="cs-section">
-                <h3 className="cs-h2">Outcome</h3>
+                <h2 className="cs-h2">Outcome</h2>
                 <div className="cs-callout"><p>{projectContent.outcome}</p></div>
             </section>
             
@@ -111,22 +111,22 @@ export default function ExpandableReferencesPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">Learning Designer</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">LMS, CSS, HTML</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                      <p className="text-muted-foreground">1 Week</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Principle</h4>
+                    <h3 className="font-semibold mb-1">Principle</h3>
                      <p className="text-muted-foreground">Progressive Disclosure</p>
                 </div>
             </CardContent>

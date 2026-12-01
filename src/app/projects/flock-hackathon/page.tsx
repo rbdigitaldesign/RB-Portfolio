@@ -139,30 +139,30 @@ export default function FlockHackathonProjectPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="brief">
-                <h3 className="cs-h2">Project brief</h3>
+                <h2 className="cs-h2">Project brief</h2>
                 <p className="text-foreground/80">{projectContent.brief}</p>
             </section>
             
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">The problem</h3>
+                <h2 className="cs-h2">The problem</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.problem.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
             
              <section id="approach" className="cs-section">
-                <h3 className="cs-h2">The approach</h3>
+                <h2 className="cs-h2">The approach</h2>
                 <div className="space-y-4">
                     <div>
-                        <h4 className="cs-h3">Team formation & setup</h4>
+                        <h3 className="cs-h3">Team formation & setup</h3>
                         <p className="text-foreground/80">{projectContent.approach.formation}</p>
                     </div>
                     <div>
-                        <h4 className="cs-h3">Discovery in a weekend</h4>
+                        <h3 className="cs-h3">Discovery in a weekend</h3>
                         <p className="text-foreground/80">{projectContent.approach.discovery}</p>
                     </div>
                     <div>
-                        <h4 className="cs-h3">Shaping the opportunity</h4>
+                        <h3 className="cs-h3">Shaping the opportunity</h3>
                         <p className="text-foreground/80">{projectContent.approach.shaping}</p>
                     </div>
                 </div>
@@ -172,7 +172,7 @@ export default function FlockHackathonProjectPage() {
             <Separator />
 
             <section id="concept" className="cs-section">
-                <h3 className="cs-h2">The concept — Flock (working name: "Matreon")</h3>
+                <h2 className="cs-h2">The concept — Flock (working name: "Matreon")</h2>
                 <ol className="list-decimal list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.concept.map((item, i) => 
                      <li key={i} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
@@ -183,7 +183,7 @@ export default function FlockHackathonProjectPage() {
             <Separator />
 
             <section id="ethics" className="cs-section">
-                <h3 className="cs-h2">Ethics & governance</h3>
+                <h2 className="cs-h2">Ethics & governance</h2>
                 <div className="cs-callout">
                   <p className="text-foreground/80">{projectContent.ethics}</p>
                 </div>
@@ -192,7 +192,7 @@ export default function FlockHackathonProjectPage() {
             <Separator />
 
             <section id="outcomes" className="cs-section">
-                <h3 className="cs-h2">Outcomes</h3>
+                <h2 className="cs-h2">Outcomes</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     {projectContent.outcomes.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
@@ -201,7 +201,7 @@ export default function FlockHackathonProjectPage() {
             <Separator />
 
             <section id="reflection" className="cs-section">
-                <h3 className="cs-h2">Reflection & next steps</h3>
+                <h2 className="cs-h2">Reflection & next steps</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li><strong className="font-semibold">What worked:</strong> {projectContent.reflection.worked}</li>
                     <li><strong className="font-semibold">Challenges:</strong> {projectContent.reflection.challenges}</li>
@@ -212,7 +212,7 @@ export default function FlockHackathonProjectPage() {
             <Separator />
 
             <section id="artefacts" className="cs-section">
-                 <h3 className="cs-h2">Interactive artefacts</h3>
+                 <h2 className="cs-h2">Interactive artefacts</h2>
                  <div className="flex flex-wrap gap-4 items-center">
                     <Button asChild>
                         <a href="#" target="_blank" rel="noopener noreferrer">View Pitch Deck <ExternalLink className="ml-2 h-4 w-4" /></a>
@@ -239,32 +239,32 @@ export default function FlockHackathonProjectPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Event</h4>
+                    <h3 className="font-semibold mb-1">Event</h3>
                     <p className="text-muted-foreground">Hen House Hackathon — Lot 14 / Stone & Chalk (Adelaide)</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Dates</h4>
+                    <h3 className="font-semibold mb-1">Dates</h3>
                     <p className="text-muted-foreground">26–27 June 2021</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Team</h4>
+                    <h3 className="font-semibold mb-1">Team</h3>
                     <p className="text-muted-foreground">The Codehers: Rich Bartlett, Lauren Byleveld, Margot White, Feagaimaalii Soti (Nai), Hehea Tukuafu-Vaioleti, Leesa Ward, Sarah Brown</p>
                 </div>
                  <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">UX Researcher, UI Designer, Collaborative Presenter</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">Figma, Canva, Miro, Typeform, Slack, Zoom</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Process</h4>
+                    <h3 className="font-semibold mb-1">Process</h3>
                      <p className="text-muted-foreground">Compressed Double Diamond, Business Model Canvas, Rapid Survey, Concept Pitch</p>
                 </div>
             </CardContent>
@@ -313,7 +313,7 @@ export default function FlockHackathonProjectPage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Interested in the process behind the concept?</h3>
+        <h2 className="cs-h2">Interested in the process behind the concept?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">Happy to walk through the Business Model Canvas, survey results, and final pitch deck.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>
