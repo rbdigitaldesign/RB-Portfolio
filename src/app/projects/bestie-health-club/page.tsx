@@ -109,7 +109,7 @@ export default function BestieHealthClubProjectPage() {
     <CaseStudyLayout>
         <CaseStudyHeader slug="bestie-health-club" />
         <ProjectNavigation
-            prevProject={{slug: 'wellness-features-heat-safe-riding'}}
+            prevProject={{slug: 'portrait-pals'}}
             nextProject={{slug: 'trip-approve-onboarding'}}
         />
        <header className="mb-12">

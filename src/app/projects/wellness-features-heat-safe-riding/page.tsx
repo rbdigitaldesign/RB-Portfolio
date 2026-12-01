@@ -88,7 +88,7 @@ export default function WellnessFeaturesPage() {
       <CaseStudyHeader slug="wellness-features-heat-safe-riding" />
       <ProjectNavigation 
           prevProject={{slug: 'gopro-app-redesign'}}
-          nextProject={{slug: 'bestie-health-club'}}
+          nextProject={{slug: 'portrait-pals'}}
       />
       <header className="mb-12">
         <div className="relative w-full aspect-video rounded-lg overflow-hidden shadow-strong mb-8">
@@ -102,9 +102,9 @@ export default function WellnessFeaturesPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
-              Wellness features in food delivery apps — heat-safe riding in a warming city
-            </h1>
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+              Wellness features in food delivery apps: heat-safe riding in a warming city
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               Humanitech brief: empower communities via technology in the face of climate change.
             </p>
@@ -114,7 +114,31 @@ export default function WellnessFeaturesPage() {
             <Badge>Case study</Badge> <Badge>Prototype</Badge> <Badge>Usability testing</Badge>
         </div>
       </header>
-      
+
+      {/* At a glance */}
+      <section aria-labelledby="glance-heading" className="mb-12">
+        <h2 id="glance-heading" className="sr-only">At a glance</h2>
+        <p className="text-sm text-muted-foreground mb-4">Concept project. A prototype developed for a Humanitech brief from the Australian Red Cross, not shipped. TODO: confirm whether this was an Academy XI course brief and label accordingly.</p>
+        <dl className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 border-y border-border py-6 text-sm">
+          <div>
+            <dt className="text-muted-foreground mb-1">Outcome</dt>
+            <dd className="font-medium">TODO: one line on what the hi-fi usability tests showed, with participant numbers and the source.</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Role</dt>
+            <dd className="font-medium">Team lead and client contact, UX researcher, UI designer, co-presenter</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Timeframe</dt>
+            <dd className="font-medium">6 weeks, 2021</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Tools</dt>
+            <dd className="font-medium">Figma, Miro, Canva, UseBerry, Trello</dd>
+          </div>
+        </dl>
+      </section>
+
       <div className="grid lg:grid-cols-4 gap-12">
         <aside className="hidden lg:block lg:col-span-1">
           <CaseStudyTOC items={[
@@ -127,6 +151,8 @@ export default function WellnessFeaturesPage() {
             { href: '#deliver', label: 'Deliver — iterations, hi-fi & tests' },
             { href: '#styleguide', label: 'Style guide & further considerations' },
             { href: '#learnings', label: 'Learnings & reflections' },
+            { href: '#accessibility', label: 'Accessibility' },
+            { href: '#differently', label: 'What I would do differently' },
             { href: '#ack', label: 'Acknowledgements' },
             { href: '#gallery', label: 'Gallery' },
           ]} />
@@ -257,6 +283,14 @@ Define what it means to empower a community through technology; identify themes 
                     <li>Don't get attached; iterate on copy, icons, and interaction metaphors.</li>
                     <li>Facilitated sessions surfaced richer insight than unmoderated links.</li>
                 </ul>
+            </section>
+            <section id="accessibility" className="cs-section">
+                <h3 className="cs-h2">Accessibility</h3>
+                <TodoNote>Describe what was checked against WCAG 2.1 AA in the prototype, for example contrast, touch target size, text scaling and screen reader labels, what was found, and what was changed. If accessibility was not assessed at the time, say so and note what a review today would cover.</TodoNote>
+            </section>
+            <section id="differently" className="cs-section">
+                <h3 className="cs-h2">What I would do differently</h3>
+                <TodoNote>Two or three things you would change with hindsight, for example research sample, scope, testing approach or handover. Keep each to a sentence or two.</TodoNote>
             </section>
             <section id="ack" className="cs-section">
                 <h3 className="cs-h2">Acknowledgements</h3>

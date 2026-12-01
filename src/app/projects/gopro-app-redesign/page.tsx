@@ -90,16 +90,40 @@ export default function GoProProjectPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
-              GoPro App Redesign
-            </h1>
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+              Making GoPro fun and easy for all
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-              making gopro fun and easy for all
+              An iOS app concept that makes creating and sharing from fresh footage faster and clearer.
             </p>
             <p className="text-sm text-muted-foreground mt-2">Estimated reading time: {readingTime} minutes</p>
         </div>
       </header>
-      
+
+      {/* At a glance */}
+      <section aria-labelledby="glance-heading" className="mb-12">
+        <h2 id="glance-heading" className="sr-only">At a glance</h2>
+        <p className="text-sm text-muted-foreground mb-4">Concept project. Academy XI student brief, not shipped. Research and testing were real, the client was not.</p>
+        <dl className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 border-y border-border py-6 text-sm">
+          <div>
+            <dt className="text-muted-foreground mb-1">Outcome</dt>
+            <dd className="font-medium">TODO: one line on the usability test result, with the number of participants and what was measured.</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Role</dt>
+            <dd className="font-medium">UX and UI designer, solo project</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Timeframe</dt>
+            <dd className="font-medium">1 March to 16 April 2021, 6 weeks</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Tools</dt>
+            <dd className="font-medium">Figma, Miro, Adobe Illustrator</dd>
+          </div>
+        </dl>
+      </section>
+
       <div className="grid lg:grid-cols-4 gap-12">
         <aside className="hidden lg:block lg:col-span-1">
           <CaseStudyTOC items={[
@@ -111,6 +135,8 @@ export default function GoProProjectPage() {
             { href: '#outcomes', label: 'Outcomes' },
             { href: '#challenges', label: 'Challenges & learnings' },
             { href: '#future', label: 'Future iterations' },
+            { href: '#accessibility', label: 'Accessibility' },
+            { href: '#differently', label: 'What I would do differently' },
             { href: '#gallery', label: 'Gallery' },
           ]} />
         </aside>
@@ -264,6 +290,14 @@ export default function GoProProjectPage() {
                 </ul>
             </section>
 
+            <section id="accessibility" className="cs-section">
+                <h3 className="cs-h2">Accessibility</h3>
+                <TodoNote>Describe what was checked against WCAG 2.1 AA in the prototype, for example contrast, touch target size, text scaling and screen reader labels, what was found, and what was changed. If accessibility was not assessed at the time, say so and note what a review today would cover.</TodoNote>
+            </section>
+            <section id="differently" className="cs-section">
+                <h3 className="cs-h2">What I would do differently</h3>
+                <TodoNote>Two or three things you would change with hindsight, for example research sample, scope, testing approach or handover. Keep each to a sentence or two.</TodoNote>
+            </section>
         </main>
         
         <aside className="lg:col-span-1">
