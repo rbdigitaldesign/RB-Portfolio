@@ -1,6 +1,14 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 
+/**
+ * Animated year counter.
+ *
+ * The real value is rendered on the server and on first paint, so the number
+ * is correct without JavaScript, in reader mode and for crawlers. The count-up
+ * from zero only runs on the client, once `active` becomes true, and only when
+ * the visitor has not asked for reduced motion.
+ */
 export function CountUp({
   startYear,
   suffix = '+',
@@ -13,16 +21,12 @@ export function CountUp({
   active?: boolean;
 }) {
   const target = new Date().getFullYear() - startYear;
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(target);
   const started = useRef(false);
 
   useEffect(() => {
     if (!active || started.current) return;
-
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setCount(target);
-      return;
-    }
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     started.current = true;
     const startTime = performance.now();
@@ -35,5 +39,10 @@ export function CountUp({
     requestAnimationFrame(tick);
   }, [active, target, duration]);
 
-  return <span>{count}{suffix}</span>;
+  return (
+    <>
+      <span className="sr-only">{target}{suffix}</span>
+      <span aria-hidden="true">{count}{suffix}</span>
+    </>
+  );
 }

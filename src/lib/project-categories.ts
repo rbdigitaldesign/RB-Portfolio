@@ -1,4 +1,34 @@
-import type { ProjectCategory } from './types';
+import type { Project, ProjectCategory } from './types';
+
+/** The two groups shown on the projects page, in display order. */
+export type ProjectGroup = 'product' | 'learning';
+
+export const PROJECT_GROUPS: { id: ProjectGroup; label: string; intro: string }[] = [
+  {
+    id: 'product',
+    label: 'Product and UX design',
+    intro: 'Research, prototyping and usability testing for apps, tools and concepts.',
+  },
+  {
+    id: 'learning',
+    label: 'Learning design',
+    intro: 'Course design, learning experience work and tools built for teaching teams.',
+  },
+];
+
+const CATEGORY_GROUP: Record<ProjectCategory, ProjectGroup> = {
+  'User Experience': 'product',
+  'Concept Design': 'product',
+  'Coding Projects': 'product',
+  'Hackathons': 'product',
+  'Learning Design': 'learning',
+  'Publications': 'learning',
+};
+
+export function projectGroup(project: Pick<Project, 'category'>): ProjectGroup {
+  return CATEGORY_GROUP[project.category] ?? 'learning';
+}
+
 
 export const CATEGORY_COLORS: Record<
   ProjectCategory,

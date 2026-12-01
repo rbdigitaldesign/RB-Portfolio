@@ -20,6 +20,10 @@ export type Project = {
   tools: string[];
   status?: 'draft' | 'published';
   featured?: boolean;
+  /** Where the product runs, for example "iOS", "Web" or "Android and iOS". Shown on featured cards. */
+  platform?: string;
+  /** Two or three methods used, for example "Research", "Prototyping", "Usability testing". Shown on featured cards. */
+  methods?: string[];
   links?: {
     live?: string;
     github?: string;

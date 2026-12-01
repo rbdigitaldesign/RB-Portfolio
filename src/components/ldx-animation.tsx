@@ -69,6 +69,7 @@ export function LdxAnimation({ active }: { active?: boolean }) {
      */
     <div
       className="relative mb-2 min-h-[2.25rem] md:min-h-[3rem]"
+      role="img"
       aria-label="LDX"
     >
       <style>{STYLES}</style>

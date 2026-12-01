@@ -16,6 +16,7 @@ export const CASE_STUDY_ORDER: CaseStudyMeta[] = [
   { slug: 'when-not-to-code',           title: 'When Not to Code' },
   { slug: 'gopro-app-redesign',         title: 'GoPro App Redesign' },
   { slug: 'wellness-features-heat-safe-riding', title: 'Wellness Features: Heat Safe Riding' },
+  { slug: 'portrait-pals',                title: 'Portrait Pals' },
   { slug: 'wellness-features-delivery-apps',    title: 'Wellness Features: Delivery Apps' },
   { slug: 'oua-orientation-redesign',   title: 'OUA Orientation Redesign' },
   { slug: 'trip-approve-onboarding',    title: 'TripApprove Onboarding' },

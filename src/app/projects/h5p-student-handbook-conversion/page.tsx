@@ -95,9 +95,9 @@ export default function H5PStudentHandbookConversionPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               H5P Student Handbook Conversion
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               From a 49-page PDF to a clear, 10-page interactive handbook
             </p>
@@ -123,33 +123,33 @@ export default function H5PStudentHandbookConversionPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="context">
-                <h3 className="cs-h2">Context / Problem</h3>
+                <h2 className="cs-h2">Context / Problem</h2>
                 <p className="cs-body">{projectContent.context}</p>
             </section>
 
             <section id="objectives" className="cs-section">
-                <h3 className="cs-h2">Objectives</h3>
+                <h2 className="cs-h2">Objectives</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 cs-body">
                    {projectContent.objectives.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
 
             <section id="approach" className="cs-section">
-                <h3 className="cs-h2">Approach</h3>
+                <h2 className="cs-h2">Approach</h2>
                 <div className="space-y-4">
                     <div>
-                        <h4 className="font-bold font-headline text-lg">Backstory & collaboration</h4>
+                        <h3 className="font-bold font-headline text-lg">Backstory & collaboration</h3>
                         <p className="cs-body">{projectContent.approach.backstory}</p>
                     </div>
                     <div>
-                        <h4 className="font-bold font-headline text-lg">Content model & interaction design</h4>
+                        <h3 className="font-bold font-headline text-lg">Content model & interaction design</h3>
                         <p className="cs-body">{projectContent.approach.contentModel}</p>
                     </div>
                 </div>
             </section>
 
             <section id="solution" className="cs-section">
-                <h3 className="cs-h2">The Solution</h3>
+                <h2 className="cs-h2">The Solution</h2>
                 <ul className="list-disc list-outside space-y-4 pl-5 cs-body">
                    {projectContent.solution.map((item, i) =>
                      <li key={i}>
@@ -160,14 +160,14 @@ export default function H5PStudentHandbookConversionPage() {
             </section>
 
             <section id="outcome" className="cs-section">
-                <h3 className="cs-h2">Outcome / Impact</h3>
+                <h2 className="cs-h2">Outcome / Impact</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 cs-body">
                     {projectContent.outcome.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
 
              <section id="acknowledgements" className="cs-section">
-                <h3 className="cs-h2">Acknowledgements</h3>
+                <h2 className="cs-h2">Acknowledgements</h2>
                 <p className="cs-body">{projectContent.acknowledgements}</p>
             </section>
         </main>
@@ -179,22 +179,22 @@ export default function H5PStudentHandbookConversionPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                  <div>
-                    <h4 className="font-semibold mb-1">Courses</h4>
+                    <h3 className="font-semibold mb-1">Courses</h3>
                     <p className="text-muted-foreground">Advanced Plant, Food and Soil Sciences; Honours Plant, Food and Soil Sciences Project</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
+                    <h3 className="font-semibold mb-1">Role</h3>
                     <p className="text-muted-foreground">UX lead, content architect, H5P builder</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Collaborators</h4>
+                    <h3 className="font-semibold mb-1">Collaborators</h3>
                      <p className="text-muted-foreground">Cristian (academic), Han (academic), Casual Course Builders (Media Team)</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">H5P (Course Presentation, Accordion, Table), Canvas LMS, PDF mark-up</p>
                 </div>
             </CardContent>
@@ -244,7 +244,7 @@ export default function H5PStudentHandbookConversionPage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Want to transform static documents into interactive experiences?</h3>
+        <h2 className="cs-h2">Want to transform static documents into interactive experiences?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">I can walk through the content strategy and H5P authoring process used in this project.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

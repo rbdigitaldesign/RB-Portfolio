@@ -85,9 +85,9 @@ export default function OuaOrientationRedesignPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               Redesigning Course Orientation (OUA)
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               A ground-up rethink of the OUA orientation sequence: evaluate the current experience, co-design with students, prototype in Figma, and iterate from real feedback. Outcomes: clearer home/orientation hub, streamlined navigation, stronger wayfinding (cue boxes), and an implementation blueprint for the media/LMS teams.
             </p>
@@ -116,13 +116,13 @@ export default function OuaOrientationRedesignPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="overview">
-                <h3 className="cs-h2">Overview</h3>
+                <h2 className="cs-h2">Overview</h2>
                 <Image src="https://i.imgur.com/ypMmfTs.png" alt="Overview of redesigned OUA orientation sequence pages" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/ypMmfTs.png'))} />
                 <div className="cs-callout"><p className="text-foreground/80 mt-4">When I joined the Online Programs Team, one of my first tasks was to re-imagine orientation for OUA students. Guided by my manager Tim and working closely with my colleague Sinead, we audited existing orientation patterns across courses, then shaped a version that fits OUA learners: informative, engaging, and easy to navigate online.</p></div>
             </section>
             <section id="plan_methods" className="cs-section">
-                <h3 className="cs-h2">Plan & methods</h3>
-                <h4 className="font-semibold text-lg mb-2">Plan</h4>
+                <h2 className="cs-h2">Plan & methods</h2>
+                <h3 className="font-semibold text-lg mb-2">Plan</h3>
                 <ol className="list-decimal list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Phase 1 — Evaluation: Critique the current orientation sequence and its fitness for OUA students.</li>
                     <li>Phase 2 — Student engagement: Form a Students as Partners focus group.</li>
@@ -130,15 +130,15 @@ export default function OuaOrientationRedesignPage() {
                     <li>Phase 4 — Data synthesis & iteration: Turn insights into prototypes, then refine.</li>
                     <li>Phase 5 — Implementation & review: Hand off clear specs; establish a feedback loop.</li>
                 </ol>
-                <h4 className="font-semibold text-lg mt-4 mb-2">Methodologies & Tools</h4>
+                <h3 className="font-semibold text-lg mt-4 mb-2">Methodologies & Tools</h3>
                 <p className="text-foreground/80">Surveys, Focus group (Students as Partners), Miro, Jira, Canvas LMS, Zoom, Google Docs/Forms.</p>
             </section>
             <section id="phase1" className="cs-section">
-                <h3 className="cs-h2">Phase 1 — Evaluation</h3>
+                <h2 className="cs-h2">Phase 1 — Evaluation</h2>
                 <p className="text-foreground/80">Current OUA MyUni Orientation (critique)</p>
                 <Image src="https://i.imgur.com/gWovhCt.png" alt="Critique of current OUA orientation sequences" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/gWovhCt.png'))} />
                 <p className="text-foreground/80 mt-4">Sinead produced a detailed review covering copy, videos, visuals, HTML, and Google comment threads. Together we captured strengths, gaps, and actionable fixes—becoming the foundation for our redesign plan.</p>
-                <h4 className="font-semibold text-lg mt-4 mb-2">Ideas for iteration</h4>
+                <h3 className="font-semibold text-lg mt-4 mb-2">Ideas for iteration</h3>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Calendar buttons for iCal/Outlook/Gmail to add dates easily</li>
                     <li>Printable tutorial schedule</li>
@@ -148,19 +148,19 @@ export default function OuaOrientationRedesignPage() {
                 </ul>
             </section>
             <section id="collab_figma" className="cs-section">
-                <h3 className="cs-h2">Collaborative design (Figma)</h3>
+                <h2 className="cs-h2">Collaborative design (Figma)</h2>
                 <p className="text-foreground/80 mb-4">We explored sequence and layout options together and individually in Figma, aligning with the UoA Style Guide for consistency and accessibility.</p>
                 <div className="aspect-video">
-                  <iframe style={{border: '1px solid rgba(0,0,0,.1)'}} width="800" height="450" src="https://embed.figma.com/design/nj2YTaMyxgCvazvW3qTcnj/Orientation-Workshop-before-and-after?node-id=0-1&embed-host=share" allowFullScreen className="w-full h-full rounded-lg"></iframe>
+                  <iframe title="Figma file: orientation workshop before and after" style={{border: '1px solid rgba(0,0,0,.1)'}} width="800" height="450" src="https://embed.figma.com/design/nj2YTaMyxgCvazvW3qTcnj/Orientation-Workshop-before-and-after?node-id=0-1&embed-host=share" allowFullScreen className="w-full h-full rounded-lg"></iframe>
                 </div>
             </section>
             <section id="phase2" className="cs-section">
-                <h3 className="cs-h2">Phase 2 — Student engagement</h3>
+                <h2 className="cs-h2">Phase 2 — Student engagement</h2>
                 <Image src="https://i.imgur.com/2CoZxAy.png" alt="Requirements scoped for Students as Partners" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/2CoZxAy.png'))} />
                 <p className="text-foreground/80 mt-4">We scoped collaboration with a Students as Partners cohort reflecting our OUA audience to ground decisions in authentic needs and expectations.</p>
             </section>
             <section id="phase3" className="cs-section">
-                <h3 className="cs-h2">Phase 3 — Workshop development & facilitation</h3>
+                <h2 className="cs-h2">Phase 3 — Workshop development & facilitation</h2>
                  <Image src="https://i.imgur.com/c8GRodH.png" alt="Workshop preparation plan and materials" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/c8GRodH.png'))} />
                 <p className="text-foreground/80 mt-4">We prepared pre-workshop quizzes, a facilitator script, and a Miro activity board stored in a shared drive. Activities included:</p>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
@@ -172,19 +172,19 @@ export default function OuaOrientationRedesignPage() {
                  <Image src="https://i.imgur.com/BtiAQZB.png" alt="Workshop running live on Zoom" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/BtiAQZB.png'))} />
             </section>
             <section id="workshop_action" className="cs-section">
-                <h3 className="cs-h2">Workshop in action</h3>
+                <h2 className="cs-h2">Workshop in action</h2>
                 <Image src="https://i.imgur.com/ACo8ze0.jpeg" alt="Miro board with interactive activities" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/ACo8ze0.jpeg'))} />
                 <Image src="https://i.imgur.com/9vtA4bH.jpeg" alt="Overview of student feedback captured in Miro" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/9vtA4bH.jpeg'))} />
                 <p className="text-foreground/80 mt-4">Nine students joined online. Keeping cameras on helped sustain engagement and let us read reactions in real time.</p>
             </section>
             <section id="phase4" className="cs-section">
-              <h3 className="cs-h2">Phase 4 — Data synthesis & design decisions</h3>
+              <h2 className="cs-h2">Phase 4 — Data synthesis & design decisions</h2>
               <div className="space-y-4 my-4">
                   <Image src="https://i.imgur.com/o4fCNH3.png" alt="Sinead's insights" width={800} height={450} className="rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/o4fCNH3.png'))} />
                   <Image src="https://i.imgur.com/bREUY4l.jpeg" alt="Rich's insights" width={800} height={450} className="rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/bREUY4l.jpeg'))} />
                   <Image src="https://i.imgur.com/HlRj5Iv.jpeg" alt="Collaborative synthesis" width={800} height={450} className="rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/HlRj5Iv.jpeg'))} />
               </div>
-              <h4 className="font-semibold text-lg mt-4 mb-2">Key takeaways from students</h4>
+              <h3 className="font-semibold text-lg mt-4 mb-2">Key takeaways from students</h3>
               <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                   <li>Welcome video works — keep it.</li>
                   <li>Simplify the home/orientation page — remove module boxes; streamline the start.</li>
@@ -193,7 +193,7 @@ export default function OuaOrientationRedesignPage() {
                   <li>Headings & typography need stronger hierarchy; rename "About this Course" → "Orientation".</li>
                   <li>Clarify academic conventions (e.g., referencing) up front.</li>
               </ul>
-              <h4 className="font-semibold text-lg mt-4 mb-2">Decisions</h4>
+              <h3 className="font-semibold text-lg mt-4 mb-2">Decisions</h3>
               <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                   <li>Retain the welcome video.</li>
                   <li>Restructure the home page as a central hub beyond day one.</li>
@@ -203,14 +203,14 @@ export default function OuaOrientationRedesignPage() {
               </ul>
             </section>
             <section id="wireframes" className="cs-section">
-              <h3 className="cs-h2">Wireframes & implementation notes</h3>
+              <h2 className="cs-h2">Wireframes & implementation notes</h2>
               <p className="text-foreground/80 mb-4">We translated insights into Figma wireframes and handed a precise implementation brief to the media/LMS teams (MyUni). Sinead's Google Sheets framework helped us turn free-form feedback into clear, testable requirements.</p>
               <div className="aspect-video">
-                <iframe style={{border: '1px solid rgba(0, 0, 0, 0.1)'}} width="800" height="450" src="https://embed.figma.com/design/F476boAOQLIeuZ2HbbBNH2/Proposed-new-Orientation--post-workshop-?node-id=0-1&embed-host=share" allowFullScreen className="w-full h-full rounded-lg"></iframe>
+                <iframe title="Figma file: proposed new orientation" style={{border: '1px solid rgba(0, 0, 0, 0.1)'}} width="800" height="450" src="https://embed.figma.com/design/F476boAOQLIeuZ2HbbBNH2/Proposed-new-Orientation--post-workshop-?node-id=0-1&embed-host=share" allowFullScreen className="w-full h-full rounded-lg"></iframe>
               </div>
             </section>
             <section id="iterations" className="cs-section">
-                <h3 className="cs-h2">Iterations beyond the workshop</h3>
+                <h2 className="cs-h2">Iterations beyond the workshop</h2>
                 <p className="text-foreground/80 mb-4">The work continued—technology and policy shifted, so did the UX. We introduced cue boxes, refined assessment timelines, and explored ChatGPT integration for targeted student support.</p>
                 <div className="iphone-row">
                     <Image src="https://i.imgur.com/8X3YxWz.png" alt="Iteration 1" width={200} height={400} className="rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/8X3YxWz.png'))} />
@@ -220,25 +220,25 @@ export default function OuaOrientationRedesignPage() {
                 </div>
             </section>
             <section id="assessments_modules" className="cs-section">
-              <h3 className="cs-h2">Assessment overview & module pages</h3>
-              <h4 className="font-semibold text-lg mb-2">Assessment overview</h4>
+              <h2 className="cs-h2">Assessment overview & module pages</h2>
+              <h3 className="font-semibold text-lg mb-2">Assessment overview</h3>
               <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                   <li>Direction & cue boxes standardised to the UoA style guide</li>
                   <li>Timeline evolved from coloured placeholders to an editable table</li>
                   <li>Academic integrity overview (thanks, Dani)</li>
               </ul>
-               <h4 className="font-semibold text-lg mt-4 mb-2">Welcome to Module pages</h4>
+               <h3 className="font-semibold text-lg mt-4 mb-2">Welcome to Module pages</h3>
               <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                   <li>Replaced old support boxes with targeted cue boxes (thanks, Alexis)</li>
                   <li>Cleaner, less cluttered entry experience</li>
               </ul>
             </section>
             <section id="learnings" className="cs-section">
-              <h3 className="cs-h2">Learnings, appreciation & reflection</h3>
+              <h2 className="cs-h2">Learnings, appreciation & reflection</h2>
               <p className="text-foreground/80">This project was an exercise in iterative design (Buxton, 2007), grounded in a students-as-partners approach (Healey et al., 2016) and guided by principles of simplicity (Hick's Law, 2007) and user-centred thinking (Norman, 2013). The feedback loops informed every enhancement, and the partnership with students provided an evidence base that elevated the final experience. It proved that virtual environments can foster deep, meaningful collaboration—a learning that now informs my entire design practice. I am particularly grateful to my colleague Sinead, whose expertise and collaborative spirit were invaluable, and to Marziah for her crucial role in organising student engagement. My thanks also go to the Media team, Learning Designers, and Digital Education Officers whose collective efforts were pivotal to the project's success.</p>
             </section>
              <section id="references" className="cs-section">
-                <h3 className="cs-h2">References</h3>
+                <h2 className="cs-h2">References</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 text-sm">
                   <li>Buxton, B. (2007). <em>Sketching User Experiences</em>. Morgan Kaufmann.</li>
                   <li>Goodman, E., Kuniavsky, M., & Moed, A. (2012). <em>Observing the User Experience</em>. Elsevier.</li>
@@ -257,22 +257,22 @@ export default function OuaOrientationRedesignPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Scope</h4>
+                    <h3 className="font-semibold mb-1">Scope</h3>
                     <p className="text-muted-foreground">A ground-up rethink of the OUA orientation sequence: evaluate the current experience, co-design with students, prototype in Figma, and iterate from real feedback. Outcomes: clearer home/orientation hub, streamlined navigation, stronger wayfinding (cue boxes), and an implementation blueprint for the media/LMS teams.</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                     <p className="text-muted-foreground">August 2021 to October 2021 (8 Weeks)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Team</h4>
+                    <h3 className="font-semibold mb-1">Team</h3>
                      <p className="text-muted-foreground">Tim Klapdor (Manager), Sinead O'Brien (Colleague)</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">Miro, Jira, Canvas LMS, Zoom, Google Docs/Forms, Figma</p>
                 </div>
             </CardContent>
@@ -321,7 +321,7 @@ export default function OuaOrientationRedesignPage() {
         </Dialog>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Interested in improving online learning experiences?</h3>
+        <h2 className="cs-h2">Interested in improving online learning experiences?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">I can walk you through the research artefacts and testing process on request.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

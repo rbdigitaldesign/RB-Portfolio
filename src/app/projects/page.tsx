@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Projects — Rich Bartlett',
-  description: 'Learning Design and UX case studies by Rich Bartlett.',
+  description: 'Product design, UX and learning design case studies by Rich Bartlett.',
 };
 
 export default function ProjectsPage() {
@@ -21,7 +21,7 @@ export default function ProjectsPage() {
           Projects
         </p>
         <h1 className="text-4xl md:text-5xl font-headline font-semibold max-w-2xl leading-tight">
-          Selected work in Learning Design &amp; UX.
+          Product, UX and learning design work.
         </h1>
       </header>
 

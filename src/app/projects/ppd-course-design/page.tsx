@@ -91,18 +91,18 @@ export default function PpdCourseDesignPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="intro">
-                <h3 className="cs-h2">Project scope & tools</h3>
+                <h2 className="cs-h2">Project scope & tools</h2>
                  <p className="text-foreground/80 mb-4">
                     The Personal Professional Development course equips students with practical professional skills and a strong sense of professional identity. It blends theory with application so learners can navigate ethics, build personal learning ecosystems, and work cooperatively.
                 </p>
-                <h4 className="font-semibold mb-2">Tools</h4>
+                <h3 className="font-semibold mb-2">Tools</h3>
                 <p className="text-muted-foreground">Canva · Canvas (LMS) · Zoom</p>
             </section>
             
             <Separator />
             
             <section id="team" className="cs-section">
-                <h3 className="cs-h2">Team & timeline</h3>
+                <h2 className="cs-h2">Team & timeline</h2>
                  <p className="text-foreground/80">
                     <strong>Course Authors</strong> — Stella Bachtis, Rea Bachtis<br/>
                     <strong>Learning Designers</strong> — Andrew Beatton, Richard Bartlett, Danielle Rhianna Lemieux, Tim Klapdor<br/>
@@ -114,7 +114,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
 
             <section id="process" className="cs-section">
-                <h3 className="cs-h2">Process overview</h3>
+                <h2 className="cs-h2">Process overview</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Course alignment</li>
                     <li>PPD personas</li>
@@ -128,7 +128,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
 
             <section id="alignment" className="cs-section">
-                <h3 className="cs-h2">Constructive alignment</h3>
+                <h2 className="cs-h2">Constructive alignment</h2>
                 <p className="text-foreground/80">We began with a full constructive alignment pass—mapping outcomes to assessments, weekly activities and resources across 12 weeks.</p>
                 <Image src="https://i.imgur.com/d7AFaMh.jpeg" alt="12-week PPD planning board: outcomes, assessments and weekly tasks" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/d7AFaMh.jpeg'))} />
                 <p className="text-foreground/80 mt-4">Assessments scaffold into a final portfolio that evidences growth and readiness for the business environment. A week-by-week guide clarifies expectations and milestones. Design was iteratively refined via stakeholder feedback and collaboration.</p>
@@ -137,7 +137,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
             
             <section id="concept_map" className="cs-section">
-                <h3 className="cs-h2">Concept map</h3>
+                <h2 className="cs-h2">Concept map</h2>
                 <p className="text-foreground/80">The initial planning board was distilled into a concept map—a navigable, student-friendly visual that keeps the structure obvious and the journey clear.</p>
                 <Image src="https://i.imgur.com/WRbjIbv.jpeg" alt="Concept map simplifying the PPD course structure for students" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/WRbjIbv.jpeg'))} />
                 <p className="text-foreground/80 mt-4">The map emphasises hierarchy, colour and flow so learners can see how topics connect and where they're heading each week.</p>
@@ -146,7 +146,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
 
             <section id="artefacts" className="cs-section">
-                <h3 className="cs-h2">Key design artefacts — the PPD cycle</h3>
+                <h2 className="cs-h2">Key design artefacts — the PPD cycle</h2>
                 <p className="text-foreground/80">Lesson 1.1 introduces the Personal Professional Development cycle that frames the course. We evolved it from sketch → mock → animated final, in partnership with the media team.</p>
                 <div className="ppd-cycle-trio my-4">
                     {[
@@ -172,7 +172,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
             
             <section id="personas" className="cs-section">
-                <h3 className="cs-h2">Personas & narrative</h3>
+                <h2 className="cs-h2">Personas & narrative</h2>
                 <div className="cs-callout">
                   <p className="text-foreground/80">Story drives memory (Simmons, 2006), so we embedded a light narrative through two personas—Sarah and Alex—inspired by 16personalities MBTI patterns. Students follow their choices across Determine → Develop → Grow → Reflect → Apply and map their own growth alongside.</p>
                 </div>
@@ -185,7 +185,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
 
             <section id="ux_copy" className="cs-section">
-                <h3 className="cs-h2">UX copy & student resources</h3>
+                <h2 className="cs-h2">UX copy & student resources</h2>
                 <p className="text-foreground/80">We wrote UX copy to make optional resources feel invitational, not remedial—"Dive into PPD with selected reads that mirror the diversity and potential of your personal growth journey."</p>
                 <Image src="https://i.imgur.com/wZ7uEQO.png" alt="Student resources card and framing copy" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/wZ7uEQO.png'))} />
                 <p className="text-foreground/80 mt-4">Each resource has a short overview so learners can decide quickly what's useful and why it matters to their goals.</p>
@@ -194,7 +194,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
 
             <section id="visual_concepts" className="cs-section">
-                <h3 className="cs-h2">Visual concepts — Maslow's hierarchy</h3>
+                <h2 className="cs-h2">Visual concepts — Maslow's hierarchy</h2>
                 <p className="text-foreground/80">To reduce cognitive load, we translated text-heavy theory into concise visuals. Example: Maslow's hierarchy, using a calm monochrome palette and simple icons for fast scanning.</p>
                 <Image src="https://i.imgur.com/8T0yIKx.png" alt="Minimal, icon-based Maslow hierarchy for quick comprehension" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/8T0yIKx.png'))} />
             </section>
@@ -202,11 +202,11 @@ export default function PpdCourseDesignPage() {
             <Separator />
 
             <section id="presentations" className="cs-section">
-                <h3 className="cs-h2">Presentations (embedded)</h3>
+                <h2 className="cs-h2">Presentations (embedded)</h2>
                 <p className="text-foreground/80">We also built mini-presentations inside the LMS for targeted lessons—e.g., Professionalism (respect, dress, punctuality, time management).</p>
                 <Image src="https://i.imgur.com/3fajjWX.jpeg" alt="Professionalism mini-deck visual" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/3fajjWX.jpeg'))} />
                 <div style={{position: 'relative', width: '100%', height: 0, paddingTop: '56.25%', boxShadow: '0 2px 8px rgba(63,69,81,0.16)', marginTop: '1.2em', borderRadius: '8px', overflow: 'hidden'}}>
-                    <iframe loading="lazy" style={{position: 'absolute', width: '100%', height: '100%', top: 0, left: 0, border: 0}} src="https://www.canva.com/design/DAGF_2MTSus/L-uWgBF1JtKAwcVYdVItbw/view?embed" allowFullScreen></iframe>
+                    <iframe title="Canva presentation: PPD course design" loading="lazy" style={{position: 'absolute', width: '100%', height: '100%', top: 0, left: 0, border: 0}} src="https://www.canva.com/design/DAGF_2MTSus/L-uWgBF1JtKAwcVYdVItbw/view?embed" allowFullScreen></iframe>
                 </div>
                 <p className="mt-2"><a href="https://www.canva.com/design/DAGF_2MTSus/L-uWgBF1JtKAwcVYdVItbw/view?utm_content=DAGF_2MTSus&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener" className="text-primary hover:underline">Open the full presentation</a></p>
             </section>
@@ -214,7 +214,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
 
             <section id="assessments" className="cs-section">
-                <h3 className="cs-h2">Assessment exemplars</h3>
+                <h2 className="cs-h2">Assessment exemplars</h2>
                 <p className="text-foreground/80">Assessments build to a professional portfolio in Microsoft Sway. We supplied:<br/>a branded banner,<br/>step-by-step guidance and links,<br/>a duplicate-ready Sway template so students focus on content—not layout.</p>
                 <Image src="https://i.imgur.com/jeu3Z5y.jpeg" alt="Assessment exemplar materials for building a Sway portfolio" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/jeu3Z5y.jpeg'))} />
             </section>
@@ -222,7 +222,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
             
             <section id="visualising_data" className="cs-section">
-                <h3 className="cs-h2">Visualising data & inclusion content</h3>
+                <h2 className="cs-h2">Visualising data & inclusion content</h2>
                 <p className="text-foreground/80">We transformed raw copy on diversity and inclusion into scannable graphs/infographics with the media team—improving comprehension and retention.</p>
                 <Image src="https://i.imgur.com/Ye3mdd6.png" alt="Raw text prior to visual uplift" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/Ye3mdd6.png'))} />
                 <Image src="https://i.imgur.com/nfzOA70.png" alt="Final infographic and graph set used in the LMS" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/nfzOA70.png'))} />
@@ -231,7 +231,7 @@ export default function PpdCourseDesignPage() {
             <Separator />
 
              <section id="references" className="cs-section">
-                <h3 className="cs-h2">References</h3>
+                <h2 className="cs-h2">References</h2>
                 <p className="text-foreground/80">Simmons, A. (2006). The Story Factor: Inspiration, Influence and Persuasion Through the Art of Storytelling. Basic Books.</p>
             </section>
         </main>
@@ -243,17 +243,17 @@ export default function PpdCourseDesignPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <section id="intro-aside">
-                    <h4 className="font-semibold mb-1">Scope</h4>
+                    <h3 className="font-semibold mb-1">Scope</h3>
                     <p className="text-muted-foreground">The Personal Professional Development course equips students with practical professional skills and a strong sense of professional identity. It blends theory with application so learners can navigate ethics, build personal learning ecosystems, and work cooperatively.</p>
                 </section>
                 <Separator />
                  <section id="tools">
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                     <p className="text-muted-foreground">Canva · Canvas (LMS) · Zoom</p>
                 </section>
                 <Separator />
                 <section id="team-aside">
-                    <h4 className="font-semibold mb-1">Team & Timeline</h4>
+                    <h3 className="font-semibold mb-1">Team & Timeline</h3>
                     <p className="text-muted-foreground">
                         <strong>Authors:</strong> Stella Bachtis, Rea Bachtis<br/>
                         <strong>Designers:</strong> Andrew Beatton, Richard Bartlett, Danielle Rhianna Lemieux, Tim Klapdor<br/>
@@ -309,7 +309,7 @@ export default function PpdCourseDesignPage() {
 
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Need help translating complex ideas into engaging learning?</h3>
+        <h2 className="cs-h2">Need help translating complex ideas into engaging learning?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">I can walk through the process of designing learner-centric educational experiences.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

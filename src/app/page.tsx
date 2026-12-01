@@ -4,6 +4,8 @@ import Image from 'next/image';
 import { ArrowRight, ChevronDown, ExternalLink, Award } from 'lucide-react';
 import { CredentialsStrip } from '@/components/credentials-strip';
 import projectsData from '@/data/projects.json';
+import { FEATURED_SLUGS } from '@/data/featured';
+import { HowIWork } from '@/components/how-i-work';
 import { getAllPosts } from '@/lib/content';
 import type { Project } from '@/lib/types';
 import { ScrollReveal } from '@/components/scroll-reveal';
@@ -11,35 +13,16 @@ import { HeroParallax } from '@/components/hero-parallax';
 
 export const revalidate = 86400; // Rebuild at most once per day
 
-function seededRandom(seed: number) {
-  let s = seed >>> 0;
-  return () => {
-    s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
-    return s / 0x100000000;
-  };
-}
-
-function getDailyFeaturedProjects(projects: Project[], count = 4): Project[] {
-  const eligible = projects.filter(
-    (p) => p.featured && (!p.status || p.status === 'published')
+function getFeaturedProjects(projects: Project[]): Project[] {
+  const bySlug = new Map(projects.map((p) => [p.slug, p]));
+  return FEATURED_SLUGS.map((slug) => bySlug.get(slug)).filter(
+    (p): p is Project => !!p && (!p.status || p.status === 'published')
   );
-  const today = new Date();
-  const seed =
-    today.getUTCFullYear() * 10000 +
-    (today.getUTCMonth() + 1) * 100 +
-    today.getUTCDate();
-  const rand = seededRandom(seed);
-  const shuffled = [...eligible];
-  for (let i = shuffled.length - 1; i > 0; i--) {
-    const j = Math.floor(rand() * (i + 1));
-    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-  }
-  return shuffled.slice(0, count);
 }
 
 export default function Home() {
   const allProjects = projectsData as Project[];
-  const featuredProjects = getDailyFeaturedProjects(allProjects);
+  const featuredProjects = getFeaturedProjects(allProjects);
 
   const recentPosts = getAllPosts().slice(0, 3);
 
@@ -50,24 +33,24 @@ export default function Home() {
         <div />
         <div className="max-w-7xl w-full mx-auto">
           <p className="text-sm font-medium text-white/80 uppercase tracking-widest mb-8" style={{ textShadow: '0 1px 4px rgba(0,0,0,0.5)' }}>
-            Learning Designer &amp; UX — Adelaide, Australia
+            Product, UX and learning design. Adelaide, Australia
           </p>
           <h1
             className="max-w-5xl font-headline font-semibold tracking-tight text-white"
             style={{ fontSize: 'clamp(2.8rem, 7.5vw, 6.5rem)', lineHeight: 1.03, letterSpacing: '-0.02em', textShadow: '0 2px 8px rgba(0,0,0,0.4)' }}
           >
-            Where UX meets<br />
-            learning design.
+            Designing digital experiences<br />
+            people can actually use.
           </h1>
           <div className="mt-10 flex flex-wrap gap-6 items-center">
             <Link
               href="/projects"
-              className="inline-flex items-center gap-2 bg-white text-foreground px-6 py-3 text-sm font-medium hover:bg-white/90 transition-opacity rounded-sm"
+              className="inline-flex items-center gap-2 bg-white text-neutral-900 px-6 py-3 text-sm font-medium hover:bg-neutral-100 transition-colors rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black/40"
             >
-              View selected work <ArrowRight size={15} />
+              View selected work <ArrowRight size={15} aria-hidden="true" />
             </Link>
             <div className="flex flex-wrap gap-x-5 gap-y-1 text-base font-medium text-white/90" style={{ textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-              <span>15+ yrs across tech, UX &amp; learning</span>
+              <span>15+ years across tech, UX and learning</span>
               <span className="hidden sm:inline">·</span>
               <a
                 href="https://www.advance-he.ac.uk/fellowship"
@@ -94,7 +77,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 md:px-16 py-14">
           <div className="flex items-baseline justify-between">
             <h2 className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
-              Selected Work
+              Selected work
             </h2>
             <Link
               href="/projects"
@@ -132,24 +115,36 @@ export default function Home() {
                   <span className="text-xs font-mono text-muted-foreground mb-4 block">
                     0{i + 1}
                   </span>
-                  <div className="flex flex-wrap gap-3 mb-4">
-                    {(project.tags ?? []).slice(0, 2).map((tag) => (
-                      <span
-                        key={tag}
-                        className="text-xs font-medium text-muted-foreground uppercase tracking-wider"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
                   <h3 className="text-2xl md:text-3xl font-headline font-semibold leading-snug group-hover:text-accent transition-colors mb-4">
                     {project.title}
                   </h3>
-                  <p className="text-muted-foreground leading-relaxed mb-6 line-clamp-3">
+                  <p className="text-muted-foreground leading-relaxed mb-5 line-clamp-3">
                     {project.summary}
                   </p>
+                  <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm mb-5">
+                    <dt className="text-muted-foreground">Role</dt>
+                    <dd className="text-foreground">{project.role}</dd>
+                    {project.platform && (
+                      <>
+                        <dt className="text-muted-foreground">Platform</dt>
+                        <dd className="text-foreground">{project.platform}</dd>
+                      </>
+                    )}
+                  </dl>
+                  {project.methods && project.methods.length > 0 && (
+                    <ul className="flex flex-wrap gap-2 mb-6 list-none m-0 p-0" aria-label="Methods">
+                      {project.methods.slice(0, 3).map((method) => (
+                        <li
+                          key={method}
+                          className="text-xs text-muted-foreground border border-border px-2 py-0.5 rounded-sm"
+                        >
+                          {method}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                   <span className="inline-flex items-center gap-2 text-sm font-medium text-accent">
-                    Read case study <ArrowRight size={14} />
+                    Read case study <ArrowRight size={14} aria-hidden="true" />
                   </span>
                 </div>
               </div>
@@ -157,6 +152,9 @@ export default function Home() {
           </ScrollReveal>
         ))}
       </section>
+
+      {/* ── How I work ────────────────────────────────────────────── */}
+      <HowIWork />
 
       {/* ── Credentials strip ─────────────────────────────────────── */}
       <CredentialsStrip />
@@ -200,7 +198,7 @@ export default function Home() {
                 engaging online courses at Adelaide University.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-8">
-                Outside of that, I consult on UX and product design — helping teams build things
+                Outside of that, I consult on UX and product design, helping teams build things
                 that are both useful and genuinely enjoyable to use.
               </p>
               <Link
@@ -220,7 +218,7 @@ export default function Home() {
           <section className="max-w-7xl mx-auto px-6 md:px-16 py-20">
             <div className="flex items-baseline justify-between mb-12">
               <h2 className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
-                Recent Writing
+                Recent writing
               </h2>
               <Link
                 href="/blog"
@@ -230,49 +228,32 @@ export default function Home() {
               </Link>
             </div>
 
-            {/* Desktop list */}
-            <div className="hidden md:block divide-y divide-border">
+            {/* One list for every viewport, so assistive tech and reader mode see each post once */}
+            <ul className="divide-y divide-border list-none m-0 p-0">
               {recentPosts.map((post) => (
-                <Link
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  className="group flex items-baseline gap-10 py-7 hover:bg-muted/20 -mx-6 px-6 transition-colors"
-                >
-                  <span className="text-sm font-mono text-muted-foreground whitespace-nowrap w-10 shrink-0">
-                    {new Date(post.date).getFullYear()}
-                  </span>
-                  <div className="flex-1 min-w-0">
-                    <span className="font-headline font-semibold text-xl group-hover:text-accent transition-colors leading-snug">
-                      {post.title}
+                <li key={post.slug}>
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    className="group flex flex-col md:flex-row md:items-baseline gap-2 md:gap-10 py-6 md:py-7 hover:bg-muted/20 -mx-6 px-6 transition-colors"
+                  >
+                    <span className="text-sm font-mono text-muted-foreground whitespace-nowrap md:w-10 shrink-0">
+                      {new Date(post.date).getFullYear()}
                     </span>
-                    <p className="text-sm text-muted-foreground mt-1 line-clamp-1">{post.summary}</p>
-                  </div>
-                  <ArrowRight
-                    size={16}
-                    className="text-muted-foreground/30 group-hover:text-accent transition-colors shrink-0"
-                  />
-                </Link>
+                    <span className="flex-1 min-w-0">
+                      <span className="font-headline font-semibold text-lg md:text-xl group-hover:text-accent transition-colors leading-snug block">
+                        {post.title}
+                      </span>
+                      <span className="text-sm text-muted-foreground mt-1 block line-clamp-2 md:line-clamp-1">{post.summary}</span>
+                    </span>
+                    <ArrowRight
+                      size={16}
+                      aria-hidden="true"
+                      className="hidden md:block text-muted-foreground/30 group-hover:text-accent transition-colors shrink-0"
+                    />
+                  </Link>
+                </li>
               ))}
-            </div>
-
-            {/* Mobile horizontal scroll cards */}
-            <div className="md:hidden flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory -mx-6 px-6">
-              {recentPosts.map((post) => (
-                <Link
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  className="snap-start shrink-0 w-72 border border-border p-6 hover:border-accent/50 transition-colors rounded-sm"
-                >
-                  <span className="text-xs font-mono text-muted-foreground block mb-3">
-                    {new Date(post.date).getFullYear()}
-                  </span>
-                  <span className="font-headline font-semibold text-lg leading-snug block mb-2">
-                    {post.title}
-                  </span>
-                  <p className="text-sm text-muted-foreground line-clamp-3">{post.summary}</p>
-                </Link>
-              ))}
-            </div>
+            </ul>
           </section>
         </ScrollReveal>
       )}

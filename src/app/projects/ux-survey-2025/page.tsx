@@ -98,9 +98,9 @@ export default function UxSurveyCaseStudyPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
               UX Survey of Learning Design Practice — LEI & TIU 2025
-            </h1>
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               A quick pulse on practices, confidence, barriers, and platform preferences
             </p>
@@ -122,19 +122,19 @@ export default function UxSurveyCaseStudyPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="overview">
-                <h3 className="cs-h2">Project overview</h3>
+                <h2 className="cs-h2">Project overview</h2>
                 <div className="cs-callout"><p className="text-foreground/80">{projectContent.overview}</p></div>
             </section>
 
             <section id="method" className="cs-section">
-                <h3 className="cs-h2">Method</h3>
+                <h2 className="cs-h2">Method</h2>
                 <div className="space-y-4 text-foreground/80">
                     <div>
-                        <h4 className="cs-h3">Live Poll (LEI)</h4>
+                        <h3 className="cs-h3">Live Poll (LEI)</h3>
                         <p>{projectContent.method.live}</p>
                     </div>
                     <div>
-                        <h4 className="cs-h3">Follow-up (TIU)</h4>
+                        <h3 className="cs-h3">Follow-up (TIU)</h3>
                         <p>{projectContent.method.followup}</p>
                     </div>
                     <p className="text-sm text-muted-foreground">{projectContent.method.note}</p>
@@ -142,26 +142,26 @@ export default function UxSurveyCaseStudyPage() {
             </section>
 
             <section id="findings" className="cs-section">
-                <h3 className="cs-h2">Key findings (LEI results)</h3>
+                <h2 className="cs-h2">Key findings (LEI results)</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.findings.map((item, i) => <li key={i}>{typeof item === 'string' ? item : JSON.stringify(item)}</li>)}
                 </ul>
             </section>
 
             <section id="implications" className="cs-section">
-                <h3 className="cs-h2">Implications</h3>
+                <h2 className="cs-h2">Implications</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.implications.map((item, i) => <li key={i}>{item}</li>)}
                 </ul>
             </section>
 
             <section id="outreach" className="cs-section">
-                <h3 className="cs-h2">Outreach status (TIU, UniSA)</h3>
+                <h2 className="cs-h2">Outreach status (TIU, UniSA)</h2>
                 <p className="text-foreground/80">{projectContent.outreach}</p>
             </section>
 
             <section id="artefacts" className="cs-section">
-                <h3 className="cs-h2">Artefacts</h3>
+                <h2 className="cs-h2">Artefacts</h2>
                  <div className="flex flex-wrap gap-4">
                     <Button asChild>
                         <a href="https://www.mentimeter.com/app/presentation/alg5s77uqr8xh113fecfb2cs8uumqze3/view?utm_source=govote&utm_medium=button&question=eeuuvpei44wt" target="_blank" rel="noopener noreferrer">
@@ -185,32 +185,32 @@ export default function UxSurveyCaseStudyPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Context</h4>
+                    <h3 className="font-semibold mb-1">Context</h3>
                     <p className="text-muted-foreground">LEI (University of Adelaide) & TIU (UniSA)</p>
                 </div>
                 <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Date</h4>
+                    <h3 className="font-semibold mb-1">Date</h3>
                     <p className="text-muted-foreground">28 May 2025 (live poll); Jotform to follow</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Facilitators</h4>
+                    <h3 className="font-semibold mb-1">Facilitators</h3>
                     <p className="text-muted-foreground">Rich Bartlett, Kelli Knuth, Tim Churchward, Alex Price</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">Mentimeter, Jotform</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Audience</h4>
+                    <h3 className="font-semibold mb-1">Audience</h3>
                      <p className="text-muted-foreground">Learning Designers and adjacent roles</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Focus</h4>
+                    <h3 className="font-semibold mb-1">Focus</h3>
                      <p className="text-muted-foreground">Practices, confidence, experience, support preferences, barriers, platform preference</p>
                 </div>
             </CardContent>
@@ -260,7 +260,7 @@ export default function UxSurveyCaseStudyPage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Interested in this research?</h3>
+        <h2 className="cs-h2">Interested in this research?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">This case study is a living document. Feel free to reach out if you have any questions or would like to discuss the findings.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

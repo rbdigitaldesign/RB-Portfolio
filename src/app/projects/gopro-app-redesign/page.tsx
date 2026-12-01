@@ -39,12 +39,12 @@ function calculateReadingTime(text: string) {
 }
 
 const BannerHeading = ({ children }: { children: React.ReactNode }) => (
-    <h4 
+    <h3 
         className="text-xl font-bold font-headline p-2 rounded-md w-full"
         style={{ backgroundColor: '#568f90', color: 'white' }}
     >
         {children}
-    </h4>
+    </h3>
 );
 
 export default function GoProProjectPage() {
@@ -89,16 +89,40 @@ export default function GoProProjectPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
-              GoPro App Redesign
-            </h1>
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+              Making GoPro fun and easy for all
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-              making gopro fun and easy for all
+              An iOS app concept that makes creating and sharing from fresh footage faster and clearer.
             </p>
             <p className="text-sm text-muted-foreground mt-2">Estimated reading time: {readingTime} minutes</p>
         </div>
       </header>
-      
+
+      {/* At a glance */}
+      <section aria-labelledby="glance-heading" className="mb-12">
+        <h2 id="glance-heading" className="sr-only">At a glance</h2>
+        <p className="text-sm text-muted-foreground mb-4">Concept project. Academy XI student brief, not shipped. Research and testing were real, the client was not.</p>
+        <dl className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 border-y border-border py-6 text-sm">
+          <div>
+            <dt className="text-muted-foreground mb-1">Outcome</dt>
+            <dd className="font-medium">Hi-fi prototype tested with 10 participants, 100% task completion, average session 13:52 (unmoderated, desktop). Details in the testing section.</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Role</dt>
+            <dd className="font-medium">UX and UI designer, solo project</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Timeframe</dt>
+            <dd className="font-medium">1 March to 16 April 2021, 6 weeks</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Tools</dt>
+            <dd className="font-medium">Figma, Miro, Adobe Illustrator</dd>
+          </div>
+        </dl>
+      </section>
+
       <div className="grid lg:grid-cols-4 gap-12">
         <aside className="hidden lg:block lg:col-span-1">
           <CaseStudyTOC items={[
@@ -116,7 +140,7 @@ export default function GoProProjectPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="scope">
-                <h3 className="cs-h2">Project Scope & Constraints</h3>
+                <h2 className="cs-h2">Project Scope & Constraints</h2>
                 <div className="space-y-4 text-foreground/80">
                   <p><strong>Brief:</strong> I developed an iOS app concept for GoPro that addresses current app limitations and appeals to millennials—differentiating from instagram, vsco, snapchat.</p>
                   <p><strong>Constraints:</strong> must be iOS-compatible; suggested tech must exist now or within 12 months.</p>
@@ -130,15 +154,15 @@ export default function GoProProjectPage() {
                 </div>
             </section>
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">The Problem</h3>
+                <h2 className="cs-h2">The Problem</h2>
                  <p className="text-foreground/80">Creating an auto-movie felt slow and opaque (vs QUIKSTORY); overall usability, feature clarity and usefulness needed to improve to encourage in-app editing.</p>
             </section>
             <section id="solution" className="cs-section">
-                <h3 className="cs-h2">The Solution</h3>
+                <h2 className="cs-h2">The Solution</h2>
                 <div className="cs-callout"><p className="text-foreground/80">A redesigned magic movie flow with clearer entry points, faster assembly, stronger feedback, and supportive features (e.g., cloud import, learning content, social/shop). The hi-fi prototype achieved <strong>SUS 84.25</strong> (≈ 80th percentile, graded A) with positive feedback on intuitiveness and usefulness.</p></div>
             </section>
             <section id="design-process" className="cs-section">
-                <h3 className="cs-h2">Design Process</h3>
+                <h2 className="cs-h2">Design Process</h2>
                 <div className="space-y-6 text-foreground/80">
                   <p>I followed the Double Diamond model: 1) Discover → 2) Define → 3) Develop → 4) Deliver.</p>
                   
@@ -153,7 +177,7 @@ export default function GoProProjectPage() {
                     </div>
                      <p className="mt-4"><strong>Selected research highlights:</strong></p>
                      <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
-                        <li><strong>Surveys (n=5):</strong> 75% did not use the app to edit/create; average GoPro use ~2.4 times/month; largest group 25–34.</li>
+                        <li><strong>Surveys (n=5):</strong> 75% did not use the app to edit/create; average GoPro use ~2.4 times/month; largest group 25 to 34.</li>
                         <li><strong>Interviews:</strong> frequent outdoor use (diving/surf/skate/family); common connectivity issues ("NoGo" nickname); misconceptions about app capabilities.</li>
                         <li><strong>Contextual task:</strong> end-to-end ~25 minutes with rising frustration—clear scope for simplification.</li>
                         <li><strong>Competitors:</strong> most free/freemium; auto-movie features present elsewhere; value in third-party cloud import, music options, video/music editors; overlap with hardware-linked apps (DJI GO 4, Dive+).</li>
@@ -196,10 +220,10 @@ export default function GoProProjectPage() {
                 </div>
             </section>
              <section id="testing" className="cs-section">
-                <h3 className="cs-h2">Testing & Results</h3>
+                <h2 className="cs-h2">Testing & Results</h2>
                 <div className="space-y-4 text-foreground/80">
                   <div>
-                    <h4 className="cs-h3">Heuristic Review (Selected)</h4>
+                    <h3 className="cs-h3">Heuristic Review (Selected)</h3>
                     <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
                       <li>No clear home (user control & freedom)</li>
                       <li>Missing in-app guidance (help & documentation)</li>
@@ -208,7 +232,7 @@ export default function GoProProjectPage() {
                     </ul>
                   </div>
                    <div>
-                    <h4 className="cs-h3">Design Principles</h4>
+                    <h3 className="cs-h3">Design Principles</h3>
                     <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
                         <li>Consistency with GoPro language/labels/colour</li>
                         <li>Deference to content (iOS HIGs)</li>
@@ -218,7 +242,7 @@ export default function GoProProjectPage() {
                     </ul>
                   </div>
                   <div>
-                    <h4 className="cs-h3">Testing Methods & Metrics</h4>
+                    <h3 className="cs-h3">Testing Methods & Metrics</h3>
                      <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
                         <li><strong>Methods:</strong> lo-fi (maze + in-person) → hi-fi (useberry + figma).</li>
                         <li><strong>Hi-fi participants/metrics:</strong> n=10; age 26–41; gender 50/50; 90% native English; 16 Qs; desktop; avg 13:52; 100% completion.</li>
@@ -226,7 +250,7 @@ export default function GoProProjectPage() {
                     </ul>
                   </div>
                    <div>
-                    <h4 className="cs-h3">Satisfaction Snapshots</h4>
+                    <h3 className="cs-h3">Satisfaction Snapshots</h3>
                     <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
                         <li><strong>Creating a movie:</strong> 80% happy/very satisfied; 20% neutral</li>
                         <li><strong>Adjusting volume:</strong> mixed → improvement area</li>
@@ -234,13 +258,13 @@ export default function GoProProjectPage() {
                     </ul>
                   </div>
                    <div>
-                    <h4 className="cs-h3">Interface Optimisations (from testing)</h4>
+                    <h3 className="cs-h3">Interface Optimisations (from testing)</h3>
                     <p>Checkboxes for selection; loading states between steps; consistent back button; added frames for logical continuity; pruned non-essential buttons.</p>
                   </div>
                 </div>
             </section>
              <section id="outcomes" className="cs-section">
-                <h3 className="cs-h2">Outcomes</h3>
+                <h2 className="cs-h2">Outcomes</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Faster, clearer magic movie flow and stronger feedback loops.</li>
                     <li>Quantitative improvement (SUS 84.25) with supporting qualitative comments.</li>
@@ -248,7 +272,7 @@ export default function GoProProjectPage() {
                 </ul>
             </section>
              <section id="challenges" className="cs-section">
-                <h3 className="cs-h2">Challenges & Learnings</h3>
+                <h2 className="cs-h2">Challenges & Learnings</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Remote testing quirks (mouse vs touch; prototype clickability).</li>
                     <li>Early question bias—importance of neutral task phrasing.</li>
@@ -256,7 +280,7 @@ export default function GoProProjectPage() {
                 </ul>
             </section>
              <section id="future" className="cs-section">
-                <h3 className="cs-h2">Future Iterations & Ideas</h3>
+                <h2 className="cs-h2">Future Iterations & Ideas</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Rotate/edit in landscape; prioritise most valuable mobile editing tools; explore a GoPro social channel; refine QuikStory → Magic Movie onboarding; continue accessibility checks.</li>
                 </ul>
@@ -271,37 +295,37 @@ export default function GoProProjectPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                 <div>
-                    <h4 className="font-semibold mb-1">Context</h4>
+                    <h3 className="font-semibold mb-1">Context</h3>
                     <p className="text-muted-foreground">Academy XI Student Brief (Concept Project)</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Target Audience</h4>
+                    <h3 className="font-semibold mb-1">Target Audience</h3>
                      <p className="text-muted-foreground">Millennials capturing/sharing adventure content</p>
                 </div>
                  <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Role</h4>
-                    <p className="text-muted-foreground">Team Leader & Client Contact; UX Researcher; UI Designer; Collaborative Presenter</p>
+                    <h3 className="font-semibold mb-1">Role</h3>
+                    <p className="text-muted-foreground">Solo project: UX research, wireframing, UI design, prototyping and usability testing</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Tools</h4>
+                    <h3 className="font-semibold mb-1">Tools</h3>
                      <p className="text-muted-foreground">Figma, Miro, Canva, Zoom, Maze, Useberry, Slack, Google Suite</p>
                 </div>
                 <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Timeline</h4>
+                    <h3 className="font-semibold mb-1">Timeline</h3>
                      <p className="text-muted-foreground">1 March – 16 April 2021 (6 weeks) → Discover & Research ~2 weeks; Design & Testing ~4 weeks</p>
                 </div>
                  <Separator />
                  <div>
-                    <h4 className="font-semibold mb-1">Device</h4>
+                    <h3 className="font-semibold mb-1">Device</h3>
                      <p className="text-muted-foreground">iOS (iPhone 11 Pro, 375 × 812)</p>
                 </div>
                  <Separator />
                 <div>
-                    <h4 className="font-semibold mb-1">Deliverables</h4>
+                    <h3 className="font-semibold mb-1">Deliverables</h3>
                      <p className="text-muted-foreground">Lo-fi & hi-fi prototypes; usability tests; SUS survey; report</p>
                 </div>
             </CardContent>
@@ -350,7 +374,7 @@ export default function GoProProjectPage() {
       </section>
 
       <Card className="mt-24 text-center p-8 md:p-12">
-        <h3 className="cs-h2">Interested in the process behind the polish?</h3>
+        <h2 className="cs-h2">Interested in the process behind the polish?</h2>
         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">I can walk you through research artefacts and test recordings on request.</p>
         <Button asChild>
             <Link href="/contact">Contact me</Link>

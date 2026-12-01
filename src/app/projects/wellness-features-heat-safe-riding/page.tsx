@@ -87,7 +87,7 @@ export default function WellnessFeaturesPage() {
       <CaseStudyHeader slug="wellness-features-heat-safe-riding" />
       <ProjectNavigation 
           prevProject={{slug: 'gopro-app-redesign'}}
-          nextProject={{slug: 'bestie-health-club'}}
+          nextProject={{slug: 'portrait-pals'}}
       />
       <header className="mb-12">
         <div className="relative w-full aspect-video rounded-lg overflow-hidden shadow-strong mb-8">
@@ -101,9 +101,9 @@ export default function WellnessFeaturesPage() {
             />
         </div>
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
-              Wellness features in food delivery apps — heat-safe riding in a warming city
-            </h1>
+            <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
+              Wellness features in food delivery apps: heat-safe riding in a warming city
+            </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               Humanitech brief: empower communities via technology in the face of climate change.
             </p>
@@ -113,7 +113,31 @@ export default function WellnessFeaturesPage() {
             <Badge>Case study</Badge> <Badge>Prototype</Badge> <Badge>Usability testing</Badge>
         </div>
       </header>
-      
+
+      {/* At a glance */}
+      <section aria-labelledby="glance-heading" className="mb-12">
+        <h2 id="glance-heading" className="sr-only">At a glance</h2>
+        <p className="text-sm text-muted-foreground mb-4">Concept project. Academy XI student brief set by Humanitech (Australian Red Cross), not shipped. Research and testing were real, the client relationship was part of the course.</p>
+        <dl className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 border-y border-border py-6 text-sm">
+          <div>
+            <dt className="text-muted-foreground mb-1">Outcome</dt>
+            <dd className="font-medium">Two rounds of testing, 8 mid-fi and 12 hi-fi tests (6 moderated, 6 unmoderated, including riders), each round feeding a named set of iterations. Details under Deliver.</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Role</dt>
+            <dd className="font-medium">Team lead and client contact, UX researcher, UI designer, co-presenter</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Timeframe</dt>
+            <dd className="font-medium">6 weeks, 2021</dd>
+          </div>
+          <div>
+            <dt className="text-muted-foreground mb-1">Tools</dt>
+            <dd className="font-medium">Figma, Miro, Canva, UseBerry, Trello</dd>
+          </div>
+        </dl>
+      </section>
+
       <div className="grid lg:grid-cols-4 gap-12">
         <aside className="hidden lg:block lg:col-span-1">
           <CaseStudyTOC items={[
@@ -133,16 +157,16 @@ export default function WellnessFeaturesPage() {
 
         <main className="lg:col-span-2 space-y-12">
             <section id="intro">
-                <h3 className="cs-h2">Project scope & team</h3>
+                <h2 className="cs-h2">Project scope & team</h2>
                 <p className="text-foreground/80">Humanitech's brief (Australian Red Cross):
 Define what it means to empower a community through technology; identify themes worth exploring; map lived experience; develop concepts; and prototype solutions that prioritise psychosocial wellbeing and livelihoods.</p>
             </section>
             <section id="problem" className="cs-section">
-                <h3 className="cs-h2">Problem & design challenge</h3>
+                <h2 className="cs-h2">Problem & design challenge</h2>
                 <div className="cs-callout"><p className="text-foreground/80"><strong>Problem:</strong> Climate change is increasing the frequency and intensity of heatwaves in Australian cities. Riders working outdoors are vulnerable; safety features are fragmented or absent in their day-to-day tools.<br/><br/><strong>Design challenge:</strong> How might we, through technology, empower urban communities—in our case, delivery riders—to better respond to extreme heat?</p></div>
             </section>
             <section id="process" className="cs-section">
-                <h3 className="cs-h2">Process at a glance</h3>
+                <h2 className="cs-h2">Process at a glance</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li><strong>Discover</strong> — desk research, field interviews in Adelaide/Perth/Hong Kong, stakeholder review.</li>
                     <li><strong>Define</strong> — affinity mapping, problem scale, personas, journey.</li>
@@ -151,25 +175,25 @@ Define what it means to empower a community through technology; identify themes 
                 </ul>
             </section>
             <section id="discover" className="cs-section">
-                <h3 className="cs-h2">Discover — research & rider voices</h3>
+                <h2 className="cs-h2">Discover — research & rider voices</h2>
                 <p className="text-foreground/80">We began broad (heat risk & public-health literature), then narrowed to delivery riders as a high-exposure group we could reach quickly for research.</p>
-                <h4 className="font-bold font-headline text-lg mt-4 mb-2">Fieldwork</h4>
+                <h3 className="font-bold font-headline text-lg mt-4 mb-2">Fieldwork</h3>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>14 interviews with Deliveroo/UberEats riders (street intercepts, café approaches, Facebook group outreach).</li>
                     <li>66% reported being negatively affected by heat during work.</li>
                     <li>78% said platforms could do more for their health/wellbeing.</li>
                     <li>81% said in-app health information could improve their experience.</li>
                 </ul>
-                <h4 className="font-bold font-headline text-lg mt-4 mb-2">Outreach artefacts (video)</h4>
+                <h3 className="font-bold font-headline text-lg mt-4 mb-2">Outreach artefacts (video)</h3>
                 <p className="text-foreground/80 mb-2">Looking for riders:</p>
-                <div className="aspect-video mb-4"><iframe width="560" height="315" src="https://www.youtube.com/embed/xSmzlWvnVt8?si=TCteCA-LTC-Ywcz6" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
+                <div className="aspect-video mb-4"><iframe width="560" height="315" src="https://www.youtube.com/embed/xSmzlWvnVt8?si=TCteCA-LTC-Ywcz6" title="Video: looking for riders" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
                 <p className="text-foreground/80 mb-2">Trying to engage riders:</p>
                 <div className="aspect-video mb-4"><iframe width="560" height="315" src="https://www.youtube.com/embed/XU5NAF98wIw?si=5fhkH6Om2oDt9z7w" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
                 <p className="text-foreground/80 mb-2">A Deliveroo rider demonstrates the current app:</p>
                 <div className="aspect-video"><iframe width="560" height="315" src="https://www.youtube.com/embed/cJlyXj-KrAI?si=Gm9nadp4LoVDNstF" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
             </section>
              <section id="quotes" className="cs-section">
-                <h3 className="cs-h2">Voices from riders</h3>
+                <h2 className="cs-h2">Voices from riders</h2>
                 <div className="space-y-4">
                     <blockquote className="border-l-2 pl-4 italic">"Yes, in the summer it gets very hot doing this job so I just need to drink lots of water but sometimes I forget to fill up or the bottle gets warm." <cite className="block not-italic text-sm text-muted-foreground mt-2">— Henry, Delivery Rider</cite></blockquote>
                     <blockquote className="border-l-2 pl-4 italic">"Heat doesn't really affect me, I just need more support from the delivery company for things like when my bag breaks." <cite className="block not-italic text-sm text-muted-foreground mt-2">— Inga, Delivery Rider</cite></blockquote>
@@ -179,23 +203,23 @@ Define what it means to empower a community through technology; identify themes 
                 </div>
              </section>
             <section id="define" className="cs-section">
-                <h3 className="cs-h2">Define — insights, personas, journey</h3>
-                 <h4 className="font-bold font-headline text-lg mt-4 mb-2">Key insights</h4>
+                <h2 className="cs-h2">Define — insights, personas, journey</h2>
+                 <h3 className="font-bold font-headline text-lg mt-4 mb-2">Key insights</h3>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Riders want platforms to show they care; motivation rises with visible support.</li>
                     <li>Hydration is easily forgotten when busy; access to water & shade is inconsistent.</li>
                     <li>Knowledge gaps exist on heat stress signs and where to rest safely.</li>
                 </ul>
-                <h4 className="font-bold font-headline text-lg mt-4 mb-2">Problem scale</h4>
+                <h3 className="font-bold font-headline text-lg mt-4 mb-2">Problem scale</h3>
                 <p className="text-foreground/80">Businesses optimise for profit; charities focus on climate & wellbeing; riders prioritise earnings. Our solution needed to align incentives across that spectrum.</p>
-                <h4 className="font-bold font-headline text-lg mt-4 mb-2">Personas & journey</h4>
+                <h3 className="font-bold font-headline text-lg mt-4 mb-2">Personas & journey</h3>
                 <p className="text-foreground/80">We created primary/secondary personas and a rider journey to locate pain points (task pressure, navigation, recovery between jobs).</p>
             </section>
             <section id="develop" className="cs-section">
-                <h3 className="cs-h2">Develop — concepts, flows, mid-fi</h3>
-                <h4 className="font-bold font-headline text-lg mt-4 mb-2">Co-design & ideation</h4>
+                <h2 className="cs-h2">Develop — concepts, flows, mid-fi</h2>
+                <h3 className="font-bold font-headline text-lg mt-4 mb-2">Co-design & ideation</h3>
                 <p className="text-foreground/80">We ran Crazy-8s with our client (Humanitech), consolidated ideas via brain-writing, then prioritised in an MVP matrix (impact × effort).</p>
-                 <h4 className="font-bold font-headline text-lg mt-4 mb-2">Core concept</h4>
+                 <h3 className="font-bold font-headline text-lg mt-4 mb-2">Core concept</h3>
                  <p className="text-foreground/80">Integrate wellness features into the rider app (starting with Deliveroo):</p>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-2">
                     <li>Map markers for water, shade, sunscreen.</li>
@@ -203,7 +227,7 @@ Define what it means to empower a community through technology; identify themes 
                     <li>Quick tips on heat stress & a compact weather panel.</li>
                 </ul>
                 <section id="sketches" className="mt-8">
-                    <h4 className="font-bold font-headline text-lg mb-4">Sketch Mocks</h4>
+                    <h3 className="font-bold font-headline text-lg mb-4">Sketch Mocks</h3>
                     <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-4">
                        {sketchImages.map((img, index) => (
                          <div key={index} className="group relative cursor-pointer rounded-md overflow-hidden shadow-medium transition-transform hover:scale-105"
@@ -223,24 +247,24 @@ Define what it means to empower a community through technology; identify themes 
                        ))}
                     </div>
                </section>
-                 <h4 className="font-bold font-headline text-lg mt-8 mb-2">Mid-fi prototype (walkthrough)</h4>
-                 <div className="aspect-video mb-4"><iframe style={{border: '1px solid rgba(0, 0, 0, 0.1)'}} width="800" height="450" src="https://embed.figma.com/design/WHP6vo5uMQZOSNSITdDNU1/Redo-Mid-Fi--Delivery-Rider---Copy-?node-id=0-1&embed-host=share" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
-                 <h4 className="font-bold font-headline text-lg mt-4 mb-2">Humanitech mid-fi video with voice-over</h4>
-                 <div className="aspect-video"><iframe width="560" height="315" src="https://www.youtube.com/embed/lcVawe5UNks?si=4SdRX1zt5MBlFEdJ" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
+                 <h3 className="font-bold font-headline text-lg mt-8 mb-2">Mid-fi prototype (walkthrough)</h3>
+                 <div className="aspect-video mb-4"><iframe title="Figma file: mid-fidelity delivery rider prototype" style={{border: '1px solid rgba(0, 0, 0, 0.1)'}} width="800" height="450" src="https://embed.figma.com/design/WHP6vo5uMQZOSNSITdDNU1/Redo-Mid-Fi--Delivery-Rider---Copy-?node-id=0-1&embed-host=share" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
+                 <h3 className="font-bold font-headline text-lg mt-4 mb-2">Humanitech mid-fi video with voice-over</h3>
+                 <div className="aspect-video"><iframe width="560" height="315" src="https://www.youtube.com/embed/lcVawe5UNks?si=4SdRX1zt5MBlFEdJ" title="Video: trying to engage riders" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="w-full h-full rounded-lg"></iframe></div>
             </section>
             <section id="deliver" className="cs-section">
-                <h3 className="cs-h2">Deliver — iterations, hi-fi & tests</h3>
-                 <h4 className="font-bold font-headline text-lg mt-4 mb-2">Round 1 — mid-fi testing (8 tests: 4 moderated, 4 unmoderated)</h4>
+                <h2 className="cs-h2">Deliver — iterations, hi-fi & tests</h2>
+                 <h3 className="font-bold font-headline text-lg mt-4 mb-2">Round 1 — mid-fi testing (8 tests: 4 moderated, 4 unmoderated)</h3>
                  <p className="text-foreground/80"><strong>Findings:</strong> onboarding lacked clarity; wellness screen felt static; credits/QR redemption was confusing; slider interaction disliked; some map icons unclear.<br/><strong>Iterations</strong> simplified language, made the wellness screen dynamic, refined iconography and interactions.</p>
-                 <h4 className="font-bold font-headline text-lg mt-4 mb-2">Round 2 — hi-fi testing (12 tests: 6 moderated, 6 unmoderated incl. riders)</h4>
+                 <h3 className="font-bold font-headline text-lg mt-4 mb-2">Round 2 — hi-fi testing (12 tests: 6 moderated, 6 unmoderated incl. riders)</h3>
                  <p className="text-foreground/80"><strong>Findings:</strong> explanation of new features still needed tightening; "star" was a poor metaphor for credits; map legend ate space.<br/><strong>Iterations</strong> renamed Climate Credits → Credits; switched to coin-stack icon; removed persistent legend; improved copy and micro-interactions.</p>
-                 <h4 className="font-bold font-headline text-lg mt-4 mb-2">Hi-fi prototype</h4>
-                 <div className="w-full" style={{height: '750px'}}><iframe style={{border: '1px solid rgba(0, 0, 0, 0.1)', width: '100%', height: '100%'}} src="https://embed.figma.com/proto/ZQgjE1b0NUoU3yM7H7CKFJ/V2---Deliveroo-High-Fi?kind=proto&node-id=313-1087&page-id=0%3A1&scaling=min-zoom&viewport=114%2C815%2C0.06224198266863823&embed-host=share" allowFullScreen className="rounded-lg"></iframe></div>
+                 <h3 className="font-bold font-headline text-lg mt-4 mb-2">Hi-fi prototype</h3>
+                 <div className="w-full" style={{height: '750px'}}><iframe title="Figma prototype: high-fidelity Deliveroo rider wellness features" style={{border: '1px solid rgba(0, 0, 0, 0.1)', width: '100%', height: '100%'}} src="https://embed.figma.com/proto/ZQgjE1b0NUoU3yM7H7CKFJ/V2---Deliveroo-High-Fi?kind=proto&node-id=313-1087&page-id=0%3A1&scaling=min-zoom&viewport=114%2C815%2C0.06224198266863823&embed-host=share" allowFullScreen className="rounded-lg"></iframe></div>
             </section>
             <section id="styleguide" className="cs-section">
-                 <h3 className="cs-h2">Style guide & further considerations</h3>
+                 <h2 className="cs-h2">Style guide & further considerations</h2>
                  <p className="text-foreground/80">We sampled the Deliveroo Rider App to ensure visual fit, paired it with Australian Red Cross colours where relevant, and chose bold, distinct icons.</p>
-                 <h4 className="font-bold font-headline text-lg mt-4 mb-2">Further considerations</h4>
+                 <h3 className="font-bold font-headline text-lg mt-4 mb-2">Further considerations</h3>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Platform partnerships (Uber Eats, Foodpanda) and retail partners (7-Eleven, BP).</li>
                     <li>Optional wearables (Fitbit/Apple Watch) for passive wellness signals.</li>
@@ -248,7 +272,7 @@ Define what it means to empower a community through technology; identify themes 
                 </ul>
             </section>
             <section id="learnings" className="cs-section">
-                 <h3 className="cs-h2">Learnings & reflections</h3>
+                 <h2 className="cs-h2">Learnings & reflections</h2>
                  <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Pivot early when research access is hard; align to reachable communities.</li>
                     <li>Structure your tests—consistent scripts/metrics make results comparable.</li>
@@ -257,11 +281,11 @@ Define what it means to empower a community through technology; identify themes 
                 </ul>
             </section>
             <section id="ack" className="cs-section">
-                <h3 className="cs-h2">Acknowledgements</h3>
+                <h2 className="cs-h2">Acknowledgements</h2>
                 <p className="text-foreground/80">Thanks to Osama Mah and Ash Cheuk for collaboration, and Alastair Pryor (Humanitech) for guidance and feedback. Shout-out to mentors Jaemie (Academy Xi), Simon Woods (Data Action), and Juan Vaamonde (Cochlear).</p>
             </section>
             <section id="cta" className="cs-section">
-                <h3 className="cs-h2">View slide deck</h3>
+                <h2 className="cs-h2">View slide deck</h2>
                 <Button asChild>
                     <a href="https://www.canva.com/design/DAEdoWlWb_o/view" target="_blank" rel="noopener noreferrer">
                         Open the deck <ExternalLink className="ml-2 h-4 w-4" />
@@ -278,27 +302,27 @@ Define what it means to empower a community through technology; identify themes 
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
                  <div>
-                  <h4 className="font-semibold mb-1">Scope</h4>
+                  <h3 className="font-semibold mb-1">Scope</h3>
                   <p className="text-muted-foreground">Research technologies that empower communities, Engage affected groups and synthesise themes, Create journey maps, concepts, user flows, Build mid- and high-fidelity prototypes</p>
                 </div>
                 <Separator />
                 <div>
-                  <h4 className="font-semibold mb-1">Tools</h4>
+                  <h3 className="font-semibold mb-1">Tools</h3>
                   <p className="text-muted-foreground">Figma, Miro, Canva, Zoom, UseBerry, Trello, Slack, Google Suite</p>
                 </div>
                 <Separator />
                 <div>
-                  <h4 className="font-semibold mb-1">Team</h4>
+                  <h3 className="font-semibold mb-1">Team</h3>
                   <p className="text-muted-foreground">Osama Mah, Ash Cheuk</p>
                 </div>
                 <Separator />
                 <div>
-                  <h4 className="font-semibold mb-1">My role</h4>
+                  <h3 className="font-semibold mb-1">My role</h3>
                   <p className="text-muted-foreground">Team lead / client contact, UX researcher, UI designer, co-presenter</p>
                 </div>
                 <Separator />
                 <div>
-                  <h4 className="font-semibold mb-1">Timeline (6 weeks)</h4>
+                  <h3 className="font-semibold mb-1">Timeline (6 weeks)</h3>
                   <p className="text-muted-foreground">Discover (1.5w) · Define (1.5w) · Develop (1.5w) · Deliver (1.5w)</p>
                 </div>
             </CardContent>

@@ -1,4 +1,3 @@
-
 [
   {
     "slug": "showerboost",
@@ -21,7 +20,9 @@
     "links": {
       "live": "https://boost-flow-innovate.lovable.app/",
       "page": "/projects/showerboost"
-    }
+    },
+    "platform": "Web",
+    "methods": ["AI-assisted prototyping", "Concept design"]
   },
   {
     "slug": "gopro-app-redesign",
@@ -43,7 +44,9 @@
     "tools": ["Figma", "Miro", "Adobe Illustrator"],
     "links": {
       "page": "/projects/gopro-app-redesign"
-    }
+    },
+    "platform": "iOS",
+    "methods": ["Research", "Wireframing", "Usability testing"]
   },
   {
     "slug": "wellness-features-heat-safe-riding",
@@ -51,17 +54,7 @@
     "title": "Wellness features in food delivery apps — heat-safe riding in a warming city",
     "category": "User Experience",
     "summary": "Humanitech brief: empower communities via technology in the face of climate change. We focused on food delivery riders working in extreme heat and prototyped wellness features inside an existing rider app. Research → concepts → mid-fi → client feedback → hi-fi + testing, with clear learnings and next steps.",
-    "tags": [
-      "UX Design", 
-      "Product Design",
-      "Prototyping",
-      "Usability Testing",
-      "Health",
-      "Climate Action",
-      "Mobile",
-      "Figma",
-      "Miro"
-    ],
+    "tags": ["UX Design", "Product Design", "Prototyping", "Usability Testing", "Health", "Climate Action", "Mobile", "Figma", "Miro"],
     "coverImage": "https://i.imgur.com/DiQDBRX.png",
     "gallery": [],
     "overview": "Humanitech’s brief (Australian Red Cross): Define what it means to empower a community through technology; identify themes worth exploring; map lived experience; develop concepts; and prototype solutions that prioritise psychosocial wellbeing and livelihoods.",
@@ -72,19 +65,34 @@
     "year": 2021,
     "duration": "6 Weeks",
     "team": "Osama Mah, Ash Cheuk",
-    "tools": [
-      "Figma",
-      "Miro",
-      "Canva",
-      "Zoom",
-      "UseBerry",
-      "Trello",
-      "Slack",
-      "Google Suite"
-    ],
+    "tools": ["Figma", "Miro", "Canva", "Zoom", "UseBerry", "Trello", "Slack", "Google Suite"],
     "links": {
       "page": "/projects/wellness-features-heat-safe-riding"
-    }
+    },
+    "platform": "iOS and Android (rider app concept)",
+    "methods": ["Research", "Prototyping", "Usability testing"]
+  },
+  {
+    "slug": "portrait-pals",
+    "title": "Portrait Pals",
+    "category": "User Experience",
+    "summary": "A private, consent-first photo app for childcare centres, where the software decides who may be in a photo. In a ten-week trial with real families from October 2026.",
+    "tags": ["Mobile", "Product Design", "AI-Assisted", "Accessibility", "Privacy"],
+    "coverImage": "/images/portrait-pals/cover.jpg",
+    "gallery": [],
+    "overview": "Portrait Pals replaces the Facebook groups, WhatsApp threads and printed sheets that childcare centres use to share photos with a closed network built for one centre. Educators capture and tag photos on a shared tablet, parents get a private timeline of their own child with their friends in it, and a centre admin sees onboarding, consent and an audit trail. Photos and children’s records stay in Australia.",
+    "problem": "Consent forms cannot stop a photo travelling once it is public, so centres and schools have been responding by taking fewer photos, or none. Families lose the small everyday moments of their child’s development. The challenge was to give families more of the day while making it impossible to photograph a child whose family has not said yes.",
+    "process": "A client-side prototype shown to the centre’s committee, then a Supabase backend with row-level security, a signed trial agreement and insurance, a five-question baseline survey written to be repeated at the end of the trial, an educator training session on the centre’s own device, a laminated quick-start card checked against the code, and a staged rollout: educators first, then a few families, then the whole centre.",
+    "outcomes": "In daily use by educators and families since 1 October 2026, with the trial running to 10 December 2026 against six measures agreed with the centre in writing. Changes requested by educators and parents during the trial have shipped with a note saying who asked. The agreed measures are read with the centre at the end of the trial.",
+    "role": "Founder, product designer and front-end builder",
+    "year": 2026,
+    "duration": "April 2026 to present; trial October to December 2026",
+    "team": "Solo, with a co-developer on security and the database",
+    "tools": ["React", "Vite", "Tailwind CSS", "Supabase", "Vercel", "Web Push", "Vitest", "GitHub Actions", "Claude Code"],
+    "status": "published",
+    "featured": true,
+    "platform": "Web app on Android and iOS phones, and a shared centre tablet",
+    "methods": ["Research", "Prototyping", "Live trial"]
   },
   {
     "slug": "bestie-health-club",
@@ -151,7 +159,7 @@
       "page": "/projects/ux-survey-2025"
     }
   },
-    {
+  {
     "slug": "ux-group-user-testing",
     "title": "UX Group - User Testing Four Designs",
     "category": "User Experience",
@@ -214,7 +222,9 @@
       "live": "https://www.leipodbattle.com.au",
       "github": "https://github.com/rbdigitaldesign/LEI-Pod-Battle.git",
       "page": "/projects/rps-pod-battle"
-    }
+    },
+    "platform": "Web, phone first",
+    "methods": ["AI-assisted build", "Prototyping", "Facilitation"]
   },
   {
     "slug": "tux-for-learning-design",
@@ -238,7 +248,7 @@
       "page": "/projects/tux-for-learning-design"
     }
   },
-   {
+  {
     "slug": "canvas-quick-navigation",
     "featured": true,
     "title": "Canvas LMS Quick Navigation Bar",
@@ -276,12 +286,7 @@
     "year": 2025,
     "duration": "2-3 days",
     "team": "Dr Elysia Sokolenko, Dr Bonnie Williams, Anna Leonard",
-    "tools": [
-      "Mentimeter (AI)",
-      "Firebase Studio",
-      "Miro",
-      "Canvas (LMS)"
-    ],
+    "tools": ["Mentimeter (AI)", "Firebase Studio", "Miro", "Canvas (LMS)"],
     "links": {
       "page": "/projects/when-not-to-code"
     }

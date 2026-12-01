@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -9,25 +11,14 @@ import { CaseStudyHeader } from '@/components/case-study-header';
 
 const projects: Project[] = projectsData as Project[];
 
-// Slugs that have their own dedicated case-study pages — not rendered here
-const CASE_STUDY_SLUGS = new Set([
-  'gopro-app-redesign',
-  'wellness-features-delivery-apps',
-  'bestie-health-club',
-  'trip-approve-onboarding',
-  'flock-hackathon',
-  'personal-professional-development-course-design',
-  'oua-design-process',
-  'lms-tabbed-navigation',
-  'ux-group-user-testing',
-  'h5p-student-handbook-conversion',
-  'tux-for-learning-design',
-  'canvas-quick-navigation',
-  'expandable-references-ux',
-  'rps-pod-battle',
-  'ux-survey-2025',
-  'when-not-to-code',
-]);
+// Slugs that have their own dedicated case study page under src/app/projects/<slug>/.
+// Read from the file system so a new bespoke page never collides with this route.
+const CASE_STUDY_SLUGS = new Set(
+  fs
+    .readdirSync(path.join(process.cwd(), 'src/app/projects'), { withFileTypes: true })
+    .filter((d) => d.isDirectory() && !d.name.startsWith('[') && fs.existsSync(path.join(process.cwd(), 'src/app/projects', d.name, 'page.tsx')))
+    .map((d) => d.name)
+);
 
 export async function generateStaticParams() {
   return projects
