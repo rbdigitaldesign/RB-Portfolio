@@ -81,7 +81,7 @@ export default async function BlogPostPage({
 
       {/* Rendered content */}
       <div
-        className="prose prose-lg max-w-none prose-headings:font-headline prose-headings:font-semibold prose-a:text-accent prose-a:no-underline hover:prose-a:underline prose-blockquote:border-accent prose-img:rounded-sm blog-content"
+        className="prose prose-lg dark:prose-invert max-w-none prose-headings:font-headline prose-headings:font-semibold prose-a:text-accent prose-a:no-underline hover:prose-a:underline prose-blockquote:border-accent prose-img:rounded-sm blog-content"
         dangerouslySetInnerHTML={{ __html: post.contentHtml }}
       />
 

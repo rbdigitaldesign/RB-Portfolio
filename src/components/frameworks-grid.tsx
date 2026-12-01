@@ -113,7 +113,7 @@ export function FrameworksGrid({ frameworks }: FrameworksGridProps) {
               {active.contentHtml && (
                 <Section label="What it is">
                   <div
-                    className="prose prose-sm max-w-none"
+                    className="prose prose-sm dark:prose-invert max-w-none prose-headings:font-headline prose-headings:text-foreground prose-strong:text-foreground prose-a:text-accent prose-li:marker:text-muted-foreground"
                     dangerouslySetInnerHTML={{ __html: active.contentHtml }}
                   />
                 </Section>
