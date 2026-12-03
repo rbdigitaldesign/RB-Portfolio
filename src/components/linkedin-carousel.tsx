@@ -22,6 +22,12 @@ import { LinkedInEmbed, type LinkedInPost } from "@/components/linkedin-embed";
 export function LinkedInCarousel({ posts }: { posts: LinkedInPost[] }) {
   if (posts.length === 0) return null;
 
+  // Every card in the row renders at the same height, so the boxes line up
+  // instead of ending raggedly. The tallest post sets it: anything shorter
+  // would clip that post's content behind an inner scrollbar, since the iframe
+  // cannot resize itself to cross-origin content.
+  const rowHeight = Math.max(...posts.map((p) => p.height));
+
   return (
     <Carousel
       opts={{ align: "start", containScroll: "trimSnaps" }}
@@ -59,7 +65,7 @@ export function LinkedInCarousel({ posts }: { posts: LinkedInPost[] }) {
         {posts.map((post) => (
           <CarouselItem key={post.urn} className="basis-[88%] md:basis-[520px]">
             <div className="w-full max-w-[504px]">
-              <LinkedInEmbed post={post} />
+              <LinkedInEmbed post={post} height={rowHeight} />
             </div>
           </CarouselItem>
         ))}

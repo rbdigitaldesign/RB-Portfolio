@@ -20,8 +20,18 @@ export const linkedInPosts = linkedinPosts as LinkedInPost[];
  *
  * The muted background is only a placeholder while the frame lazy-loads;
  * LinkedIn draws its own bordered card, so this adds no border of its own.
+ *
+ * `height` overrides the post's own height. Callers showing several posts side
+ * by side pass one shared value so the cards line up — an iframe cannot size
+ * itself to cross-origin content, so a uniform row has to be imposed from here.
  */
-export function LinkedInEmbed({ post }: { post: LinkedInPost }) {
+export function LinkedInEmbed({
+  post,
+  height,
+}: {
+  post: LinkedInPost;
+  height?: number;
+}) {
   return (
     <div className="w-full max-w-[504px]">
       <iframe
@@ -29,7 +39,7 @@ export function LinkedInEmbed({ post }: { post: LinkedInPost }) {
         title={post.title}
         loading="lazy"
         allowFullScreen
-        style={{ height: post.height }}
+        style={{ height: height ?? post.height }}
         className="w-full block rounded-sm bg-muted/20"
       />
     </div>
