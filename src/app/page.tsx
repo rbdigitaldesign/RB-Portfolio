@@ -9,7 +9,8 @@ import { getAllPosts } from "@/lib/content";
 import type { Project } from "@/lib/types";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { HeroParallax } from "@/components/hero-parallax";
-import { LinkedInEmbed, linkedInPosts } from "@/components/linkedin-embed";
+import { linkedInPosts } from "@/components/linkedin-embed";
+import { LinkedInCarousel } from "@/components/linkedin-carousel";
 
 export const revalidate = 86400; // Rebuild at most once per day
 
@@ -281,30 +282,7 @@ export default function Home() {
         <ScrollReveal>
           <section className="border-t border-border">
             <div className="max-w-7xl mx-auto px-6 md:px-16 py-20">
-              <div className="flex items-baseline justify-between mb-12">
-                <h2 className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
-                  From LinkedIn
-                </h2>
-                <a
-                  href="https://www.linkedin.com/in/richbart11/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs text-muted-foreground hover:text-accent transition-colors flex items-center gap-1"
-                >
-                  Follow along <ExternalLink size={12} />
-                </a>
-              </div>
-
-              <ul className="grid gap-8 lg:grid-cols-2 list-none m-0 p-0 justify-items-center lg:justify-items-start">
-                {linkedInPosts.map((post) => (
-                  <li
-                    key={post.urn}
-                    className="w-full flex justify-center lg:justify-start"
-                  >
-                    <LinkedInEmbed post={post} />
-                  </li>
-                ))}
-              </ul>
+              <LinkedInCarousel posts={linkedInPosts} />
             </div>
           </section>
         </ScrollReveal>
