@@ -97,3 +97,13 @@ content:
           values:
             - draft
             - published
+
+  - name: linkedin
+    label: LinkedIn Posts
+    path: src/data/linkedin-posts.json
+    type: file
+    list: true
+    fields:
+      - { name: urn,    label: Post URN (e.g. urn:li:share:123 — the part of the embed URL after /update/), type: string }
+      - { name: height, label: Embed height in px (LinkedIn gives this in the embed code), type: number }
+      - { name: title,  label: Accessible title, type: string }
