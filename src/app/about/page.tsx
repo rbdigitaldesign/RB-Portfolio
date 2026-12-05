@@ -125,6 +125,14 @@ export default function AboutPage() {
             and improve people's lives.
           </p>
           <p>
+            I co-authored and co-presented{' '}
+            <Link href="/publications/ascilite-reframing" className="text-foreground underline underline-offset-2 hover:text-accent transition-colors">
+              Reframing: solving complex problems with learning design
+            </Link>{' '}
+            at ASCILITE 2025, and presented a Pecha Kucha on human-centred learning design at
+            ASCILITE 2026.
+          </p>
+          <p>
             My practice combines systems thinking, iterative design, and a genuine curiosity for
             how things work. I work collaboratively with academics, developers, and media specialists,
             because the best results come from shared insight and diverse perspectives.
