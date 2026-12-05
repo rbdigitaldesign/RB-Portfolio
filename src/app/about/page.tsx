@@ -25,15 +25,20 @@ const SKILLS = [
 
 const TOOLS = [
   'Figma',
-  'Miro / FigJam',
+  'Miro',
+  'FigJam',
+  'Jira',
+  'Confluence',
+  'Claude Code',
+  'Lovable',
+  'HTML and CSS',
   'Canvas LMS',
-  'Canva',
+  'H5P',
+  'Adobe Express',
   'Adobe Creative Suite',
-  'Tiptap / Rich Editors',
-  'ChatGPT / AI Tools',
+  'Canva',
   'Firebase Studio',
   'GitHub',
-  'Google Suite',
 ];
 
 const INTERESTS = [
