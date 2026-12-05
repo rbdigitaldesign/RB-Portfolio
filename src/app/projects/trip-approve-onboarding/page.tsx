@@ -35,12 +35,12 @@ const projectContent = {
         `Secondary: straightforward assisted onboarding for large organisations (tripapprove-managed).`
     ],
     solution: [
-        `**Two clear paths** — SME self-service vs enterprise assisted (request demo / guided setup).`,
-        `**Checklist-led onboarding** — manager & employee checklists with direct navigation (skip "pointer overlays"; send users straight to the target screen).`,
-        `**Faster first-run** — minimal initial fields (name + email / SSO); defer non-critical details.`,
-        `**Data import options** — csv template upload and "connect system" placeholder for future integrations.`,
-        `**Copy & email polish** — branded verification email; redirect back after verify; clearer CTA text.`,
-        `**UI clarity** — larger inputs/buttons; readable left-panel content; progress indicators.`,
+        `**Two clear paths**: SME self-service vs enterprise assisted (request demo / guided setup).`,
+        `**Checklist-led onboarding**: manager & employee checklists with direct navigation (skip "pointer overlays"; send users straight to the target screen).`,
+        `**Faster first-run**: minimal initial fields (name + email / SSO); defer non-critical details.`,
+        `**Data import options**: csv template upload and "connect system" placeholder for future integrations.`,
+        `**Copy & email polish**: branded verification email; redirect back after verify; clearer CTA text.`,
+        `**UI clarity**: larger inputs/buttons; readable left-panel content; progress indicators.`,
     ],
     approach: {
         research: `6 interviews; 55 survey responses; 5-competitor review (sign-up, trials, ui copy, guidance). key needs: time-efficient onboarding, simple language, SSO, basic-first data entry, on-screen guidance.`,
@@ -139,7 +139,7 @@ export default function TripApproveProjectPage() {
         </div>
         <div className="text-center">
             <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
-              Trip Approve — designing a smooth user onboarding experience
+              Trip Approve, designing a smooth user onboarding experience
             </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               Self-service for SMEs, guided setup for enterprise
@@ -275,7 +275,7 @@ export default function TripApproveProjectPage() {
             <CardContent className="space-y-4 text-sm">
                 <div>
                     <h3 className="font-semibold mb-1">Client/Brief</h3>
-                    <p className="text-muted-foreground">TripApprove — smooth onboarding for hiring managers and employees</p>
+                    <p className="text-muted-foreground">TripApprove, smooth onboarding for hiring managers and employees</p>
                 </div>
                 <Separator />
                 <div>

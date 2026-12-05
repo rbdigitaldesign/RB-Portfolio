@@ -26,7 +26,7 @@
     --ring:                 14 55% 50%;
     --radius:               0.5rem;
 
-    /* Font family stacks — Fraunces + Inter loaded via Google Fonts <link>;
+    /* Font family stacks, Fraunces + Inter loaded via Google Fonts <link>;
        --font-headline-fb / --font-body-fb are the local fallbacks from next/font */
     --font-headline: 'Fraunces', Georgia, serif;
     --font-body: 'Inter', system-ui, -apple-system, sans-serif;
@@ -51,13 +51,13 @@
   --card-foreground:       60 20% 95%;
   --popover:              162 20% 11%;
   --popover-foreground:    60 20% 95%;
-  --primary:              162 38% 45%;   /* #3D8C6E — lighter forest       */
-  --primary-foreground:    60 20% 95%;
+  --primary:              162 38% 45%;   /* #3D8C6E: lighter forest       */
+  --primary-foreground:   162 30% 10%;   /* dark text on the mint primary, 5:1+ */
   --secondary:            162 15% 18%;   /* dark muted green-grey          */
   --secondary-foreground:  60 20% 80%;
   --muted:                162 15% 14%;
   --muted-foreground:      20 10% 60%;
-  --accent:                14 55% 58%;   /* #C96B4A — brighter terracotta  */
+  --accent:                14 55% 58%;   /* #C96B4A: brighter terracotta  */
   --accent-foreground:     60 20% 98%;
   --destructive:            0 84%  60%;
   --destructive-foreground: 0  0%  98%;
@@ -228,7 +228,7 @@
   margin: 1rem auto;
 }
 
-/* Biomimicry callout card — used in blog posts */
+/* Biomimicry callout card, used in blog posts */
 :root {
   --bio-bg: #F3F7F4;
   --bio-border: #9BD39B;

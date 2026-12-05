@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react';
 import { getAllPosts } from '@/lib/content';
 
 export const metadata = {
-  title: 'Writing — Rich Bartlett',
+  title: 'Writing: Rich Bartlett',
   description: 'Thoughts on learning design, UX, and the craft of making things that work.',
 };
 
@@ -23,7 +23,7 @@ export default function BlogPage() {
       </header>
 
       {posts.length === 0 && (
-        <p className="text-muted-foreground">No posts yet — check back soon.</p>
+        <p className="text-muted-foreground">No posts yet, check back soon.</p>
       )}
 
       {/* Featured post */}

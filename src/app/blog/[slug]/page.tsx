@@ -20,7 +20,7 @@ export async function generateMetadata({
   const post = getPost(slug);
   if (!post) return {};
   return {
-    title: `${post.title} — Rich Bartlett`,
+    title: `${post.title}: Rich Bartlett`,
     description: post.summary,
   };
 }

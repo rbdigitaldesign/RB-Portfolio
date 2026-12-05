@@ -12,7 +12,7 @@ interface CaseStudyTOCProps {
 }
 
 /**
- * CaseStudyTOC — shared sticky "On this page" sidebar navigation.
+ * CaseStudyTOC: shared sticky "On this page" sidebar navigation.
  * Replaces locally-defined `LocalTOC` in all case study pages.
  * Tracks the active section via IntersectionObserver.
  */

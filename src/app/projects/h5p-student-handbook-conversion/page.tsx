@@ -19,7 +19,7 @@ import { CaseStudyHeader } from '@/components/case-study-header';
 
 const projectContent = {
   summary: `Academics Cristian and Han needed their 49-page PDF handbook transformed into a modern, navigable, student-friendly digital version. I designed and built an H5P framework that removed tutor-only content, reduced cognitive load, and re-structured information into accessible, interactive components.`,
-  context: `The original handbook existed only as a 49-page PDF. Students had to hunt through dense pages, and tutor-only guidance appeared alongside student information—adding confusion and unnecessary cognitive load. The request: convert the handbook to a streamlined H5P experience that modernises presentation, improves navigation, and removes extraneous content.`,
+  context: `The original handbook existed only as a 49-page PDF. Students had to hunt through dense pages, and tutor-only guidance appeared alongside student information, adding confusion and unnecessary cognitive load. The request: convert the handbook to a streamlined H5P experience that modernises presentation, improves navigation, and removes extraneous content.`,
   objectives: [
     `Modernise the format: Move from static PDF to interactive H5P.`,
     `Reduce cognitive load: Remove tutor-only content and clutter.`,
@@ -153,7 +153,7 @@ export default function H5PStudentHandbookConversionPage() {
                 <ul className="list-disc list-outside space-y-4 pl-5 cs-body">
                    {projectContent.solution.map((item, i) =>
                      <li key={i}>
-                        <strong className="font-semibold text-foreground">{item.title}</strong> — {item.description}
+                        <strong className="font-semibold text-foreground">{item.title}</strong>: {item.description}
                      </li>
                    )}
                 </ul>

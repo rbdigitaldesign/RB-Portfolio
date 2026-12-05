@@ -33,7 +33,7 @@ const projectContent = {
     "Drag-and-drop (major logic overhaul, low ROI)",
     "Batch pages (navigation logic & clutter when embedded)",
     "Live running tally (risk of biasing choices)",
-    "Keyboard shortcuts (potential conflicts inside Canvas—parked)"
+    "Keyboard shortcuts (potential conflicts inside Canvas, parked)"
   ],
   constraints: [
     "Must embed reliably in Canvas LMS (predictable layout, minimal maintenance)",
@@ -90,7 +90,7 @@ export default function CommunicationStylesQuizPage() {
         <div className="relative w-full aspect-video rounded-lg overflow-hidden shadow-strong mb-8">
             <Image
                 src="https://i.imgur.com/P7Ztn9y.png"
-                alt="Communication Styles quiz—card interface preview"
+                alt="Communication Styles quiz, card interface preview"
                 fill
                 priority
                 className="object-cover"
@@ -240,7 +240,7 @@ export default function CommunicationStylesQuizPage() {
                 <Separator />
                  <div>
                     <h3 className="font-semibold mb-1">Collaborators</h3>
-                     <p className="text-muted-foreground">Hui Mu (Media—engineering/interaction); Course Academics</p>
+                     <p className="text-muted-foreground">Hui Mu (Media, engineering/interaction); Course Academics</p>
                 </div>
                 <Separator />
                 <div>

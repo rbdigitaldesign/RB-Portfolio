@@ -4,9 +4,9 @@ import { useEffect, useState } from 'react';
 /**
  * Phase sequence:
  *  0  →  invisible placeholder
- *  1  →  "Learning Designer" — L and D in terracotta, rest muted
+ *  1  →  "Learning Designer": L and D in terracotta, rest muted
  *  2  →  fade-out transition (word text disappears, L D stay a beat)
- *  3  →  "User eXperience" — U and X in terracotta, rest muted
+ *  3  →  "User eXperience": U and X in terracotta, rest muted
  *  4  →  fade-out transition (word text disappears, X stays a beat)
  *  5  →  final "LDX" letters slide into position
  */

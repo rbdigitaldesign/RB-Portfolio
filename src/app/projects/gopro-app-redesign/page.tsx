@@ -142,7 +142,7 @@ export default function GoProProjectPage() {
             <section id="scope">
                 <h2 className="cs-h2">Project Scope & Constraints</h2>
                 <div className="space-y-4 text-foreground/80">
-                  <p><strong>Brief:</strong> I developed an iOS app concept for GoPro that addresses current app limitations and appeals to millennials—differentiating from instagram, vsco, snapchat.</p>
+                  <p><strong>Brief:</strong> I developed an iOS app concept for GoPro that addresses current app limitations and appeals to millennials, differentiating from instagram, vsco, snapchat.</p>
                   <p><strong>Constraints:</strong> must be iOS-compatible; suggested tech must exist now or within 12 months.</p>
                   <p><strong>Opportunity:</strong> go beyond photo viewing/editing to boost creativity and engagement while aligning to GoPro's adventurous ethos.</p>
                   <p><strong>Target Audience:</strong> millennials interested in capturing, editing and sharing photo/video.</p>
@@ -177,9 +177,9 @@ export default function GoProProjectPage() {
                     </div>
                      <p className="mt-4"><strong>Selected research highlights:</strong></p>
                      <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
-                        <li><strong>Surveys (n=5):</strong> 75% did not use the app to edit/create; average GoPro use ~2.4 times/month; largest group 25 to 34.</li>
+                        <li><strong>Surveys (n=5):</strong> 4 of 5 (80%) did not use the app to edit or create; average GoPro use ~2.4 times/month; largest group 25 to 34.</li>
                         <li><strong>Interviews:</strong> frequent outdoor use (diving/surf/skate/family); common connectivity issues ("NoGo" nickname); misconceptions about app capabilities.</li>
-                        <li><strong>Contextual task:</strong> end-to-end ~25 minutes with rising frustration—clear scope for simplification.</li>
+                        <li><strong>Contextual task:</strong> end-to-end ~25 minutes with rising frustration, clear scope for simplification.</li>
                         <li><strong>Competitors:</strong> most free/freemium; auto-movie features present elsewhere; value in third-party cloud import, music options, video/music editors; overlap with hardware-linked apps (DJI GO 4, Dive+).</li>
                         <li><strong>Market notes (timeline excerpt):</strong> 2004 first 35-mm HERO; 2015 revenue peak $1.62b; 2016 Karma drone failure/layoffs; 2018 &gt;100 countries; 2020 ReelSteady acquisition & pandemic cuts; 2020 HERO9; 2021 underwater camera growth projected.</li>
                     </ul>
@@ -275,7 +275,7 @@ export default function GoProProjectPage() {
                 <h2 className="cs-h2">Challenges & Learnings</h2>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Remote testing quirks (mouse vs touch; prototype clickability).</li>
-                    <li>Early question bias—importance of neutral task phrasing.</li>
+                    <li>Early question bias, importance of neutral task phrasing.</li>
                     <li>My first extensive use of Figma + remote testing platform; value of SUS as a simple comparable measure.</li>
                 </ul>
             </section>

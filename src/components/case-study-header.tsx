@@ -3,14 +3,14 @@ import projectsData from '@/data/projects.json';
 import type { Project } from '@/lib/types';
 
 interface CaseStudyHeaderProps {
-  /** Project slug — used to look up metadata from projects.json */
+  /** Project slug, used to look up metadata from projects.json */
   slug: string;
   /** Override the default cover image from projects.json */
   coverImage?: string;
 }
 
 /**
- * CaseStudyHeader — shared editorial hero section for all case study pages.
+ * CaseStudyHeader: shared editorial hero section for all case study pages.
  * Looks up project metadata (title, summary, category, role, year, duration, tags)
  * from projects.json by slug. Pass coverImage to override the default.
  */

@@ -34,18 +34,18 @@ const projectContent = {
   approach: {
     title: "Six build cycles (high level)",
     cycles: [
-        `**Base arena** — Intro screens, single match, result message.`,
-        `**Bracket & pods** — Tournament view, pod names/emojis, "latest result" panel.`,
-        `**Admin panel** — Start/reset controls; match announcements; player links (future).`,
-        `**Draw handling** — Replay mechanics and clearer status text.`,
-        `**Multiplayer** — Real-time state; pairing with Aaron to stabilise sync and fix edge cases.`,
-        `**Hardening** — Regressions from AI edits; typography/spacing polish; hosting/domain prep.`
+        `**Base arena**: Intro screens, single match, result message.`,
+        `**Bracket & pods**: Tournament view, pod names/emojis, "latest result" panel.`,
+        `**Admin panel**: Start/reset controls; match announcements; player links (future).`,
+        `**Draw handling**: Replay mechanics and clearer status text.`,
+        `**Multiplayer**: Real-time state; pairing with Aaron to stabilise sync and fix edge cases.`,
+        `**Hardening**: Regressions from AI edits; typography/spacing polish; hosting/domain prep.`
     ]
   },
   design: [
       `**Aesthetic:** 8-bit/arcade, bold headings, high-contrast CTAs, dark theme.`,
       `**Information design:** Left-anchored bracket; right-rail for "in progress" + "latest result"; prominent reset for facilitators.`,
-      `**Accessibility:** Large type, clear focus states, plain-language statuses (e.g., "It's a draw — play again"); keyboard-only facilitation checks planned.`
+      `**Accessibility:** Large type, clear focus states, plain-language statuses (e.g., "It's a draw, play again"); keyboard-only facilitation checks planned.`
   ],
   testing: [
       `Ad-hoc tests with colleagues validated round flow, draw handling, and visibility of the bracket.`,
@@ -128,7 +128,7 @@ export default function RpsPodBattlePage() {
       <CaseStudyHeader slug="rps-pod-battle" />
        <ProjectNavigation 
             prevProject={{slug: 'flock-hackathon'}}
-            nextProject={{slug: 'tux-for-learning-design'}}
+            nextProject={{slug: 'big-list-of-tools'}}
         />
        <header className="mb-12">
         <div className="relative w-full aspect-video rounded-lg overflow-hidden shadow-strong mb-8">
@@ -176,15 +176,15 @@ export default function RpsPodBattlePage() {
                 <div className="cs-callout"><p className="text-foreground/80">{projectContent.overview}</p></div>
             </section>
             <section id="context" className="cs-section">
-                <h2 className="cs-h2">Context — the division, the theme, and the audience</h2>
+                <h2 className="cs-h2">Context: the division, the theme, and the audience</h2>
                 <p className="text-foreground/80">{projectContent.context}</p>
             </section>
             <section id="early-approach" className="cs-section">
-                <h2 className="cs-h2">Early approach — Mentimeter and a rethink</h2>
+                <h2 className="cs-h2">Early approach: Mentimeter and a rethink</h2>
                  <p className="text-foreground/80">{projectContent.earlyApproach}</p>
             </section>
             <section id="pivot" className="cs-section">
-                <h2 className="cs-h2">Pivot — AI-assisted build with Firebase + Stackblitz</h2>
+                <h2 className="cs-h2">Pivot: AI-assisted build with Firebase + Stackblitz</h2>
                 <p className="text-foreground/80">{projectContent.pivot}</p>
             </section>
             <section id="problem" className="cs-section">
@@ -278,7 +278,7 @@ export default function RpsPodBattlePage() {
                  <Separator />
                 <div>
                     <h3 className="font-semibold mb-1">Collaborators</h3>
-                    <p className="text-muted-foreground">Aaron (Developer Partner) — stabilised multiplayer and state</p>
+                    <p className="text-muted-foreground">Aaron (Developer Partner): stabilised multiplayer and state</p>
                 </div>
                  <Separator />
                 <div>
