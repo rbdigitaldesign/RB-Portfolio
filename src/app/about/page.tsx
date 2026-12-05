@@ -113,7 +113,8 @@ export default function AboutPage() {
             directly impact how people interact with and learn from technology.
           </p>
           <p>
-            Currently, as a Learning Designer at the University of Adelaide, I apply these
+            Currently, as a Learning Designer at Adelaide University (formerly the University of
+            Adelaide), I apply these
             principles to create engaging and effective online courses for thousands of students.
             I thrive on complex challenges and am passionate about using design to solve problems
             and improve people's lives.
@@ -135,7 +136,7 @@ export default function AboutPage() {
             <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground mb-2">
               Current role
             </p>
-            <p className="font-medium">Learning Designer, University of Adelaide</p>
+            <p className="font-medium">Learning Designer, Adelaide University (formerly the University of Adelaide)</p>
           </div>
           <div>
             <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground mb-2">
