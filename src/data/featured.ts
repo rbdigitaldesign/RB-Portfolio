@@ -6,5 +6,5 @@ export const FEATURED_SLUGS = [
   'wellness-features-heat-safe-riding',
   'gopro-app-redesign',
   'portrait-pals',
-  'rps-pod-battle',
+  'big-list-of-tools',
 ] as const;
