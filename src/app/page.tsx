@@ -60,7 +60,7 @@ export default function Home() {
               View selected work <ArrowRight size={15} aria-hidden="true" />
             </Link>
             <div className="flex flex-wrap gap-x-5 gap-y-1 text-base font-medium text-white/90" style={{ textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-              <span>10+ years in tech, 5+ in UX and learning design</span>
+              <span>10+ years in tech, 5+ in UX and learning experience design</span>
               <span className="hidden sm:inline">·</span>
               <a
                 href="https://www.advance-he.ac.uk/fellowship"
@@ -207,7 +207,7 @@ export default function Home() {
                   FHEA
                 </a>
                 ). 10+ years across Australia's technology and education sectors, the last 5+
-                in learning design and UX. Currently designing
+                in UX and learning experience design. Currently designing
                 engaging online courses at Adelaide University.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-8">

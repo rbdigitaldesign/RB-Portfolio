@@ -107,7 +107,7 @@ export default function AboutPage() {
           </p>
           <p>
             With over ten years across Australia's technology and education sectors, the last five
-            in learning design and UX,
+            in UX and learning experience design,
             I've developed a unique skill set that merges the rigour of learning design with the
             empathy of UX. My career began in tech support and evolved into roles where I could
             directly impact how people interact with and learn from technology.
@@ -141,7 +141,7 @@ export default function AboutPage() {
             <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground mb-2">
               Experience
             </p>
-            <p className="font-medium">10+ years in tech, 5+ in L&amp;D and UX</p>
+            <p className="font-medium">10+ years in tech, 5+ in UX and learning experience design</p>
           </div>
           <div className="pt-2">
             <a

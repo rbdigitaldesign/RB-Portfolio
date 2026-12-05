@@ -81,7 +81,7 @@ export function CredentialsStrip() {
           <p className="font-headline text-4xl md:text-5xl font-semibold text-accent mb-2">
             <CountUp startYear={2021} active={countupActive} />
           </p>
-          <p className="text-sm text-muted-foreground leading-snug">Yrs in L&amp;D &amp; UX</p>
+          <p className="text-sm text-muted-foreground leading-snug">Yrs in UX and learning design</p>
         </div>
 
         {/* FHEA, letter flash */}
