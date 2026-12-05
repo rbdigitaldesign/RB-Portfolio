@@ -2,8 +2,8 @@ import { ArrowRight } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Résumé: Rich Bartlett',
-  description: 'Download the résumé of Rich Bartlett, LDX Designer based in Australia.',
+  title: 'Résumé | Rich Bartlett',
+  description: 'Download the résumé of Rich Bartlett, product and UX designer based in Adelaide, Australia.',
 };
 
 export default function ResumePage() {

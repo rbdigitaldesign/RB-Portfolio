@@ -5,9 +5,9 @@ import { ArrowRight, ExternalLink } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About: Rich Bartlett',
+  title: 'About | Rich Bartlett',
   description:
-    'Learning Designer and UX practitioner based in Adelaide, Australia. 10+ years in tech, 5+ in learning design and UX.',
+    'Product and UX designer in Adelaide, Australia, with a background in learning design. 10+ years in tech, 5+ in UX and learning experience design.',
 };
 
 const SKILLS = [
@@ -84,7 +84,7 @@ export default function AboutPage() {
             Rich Bartlett
           </h1>
           <p className="text-lg text-muted-foreground mb-2">
-            LDX Designer · Adelaide, Australia
+            Product and UX designer, learning designer · Adelaide, Australia
           </p>
           <a
             href="https://www.advance-he.ac.uk/fellowship/fellowship"
