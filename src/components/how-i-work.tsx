@@ -19,7 +19,7 @@ const ITEMS = [
   },
   {
     icon: Accessibility,
-    title: 'Accessibility, WCAG AA',
+    title: 'Accessibility, WCAG 2.2 AA',
     lines: [
       'Contrast, focus states, heading order and keyboard paths are checked as I go, not at the end.',
       'I test with a screen reader and at 200% zoom before calling anything done.',
@@ -29,7 +29,7 @@ const ITEMS = [
     icon: Sparkles,
     title: 'AI-assisted prototyping and handover',
     lines: [
-      'I use AI tools to get from idea to working prototype in hours, then test it with real people.',
+      'I use Claude Code and Lovable to get from idea to working prototype in hours, then test it with real people.',
       'Handover is a working build plus annotated flows, so engineers get behaviour, not just pictures.',
     ],
   },
