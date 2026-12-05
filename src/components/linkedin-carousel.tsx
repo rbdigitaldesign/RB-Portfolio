@@ -22,11 +22,12 @@ import { LinkedInEmbed, type LinkedInPost } from "@/components/linkedin-embed";
 export function LinkedInCarousel({ posts }: { posts: LinkedInPost[] }) {
   if (posts.length === 0) return null;
 
-  // Every slot in the row is as tall as the tallest post, and each card sits
-  // at the bottom of its slot, so the row's lower edge is straight. LinkedIn
-  // draws each card at its own height inside an iframe that cannot resize to
-  // cross-origin content: stretching the shorter iframes to match would only
-  // paint empty space under their cards, which is what made the row look ragged.
+  // Every frame in the row is the same size and starts on the same line. The
+  // tallest post sets the height: a shorter frame would clip that post behind
+  // an inner scrollbar, since an iframe cannot resize to cross-origin content.
+  // LinkedIn draws each card at its own height inside the frame, so a shorter
+  // post leaves a little page background under its card. That is LinkedIn's
+  // sizing, not something the page can stretch.
   const rowHeight = Math.max(...posts.map((p) => p.height));
 
   return (
@@ -65,11 +66,8 @@ export function LinkedInCarousel({ posts }: { posts: LinkedInPost[] }) {
       <CarouselContent>
         {posts.map((post) => (
           <CarouselItem key={post.urn} className="basis-[88%] md:basis-[520px]">
-            <div
-              className="w-full max-w-[504px] flex flex-col justify-end"
-              style={{ minHeight: rowHeight }}
-            >
-              <LinkedInEmbed post={post} />
+            <div className="w-full max-w-[504px]">
+              <LinkedInEmbed post={post} height={rowHeight} />
             </div>
           </CarouselItem>
         ))}
