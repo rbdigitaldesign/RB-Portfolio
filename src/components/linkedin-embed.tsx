@@ -18,8 +18,8 @@ export const linkedInPosts = linkedinPosts as LinkedInPost[];
  * width but lets it shrink below it, so narrow viewports scale the embed down
  * instead of pushing the page sideways.
  *
- * The muted background is only a placeholder while the frame lazy-loads;
- * LinkedIn draws its own bordered card, so this adds no border of its own.
+ * The frame has no background of its own: LinkedIn draws its own bordered card,
+ * and any space the card does not fill should read as page background.
  *
  * `height` overrides the post's own height. Callers showing several posts side
  * by side pass one shared value so the cards line up, since an iframe cannot size
@@ -40,7 +40,7 @@ export function LinkedInEmbed({
         loading="lazy"
         allowFullScreen
         style={{ height: height ?? post.height }}
-        className="w-full block rounded-sm bg-muted/20"
+        className="w-full block rounded-sm"
       />
     </div>
   );
