@@ -5,7 +5,7 @@ import { getAllPublications } from '@/lib/content';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Publications: Rich Bartlett',
+  title: 'Publications | Rich Bartlett',
   description: 'Academic papers and conference publications by Rich Bartlett.',
 };
 

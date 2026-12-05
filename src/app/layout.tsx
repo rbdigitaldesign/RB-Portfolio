@@ -31,9 +31,9 @@ const fontBody = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:9002'),
-  title: 'Rich Bartlett: Learning Designer & UX',
+  title: 'Rich Bartlett | Product and UX Designer',
   description:
-    'Portfolio of Rich Bartlett, an LDX Designer based in Australia. Learning Design, UX Research, and educational technology that actually works.',
+    'Portfolio of Rich Bartlett, a product and UX designer in Adelaide, Australia, with a background in learning design. Research, prototyping and accessible digital products that people can actually use.',
   // Tab/app icons come from the app/ file convention (favicon.ico, icon0.svg,
   // icon1.png, apple-icon.png): Next emits the <link> tags for them.
   manifest: '/site.webmanifest',

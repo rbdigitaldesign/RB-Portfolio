@@ -5,9 +5,9 @@ import { ArrowRight, ExternalLink } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About: Rich Bartlett',
+  title: 'About | Rich Bartlett',
   description:
-    'Learning Designer and UX practitioner based in Adelaide, Australia. 10+ years in tech, 5+ in learning design and UX.',
+    'Product and UX designer in Adelaide, Australia, with a background in learning design. 10+ years in tech, 5+ in UX and learning experience design.',
 };
 
 const SKILLS = [
@@ -25,15 +25,20 @@ const SKILLS = [
 
 const TOOLS = [
   'Figma',
-  'Miro / FigJam',
+  'Miro',
+  'FigJam',
+  'Jira',
+  'Confluence',
+  'Claude Code',
+  'Lovable',
+  'HTML and CSS',
   'Canvas LMS',
-  'Canva',
+  'H5P',
+  'Adobe Express',
   'Adobe Creative Suite',
-  'Tiptap / Rich Editors',
-  'ChatGPT / AI Tools',
+  'Canva',
   'Firebase Studio',
   'GitHub',
-  'Google Suite',
 ];
 
 const INTERESTS = [
@@ -84,7 +89,7 @@ export default function AboutPage() {
             Rich Bartlett
           </h1>
           <p className="text-lg text-muted-foreground mb-2">
-            LDX Designer · Adelaide, Australia
+            Product and UX designer, learning designer · Adelaide, Australia
           </p>
           <a
             href="https://www.advance-he.ac.uk/fellowship/fellowship"
@@ -107,16 +112,25 @@ export default function AboutPage() {
           </p>
           <p>
             With over ten years across Australia's technology and education sectors, the last five
-            in learning design and UX,
+            in UX and learning experience design,
             I've developed a unique skill set that merges the rigour of learning design with the
             empathy of UX. My career began in tech support and evolved into roles where I could
             directly impact how people interact with and learn from technology.
           </p>
           <p>
-            Currently, as a Learning Designer at the University of Adelaide, I apply these
+            Currently, as a Learning Designer at Adelaide University (formerly the University of
+            Adelaide), I apply these
             principles to create engaging and effective online courses for thousands of students.
             I thrive on complex challenges and am passionate about using design to solve problems
             and improve people's lives.
+          </p>
+          <p>
+            I co-authored and co-presented{' '}
+            <Link href="/publications/ascilite-reframing" className="text-foreground underline underline-offset-2 hover:text-accent transition-colors">
+              Reframing: solving complex problems with learning design
+            </Link>{' '}
+            at ASCILITE 2025, and presented a Pecha Kucha on human-centred learning design at
+            ASCILITE 2026.
           </p>
           <p>
             My practice combines systems thinking, iterative design, and a genuine curiosity for
@@ -135,13 +149,13 @@ export default function AboutPage() {
             <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground mb-2">
               Current role
             </p>
-            <p className="font-medium">Learning Designer, University of Adelaide</p>
+            <p className="font-medium">Learning Designer, Adelaide University (formerly the University of Adelaide)</p>
           </div>
           <div>
             <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground mb-2">
               Experience
             </p>
-            <p className="font-medium">10+ years in tech, 5+ in L&amp;D and UX</p>
+            <p className="font-medium">10+ years in tech, 5+ in UX and learning experience design</p>
           </div>
           <div className="pt-2">
             <a

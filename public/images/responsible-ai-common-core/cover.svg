@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" role="img" aria-labelledby="t"><title id="t">Three connected interactive tools around a shared AI literacy course</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#140f50"/><stop offset="1" stop-color="#2a1f7a"/></linearGradient><radialGradient id="glow" cx="50%" cy="50%" r="40%"><stop offset="0" stop-color="#836bff" stop-opacity=".55"/><stop offset="1" stop-color="#836bff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1680" height="720" fill="url(#bg)"/><rect width="1680" height="720" fill="url(#glow)"/>
+<g stroke="#f8efe0" stroke-opacity=".35" stroke-width="3" fill="none"><line x1="840" y1="360" x2="420" y2="200"/><line x1="840" y1="360" x2="1260" y2="200"/><line x1="840" y1="360" x2="840" y2="580"/></g>
+<circle cx="840" cy="360" r="110" fill="#1448ff" fill-opacity=".9"/><circle cx="840" cy="360" r="110" fill="none" stroke="#f8efe0" stroke-opacity=".6" stroke-width="3"/>
+<circle cx="420" cy="200" r="66" fill="#836bff"/><circle cx="1260" cy="200" r="66" fill="#836bff"/><circle cx="840" cy="580" r="82" fill="#836bff"/>
+<g fill="#f8efe0" font-family="Georgia, serif" text-anchor="middle"><text x="840" y="350" font-size="30" font-weight="700">Responsible AI</text><text x="840" y="388" font-size="22">AI common core</text><text x="420" y="208" font-size="22">Big List</text><text x="1260" y="208" font-size="22">Explorer</text><text x="840" y="588" font-size="20">Curriculum Lab</text></g>
+</svg>

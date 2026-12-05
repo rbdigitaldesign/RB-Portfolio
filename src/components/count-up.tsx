@@ -8,6 +8,10 @@ import { useEffect, useRef, useState } from 'react';
  * is correct without JavaScript, in reader mode and for crawlers. The count-up
  * from zero only runs on the client, once `active` becomes true, and only when
  * the visitor has not asked for reduced motion.
+ *
+ * The figure is rendered exactly once. An earlier version paired a visually
+ * hidden copy with an aria-hidden animated copy, which read as "5+5+" in
+ * text-only views and in page-text extraction.
  */
 export function CountUp({
   startYear,
@@ -40,9 +44,9 @@ export function CountUp({
   }, [active, target, duration]);
 
   return (
-    <>
-      <span className="sr-only">{target}{suffix}</span>
-      <span aria-hidden="true">{count}{suffix}</span>
-    </>
+    <span>
+      {count}
+      {suffix}
+    </span>
   );
 }
