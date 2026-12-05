@@ -5,7 +5,7 @@ import type { Project } from '@/lib/types';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Projects: Rich Bartlett',
+  title: 'Projects | Rich Bartlett',
   description: 'Product design, UX and learning design case studies by Rich Bartlett.',
 };
 

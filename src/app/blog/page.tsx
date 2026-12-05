@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react';
 import { getAllPosts } from '@/lib/content';
 
 export const metadata = {
-  title: 'Writing: Rich Bartlett',
+  title: 'Writing | Rich Bartlett',
   description: 'Thoughts on learning design, UX, and the craft of making things that work.',
 };
 
