@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'About: Rich Bartlett',
   description:
-    'Learning Designer and UX practitioner based in Adelaide, Australia. 15+ years across tech and education.',
+    'Learning Designer and UX practitioner based in Adelaide, Australia. 10+ years in tech, 5+ in learning design and UX.',
 };
 
 const SKILLS = [
@@ -106,7 +106,8 @@ export default function AboutPage() {
             that are not just usable, but also meaningful and memorable.
           </p>
           <p>
-            With over fifteen years of experience across Australia's technology and education sectors,
+            With over ten years across Australia's technology and education sectors, the last five
+            in learning design and UX,
             I've developed a unique skill set that merges the rigour of learning design with the
             empathy of UX. My career began in tech support and evolved into roles where I could
             directly impact how people interact with and learn from technology.
@@ -140,7 +141,7 @@ export default function AboutPage() {
             <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground mb-2">
               Experience
             </p>
-            <p className="font-medium">15+ years</p>
+            <p className="font-medium">10+ years in tech, 5+ in L&amp;D and UX</p>
           </div>
           <div className="pt-2">
             <a

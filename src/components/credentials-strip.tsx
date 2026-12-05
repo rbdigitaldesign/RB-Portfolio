@@ -76,10 +76,10 @@ export function CredentialsStrip() {
       <style>{STYLES}</style>
       <div className="max-w-7xl mx-auto px-6 md:px-16 py-12 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-0 md:divide-x divide-border">
 
-        {/* 15+, count-up */}
+        {/* 5+, count-up */}
         <div className="md:px-10 first:md:pl-0">
           <p className="font-headline text-4xl md:text-5xl font-semibold text-accent mb-2">
-            <CountUp startYear={2011} active={countupActive} />
+            <CountUp startYear={2021} active={countupActive} />
           </p>
           <p className="text-sm text-muted-foreground leading-snug">Yrs in L&amp;D &amp; UX</p>
         </div>
