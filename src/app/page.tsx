@@ -1,22 +1,23 @@
-
-import Link from 'next/link';
-import Image from 'next/image';
-import { ArrowRight, ChevronDown, ExternalLink, Award } from 'lucide-react';
-import { CredentialsStrip } from '@/components/credentials-strip';
-import projectsData from '@/data/projects.json';
-import { FEATURED_SLUGS } from '@/data/featured';
-import { HowIWork } from '@/components/how-i-work';
-import { getAllPosts } from '@/lib/content';
-import type { Project } from '@/lib/types';
-import { ScrollReveal } from '@/components/scroll-reveal';
-import { HeroParallax } from '@/components/hero-parallax';
+import Link from "next/link";
+import Image from "next/image";
+import { ArrowRight, ChevronDown, ExternalLink, Award } from "lucide-react";
+import { CredentialsStrip } from "@/components/credentials-strip";
+import projectsData from "@/data/projects.json";
+import { FEATURED_SLUGS } from "@/data/featured";
+import { HowIWork } from "@/components/how-i-work";
+import { getAllPosts } from "@/lib/content";
+import type { Project } from "@/lib/types";
+import { ScrollReveal } from "@/components/scroll-reveal";
+import { HeroParallax } from "@/components/hero-parallax";
+import { linkedInPosts } from "@/components/linkedin-embed";
+import { LinkedInCarousel } from "@/components/linkedin-carousel";
 
 export const revalidate = 86400; // Rebuild at most once per day
 
 function getFeaturedProjects(projects: Project[]): Project[] {
   const bySlug = new Map(projects.map((p) => [p.slug, p]));
   return FEATURED_SLUGS.map((slug) => bySlug.get(slug)).filter(
-    (p): p is Project => !!p && (!p.status || p.status === 'published')
+    (p): p is Project => !!p && (!p.status || p.status === "published"),
   );
 }
 
@@ -32,14 +33,23 @@ export default function Home() {
       <HeroParallax>
         <div />
         <div className="max-w-7xl w-full mx-auto">
-          <p className="text-sm font-medium text-white/80 uppercase tracking-widest mb-8" style={{ textShadow: '0 1px 4px rgba(0,0,0,0.5)' }}>
+          <p
+            className="text-sm font-medium text-white/80 uppercase tracking-widest mb-8"
+            style={{ textShadow: "0 1px 4px rgba(0,0,0,0.5)" }}
+          >
             Product, UX and learning design. Adelaide, Australia
           </p>
           <h1
             className="max-w-5xl font-headline font-semibold tracking-tight text-white"
-            style={{ fontSize: 'clamp(2.8rem, 7.5vw, 6.5rem)', lineHeight: 1.03, letterSpacing: '-0.02em', textShadow: '0 2px 8px rgba(0,0,0,0.4)' }}
+            style={{
+              fontSize: "clamp(2.8rem, 7.5vw, 6.5rem)",
+              lineHeight: 1.03,
+              letterSpacing: "-0.02em",
+              textShadow: "0 2px 8px rgba(0,0,0,0.4)",
+            }}
           >
-            Designing digital experiences<br />
+            Designing digital experiences
+            <br />
             people can actually use.
           </h1>
           <div className="mt-10 flex flex-wrap gap-6 items-center">
@@ -98,7 +108,7 @@ export default function Home() {
                 {/* Image, alternates side on desktop */}
                 <div
                   className={`relative aspect-[16/10] overflow-hidden bg-muted rounded-sm ${
-                    i % 2 === 1 ? 'md:order-2' : ''
+                    i % 2 === 1 ? "md:order-2" : ""
                   }`}
                 >
                   {project.coverImage && (
@@ -111,7 +121,7 @@ export default function Home() {
                   )}
                 </div>
                 {/* Text */}
-                <div className={i % 2 === 1 ? 'md:order-1' : ''}>
+                <div className={i % 2 === 1 ? "md:order-1" : ""}>
                   <span className="text-xs font-mono text-muted-foreground mb-4 block">
                     0{i + 1}
                   </span>
@@ -132,7 +142,10 @@ export default function Home() {
                     )}
                   </dl>
                   {project.methods && project.methods.length > 0 && (
-                    <ul className="flex flex-wrap gap-2 mb-6 list-none m-0 p-0" aria-label="Methods">
+                    <ul
+                      className="flex flex-wrap gap-2 mb-6 list-none m-0 p-0"
+                      aria-label="Methods"
+                    >
                       {project.methods.slice(0, 3).map((method) => (
                         <li
                           key={method}
@@ -163,7 +176,6 @@ export default function Home() {
       <ScrollReveal>
         <section className="border-b border-border">
           <div className="max-w-7xl mx-auto px-6 md:px-16 py-20 grid md:grid-cols-[2fr_3fr] gap-12 md:gap-20 items-stretch">
-
             {/* Circular profile photo */}
             <div className="flex items-center justify-center">
               <div className="relative aspect-square w-full rounded-full overflow-hidden ring-4 ring-border">
@@ -172,7 +184,7 @@ export default function Home() {
                   alt="Rich Bartlett"
                   fill
                   className="object-cover object-center"
-                  style={{ objectPosition: '50% 30%' }}
+                  style={{ objectPosition: "50% 30%" }}
                 />
               </div>
             </div>
@@ -199,8 +211,9 @@ export default function Home() {
                 engaging online courses at Adelaide University.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-8">
-                Outside of that, I consult on UX and product design, helping teams build things
-                that are both useful and genuinely enjoyable to use.
+                Outside of that, I consult on UX and product design, helping
+                teams build things that are both useful and genuinely enjoyable
+                to use.
               </p>
               <Link
                 href="/about"
@@ -244,7 +257,9 @@ export default function Home() {
                       <span className="font-headline font-semibold text-lg md:text-xl group-hover:text-accent transition-colors leading-snug block">
                         {post.title}
                       </span>
-                      <span className="text-sm text-muted-foreground mt-1 block line-clamp-2 md:line-clamp-1">{post.summary}</span>
+                      <span className="text-sm text-muted-foreground mt-1 block line-clamp-2 md:line-clamp-1">
+                        {post.summary}
+                      </span>
                     </span>
                     <ArrowRight
                       size={16}
@@ -255,6 +270,17 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+          </section>
+        </ScrollReveal>
+      )}
+
+      {/* ── From LinkedIn ─────────────────────────────────────────── */}
+      {linkedInPosts.length > 0 && (
+        <ScrollReveal>
+          <section className="border-t border-border">
+            <div className="max-w-7xl mx-auto px-6 md:px-16 py-20">
+              <LinkedInCarousel posts={linkedInPosts} />
+            </div>
           </section>
         </ScrollReveal>
       )}
