@@ -16,7 +16,7 @@ import { LinkedInEmbed, type LinkedInPost } from "@/components/linkedin-embed";
  * Slides are deliberately narrower than the viewport so the next card always
  * peeks: that signals there is more to scroll, and it leaves a strip of the
  * track that is draggable. Dragging across a card itself does not work, because
- * the LinkedIn iframe swallows pointer events before Embla sees them — so the
+ * the LinkedIn iframe swallows pointer events before Embla sees them, so the
  * arrows and arrow-key support are the primary controls, not a nicety.
  */
 export function LinkedInCarousel({ posts }: { posts: LinkedInPost[] }) {
