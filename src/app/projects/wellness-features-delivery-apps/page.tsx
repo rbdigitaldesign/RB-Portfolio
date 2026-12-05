@@ -32,10 +32,10 @@ const projectContent = {
   ],
   opportunity: `Embed wellness features inside the rider apps they already use, with low-friction prompts and benefits that make staying safe the rational choice during heat events.`,
   solution: [
-    `**Map markers for heat safety** — nearby water, shade, sunscreen points`,
-    `**Daily check-ins with credits** — earn credits for reporting wellbeing and redeem at partner vendors`,
-    `**Multilingual onboarding** — language options at first run`,
-    `**Clearer concepts & icons** — rename "climate credits"→"credits"; switch to coin-stack icon; simplify legends`,
+    `**Map markers for heat safety**: nearby water, shade, sunscreen points`,
+    `**Daily check-ins with credits**: earn credits for reporting wellbeing and redeem at partner vendors`,
+    `**Multilingual onboarding**: language options at first run`,
+    `**Clearer concepts & icons**: rename "climate credits"→"credits"; switch to coin-stack icon; simplify legends`,
   ],
   solutionNote: `*Note: emergency contacts removed after testing showed low likelihood of use.*`,
   approach: {
@@ -120,7 +120,7 @@ export default function WellnessProjectPage() {
         </div>
         <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
-              Wellness features in food delivery apps — heat-safe riding in a warming city
+              Wellness features in food delivery apps, heat-safe riding in a warming city
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               A humanitarian brief: wellbeing by design for delivery riders
@@ -231,7 +231,7 @@ export default function WellnessProjectPage() {
             <CardContent className="space-y-4 text-sm">
                 <div>
                     <h3 className="font-semibold mb-1">Client/Brief</h3>
-                    <p className="text-muted-foreground">Humanitech (Australian Red Cross) — Climate Change & Urban Heat</p>
+                    <p className="text-muted-foreground">Humanitech (Australian Red Cross): Climate Change & Urban Heat</p>
                 </div>
                 <Separator />
                 <div>
@@ -251,7 +251,7 @@ export default function WellnessProjectPage() {
                 <Separator />
                  <div>
                     <h3 className="font-semibold mb-1">Timeline</h3>
-                     <p className="text-muted-foreground">6 weeks (Discover/Define/Develop/Deliver — ~1.5 weeks each)</p>
+                     <p className="text-muted-foreground">6 weeks (Discover/Define/Develop/Deliver, ~1.5 weeks each)</p>
                 </div>
                 <Separator />
                 <div>

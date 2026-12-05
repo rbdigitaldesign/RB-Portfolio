@@ -141,7 +141,7 @@ export default async function ProjectPage({ params }: { params: { slug: string }
             </section>
           )}
 
-          {/* Process — numbered phases */}
+          {/* Process, numbered phases */}
           {project.process?.trim() && (
             <section className="cs-section">
               <h2 className="cs-h2">Process</h2>
@@ -164,7 +164,7 @@ export default async function ProjectPage({ params }: { params: { slug: string }
             </section>
           )}
 
-          {/* Gallery — skip placeholder images */}
+          {/* Gallery, skip placeholder images */}
           {project.gallery && project.gallery.filter((g) => !g.includes('placehold')).length > 0 && (
             <section className="cs-section">
               <h2 className="cs-h2">Artefacts</h2>
@@ -175,7 +175,7 @@ export default async function ProjectPage({ params }: { params: { slug: string }
                     <div key={i} className="relative aspect-video overflow-hidden bg-muted rounded-sm group">
                       <Image
                         src={imgSrc}
-                        alt={`${project.title} — artefact ${i + 1}`}
+                        alt={`${project.title}, artefact ${i + 1}`}
                         fill
                         className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                       />

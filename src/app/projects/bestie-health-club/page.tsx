@@ -26,7 +26,7 @@ import { CaseStudyHeader } from '@/components/case-study-header';
 const Testimonial = ({ quote, author, company }: { quote: string, author: string, company: string }) => (
     <blockquote className="mt-6 border-l-2 pl-6 italic text-foreground/80">
         "{quote}"
-        <cite className="block mt-4 not-italic font-semibold text-foreground/90">— {author}, <span className="font-normal">{company}</span></cite>
+        <cite className="block mt-4 not-italic font-semibold text-foreground/90">{author}, <span className="font-normal">{company}</span></cite>
     </blockquote>
 );
 
@@ -35,9 +35,9 @@ const projectContent = {
   problem: [
     `The web MVP existed, but ideas needed evidence before build.`,
     `Onboarding/home/profile lacked clarity; health-assessment felt long.`,
-    `Owners typically see vets every 6–12 months—leaving guidance gaps between visits.`,
+    `Owners typically see vets every 6–12 months, leaving guidance gaps between visits.`,
   ],
-  challenge: `"What do first-time dog owners actually need in the first two years—and how should the app evolve to support them?"`,
+  challenge: `"What do first-time dog owners actually need in the first two years, and how should the app evolve to support them?"`,
   solution: [
     `**Clearer starts:** crisper sign-up/login, strong CTAs on Home.`,
     `**Momentum:** milestone markers to recognise progress and prompt care.`,
@@ -51,7 +51,7 @@ const projectContent = {
     prototyping: `Replicated the MVP in Figma; tighter test scripts; short moderated sessions; iterations on language, hierarchy, and component clarity.`,
   },
   insights: [
-      `First 1–2 years rarely exhibit persistent problems—but timely reassurance matters.`,
+      `First 1–2 years rarely exhibit persistent problems, but timely reassurance matters.`,
       `Tele-health add-ons fill the "between-visits" gap.`,
       `Long sequences + unclear labels reduced motivation and completion.`,
   ],
@@ -125,13 +125,13 @@ export default function BestieHealthClubProjectPage() {
         </div>
         <div className="text-center">
             <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
-              Bestie Health Club — MVP discovery, user testing, and UI improvements
+              Bestie Health Club, MVP discovery, user testing, and UI improvements
             </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               From minimum viable to minimum lovable for first-time dog owners
             </p>
             <p className="text-md text-muted-foreground mt-4 max-w-3xl mx-auto">
-              A discovery-led engagement to understand early dog-owner needs, validate Bestie's MVP, and uplift key journeys (onboarding, home, profile, assessment) without changing core flows—moving from MVP to Minimum Lovable Product.
+              A discovery-led engagement to understand early dog-owner needs, validate Bestie's MVP, and uplift key journeys (onboarding, home, profile, assessment) without changing core flows, moving from MVP to Minimum Lovable Product.
             </p>
         </div>
       </header>

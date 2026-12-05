@@ -30,14 +30,14 @@ import { joinWaitlist } from '@/app/actions/waitlist';
 // ─── Content ──────────────────────────────────────────────────────────────────
 
 const content = {
-  overview: `Used AI-assisted design (Lovable) to rapidly prototype a product concept landing page for ShowerBoost — a portable, battery-powered shower pressure booster. The goal: create a credible, investor-ready prototype site that communicates the product vision, validates the concept with potential users, and collects early feedback.`,
+  overview: `Used AI-assisted design (Lovable) to rapidly prototype a product concept landing page for ShowerBoost, a portable, battery-powered shower pressure booster. The goal: create a credible, investor-ready prototype site that communicates the product vision, validates the concept with potential users, and collects early feedback.`,
 
   context: `Millions of renters, apartment dwellers, and travellers endure weak shower pressure with no practical fix. Whole-house pumps are expensive and require permanent installation; high-pressure showerheads barely make a difference. There's no portable, renter-friendly solution on the market. The target audience spans two groups: potential investors evaluating feasibility, and everyday consumers who'd want the product.`,
 
   constraints: [
     'Communicate a hardware product concept convincingly without a physical prototype.',
     'Build trust with investors by addressing obvious objections (safety, engineering complexity, market gap).',
-    'Keep the experience fast, mobile-friendly, and visually polished — first impressions matter for fundraising.',
+    'Keep the experience fast, mobile-friendly, and visually polished, first impressions matter for fundraising.',
     'Collect genuine user interest and feedback to validate demand.',
   ],
 
@@ -60,7 +60,7 @@ const content = {
     },
     {
       title: '"Why doesn\'t this already exist?"',
-      desc: `Investor-facing section addressing engineering barriers, regulatory hurdles, and market gap — builds credibility by acknowledging the hard questions.`,
+      desc: `Investor-facing section addressing engineering barriers, regulatory hurdles, and market gap, builds credibility by acknowledging the hard questions.`,
     },
     {
       title: 'Feedback capture',
@@ -71,7 +71,7 @@ const content = {
   designDecisions: [
     {
       title: 'Removable battery framing',
-      desc: `Rather than explaining lithium battery safety in technical terms, reframed charging as "Charge It Like Your Toothbrush" — familiar, non-threatening, immediately understood.`,
+      desc: `Rather than explaining lithium battery safety in technical terms, reframed charging as "Charge It Like Your Toothbrush", familiar, non-threatening, immediately understood.`,
     },
     {
       title: '"Why doesn\'t this exist?" section',
@@ -96,10 +96,10 @@ const content = {
   ],
 
   learnings: [
-    'AI-assisted tools like Lovable dramatically compress the concept-to-prototype timeline — this site went from idea to functional prototype in hours, not weeks.',
+    'AI-assisted tools like Lovable dramatically compress the concept-to-prototype timeline. This site went from idea to functional prototype in hours, not weeks.',
     'Narrative structure matters more than visual polish for investor-facing concepts. Addressing objections proactively ("why doesn\'t this exist?") was more persuasive than adding more feature sections.',
     'Designing for a product that doesn\'t physically exist yet requires careful balance: enough specificity to feel real, enough restraint to avoid overpromising.',
-    'Iterative prompt-driven design mirrors traditional design iteration — the loop is just faster. Each cycle still requires human judgement on hierarchy, tone, and information architecture.',
+    'Iterative prompt-driven design mirrors traditional design iteration, the loop is just faster. Each cycle still requires human judgement on hierarchy, tone, and information architecture.',
   ],
 
   nextSteps: [
@@ -110,21 +110,21 @@ const content = {
     'Iterate on mobile experience based on analytics and session recordings.',
   ],
 
-  aiDisclosure: `AI (Lovable / GPT) was used to scaffold the React codebase, generate product imagery, and iterate on copy and layout. All design decisions — information architecture, narrative structure, visual hierarchy, and strategic framing — were human-directed. Each AI-generated output was reviewed, refined, and often substantially reworked to serve the project's goals.`,
+  aiDisclosure: `AI (Lovable / GPT) was used to scaffold the React codebase, generate product imagery, and iterate on copy and layout. All design decisions, information architecture, narrative structure, visual hierarchy, and strategic framing, were human-directed. Each AI-generated output was reviewed, refined, and often substantially reworked to serve the project's goals.`,
 };
 
 const faqs = [
   {
     q: 'Is it safe to use a battery-powered device in the shower?',
-    a: 'Yes — ShowerBoost is designed with an IPX-rated waterproof housing that meets international standards for water resistance in wet environments. The lithium battery unit is fully sealed and removable, so it never comes into direct contact with water. All electrical components are isolated from the water flow path.',
+    a: 'Yes, ShowerBoost is designed with an IPX-rated waterproof housing that meets international standards for water resistance in wet environments. The lithium battery unit is fully sealed and removable, so it never comes into direct contact with water. All electrical components are isolated from the water flow path.',
   },
   {
     q: 'How long does the battery last?',
-    a: 'The target battery life is 45–90 minutes of continuous use per charge, depending on water pressure conditions and pump load. For most showers (5–10 minutes), that\'s 5–15 showers per charge. The battery charges via USB-C in approximately 2 hours — similar to a toothbrush or shaver.',
+    a: 'The target battery life is 45–90 minutes of continuous use per charge, depending on water pressure conditions and pump load. For most showers (5–10 minutes), that\'s 5–15 showers per charge. The battery charges via USB-C in approximately 2 hours, similar to a toothbrush or shaver.',
   },
   {
     q: 'Will it work with my existing shower fitting?',
-    a: 'ShowerBoost is designed to use a standard ½-inch BSP thread fitting — the most common shower connection in Australia, the UK, and most of Europe. It screws onto the existing pipe where your showerhead connects, requiring no tools and no plumber. Adaptors for other thread types are planned.',
+    a: 'ShowerBoost is designed to use a standard ½-inch BSP thread fitting, the most common shower connection in Australia, the UK, and most of Europe. It screws onto the existing pipe where your showerhead connects, requiring no tools and no plumber. Adaptors for other thread types are planned.',
   },
   {
     q: 'How much will it cost?',
@@ -136,40 +136,40 @@ const faqs = [
   },
   {
     q: 'Does it work with all water types?',
-    a: 'The built-in sediment filter is designed to handle typical municipal water supplies, including mildly hard water. The filter is user-replaceable (target: every 3–6 months). Extremely hard water or water with high iron content may require additional pre-filtration — this will be addressed in the product specs.',
+    a: 'The built-in sediment filter is designed to handle typical municipal water supplies, including mildly hard water. The filter is user-replaceable (target: every 3–6 months). Extremely hard water or water with high iron content may require additional pre-filtration. This will be addressed in the product specs.',
   },
 ];
 
-// Gallery images — real product renders from the ShowerBoost Lovable project
+// Gallery images, real product renders from the ShowerBoost Lovable project
 // Note: save the ChatGPT conversation screenshot to /images/showerboost/chatgpt-ideation.png
 const galleryImages = [
   {
     src: '/images/showerboost/product-wall-mounted.png',
-    alt: 'ShowerBoost device installed on a shower wall — the full product concept',
+    alt: 'ShowerBoost device installed on a shower wall, the full product concept',
     hint: 'product wall mounted render',
     label: 'Product Concept Render',
   },
   {
     src: '/images/showerboost/product-handheld.png',
-    alt: 'ShowerBoost compact inline device — handheld product render',
+    alt: 'ShowerBoost compact inline device, handheld product render',
     hint: 'product handheld render',
     label: 'Device Close-Up',
   },
   {
     src: '/images/showerboost/before-after-pressure.png',
-    alt: 'Before and after pressure comparison — problem framing visual',
+    alt: 'Before and after pressure comparison, problem framing visual',
     hint: 'before after water pressure comparison',
     label: 'Pressure Comparison',
   },
   {
     src: '/images/showerboost/product-battery-charging.png',
-    alt: 'ShowerBoost removable battery — "charge it like your toothbrush" framing',
+    alt: 'ShowerBoost removable battery, "charge it like your toothbrush" framing',
     hint: 'battery charging product shot',
     label: 'Battery & Charging',
   },
   {
     src: '/images/showerboost/product-installation.png',
-    alt: 'ShowerBoost 30-second installation — screws onto existing shower fitting',
+    alt: 'ShowerBoost 30-second installation, screws onto existing shower fitting',
     hint: 'product installation diagram',
     label: '30-Second Installation',
   },
@@ -292,7 +292,7 @@ export default function ShowerBoostPage() {
           <CaseStudyTOC
             items={[
               { href: '#overview', label: 'Overview' },
-              { href: '#ideation', label: 'Ideation — ChatGPT' },
+              { href: '#ideation', label: 'Ideation: ChatGPT' },
               { href: '#context', label: 'Context & audience' },
               { href: '#constraints', label: 'Constraints' },
               { href: '#design-cycles', label: 'Design cycles' },
@@ -331,10 +331,10 @@ export default function ShowerBoostPage() {
 
           {/* Ideation screenshot */}
           <section id="ideation" className="cs-section">
-            <h2 className="cs-h2">Where it started — ChatGPT ideation</h2>
+            <h2 className="cs-h2">Where it started: ChatGPT ideation</h2>
             <p className="text-foreground/80 mb-4">
               The concept began with a research conversation with ChatGPT to explore whether a
-              product like this already existed in the market — and to map the problem space before
+              product like this already existed in the market, and to map the problem space before
               any design work started.
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -344,7 +344,7 @@ export default function ShowerBoostPage() {
               className="w-full h-auto rounded-md border border-border shadow-medium"
             />
             <p className="text-xs text-muted-foreground mt-2">
-              ChatGPT market research conversation — the starting point for the ShowerBoost concept.{' '}
+              ChatGPT market research conversation, the starting point for the ShowerBoost concept.{' '}
               <span className="text-accent">                          
               </span>
             </p>
@@ -354,7 +354,7 @@ export default function ShowerBoostPage() {
 
           {/* Context */}
           <section id="context" className="cs-section">
-            <h2 className="cs-h2">Context — the problem space & audience</h2>
+            <h2 className="cs-h2">Context: the problem space & audience</h2>
             <p className="text-foreground/80">{content.context}</p>
           </section>
 
@@ -374,7 +374,7 @@ export default function ShowerBoostPage() {
 
           {/* Design Cycles */}
           <section id="design-cycles" className="cs-section">
-            <h2 className="cs-h2">Approach & evolution — design cycles</h2>
+            <h2 className="cs-h2">Approach & evolution: design cycles</h2>
             <p className="text-foreground/80 mb-6">
               Six iterative design cycles shaped the final prototype, each building on the last:
             </p>
@@ -502,7 +502,7 @@ export default function ShowerBoostPage() {
               <div>
                 <h3 className="font-semibold mb-1">Status</h3>
                 <p className="text-muted-foreground">
-                  Live prototype — concept/validation phase
+                  Live prototype, concept/validation phase
                 </p>
               </div>
               <Separator />
@@ -589,7 +589,7 @@ export default function ShowerBoostPage() {
       <section id="faq" className="mt-16">
         <h3 className="cs-h2 text-center">Frequently asked questions</h3>
         <p className="text-center text-muted-foreground text-sm mb-8">
-          Common questions about ShowerBoost — the product concept.
+          Common questions about ShowerBoost, the product concept.
         </p>
         <Accordion type="single" collapsible className="max-w-2xl mx-auto">
           {faqs.map((faq, i) => (

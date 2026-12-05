@@ -26,7 +26,7 @@ const PROGRAM: Record<string, { label: string; overlay: string; dot: string }> =
     dot: 'bg-orange-500',
   },
   Shared: {
-    label: 'Shared — both programmes',
+    label: 'Shared: both programmes',
     overlay: 'bg-green-700/60',
     dot: 'bg-green-500',
   },
@@ -136,10 +136,10 @@ export default function OuaDesignProcessPage() {
             <section id="orca-pod" className="cs-section">
                 <h2 className="cs-h2">The Orca Pod</h2>
                 <p className="text-foreground/80 mb-4">
-                  For three years, I had the privilege of designing learning across a diverse portfolio of OUA courses alongside an extraordinary team we called the Orca Pod, part of the Learning Enhancement Innovation division at the University of Adelaide. The name fit us perfectly. Orcas move with precision, communicate constantly, and rely on collective intelligence to navigate vast and unpredictable waters. That was exactly how we worked — no one operated alone. Ideas surfaced, circled, and strengthened through shared effort.
+                  For three years, I had the privilege of designing learning across a diverse portfolio of OUA courses alongside an extraordinary team we called the Orca Pod, part of the Learning Enhancement Innovation division at the University of Adelaide. The name fit us perfectly. Orcas move with precision, communicate constantly, and rely on collective intelligence to navigate vast and unpredictable waters. That was exactly how we worked. No one operated alone. Ideas surfaced, circled, and strengthened through shared effort.
                 </p>
                 <p className="text-foreground/80 mb-6">
-                  The pod changed over time. People moved on, new directions called, but the group's rhythm never broke. We held onto our Salmon Hats, stayed tightly coordinated, and when challenges appeared immovable, we did what orcas do best — worked together beneath the surface until something shifted. Presenting our collective process at ASCILITE 2025 gave us a moment to surface and look back at what we had built. A special acknowledgement goes to Tim Klapdor, my line manager across the entire UoA project, who built the companion portfolio site that documents this work in full.
+                  The pod changed over time. People moved on, new directions called, but the group's rhythm never broke. We held onto our Salmon Hats, stayed tightly coordinated, and when challenges appeared immovable, we did what orcas do best, worked together beneath the surface until something shifted. Presenting our collective process at ASCILITE 2025 gave us a moment to surface and look back at what we had built. A special acknowledgement goes to Tim Klapdor, my line manager across the entire UoA project, who built the companion portfolio site that documents this work in full.
                 </p>
                 <a
                   href={`${UOA_BASE}/people/rich-bartlett/`}
@@ -161,7 +161,7 @@ export default function OuaDesignProcessPage() {
                   {Object.entries(PROGRAM).map(([key, p]) => (
                     <div key={key} className="flex items-center gap-2 text-xs font-medium">
                       <span className={`w-3 h-3 rounded-full flex-shrink-0 ${p.dot}`} />
-                      <span><strong>{key}</strong> — {p.label}</span>
+                      <span><strong>{key}</strong>: {p.label}</span>
                     </div>
                   ))}
                 </div>

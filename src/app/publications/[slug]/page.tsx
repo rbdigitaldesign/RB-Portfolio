@@ -177,12 +177,12 @@ export default async function PublicationPage({ params }: { params: { slug: stri
 
       <Separator className="my-8" />
 
-      {/* Collaborative process — accordion */}
+      {/* Collaborative process, accordion */}
       {contentHtml && (
         <Accordion type="single" collapsible className="w-full">
           <AccordionItem value="process" className="border-border">
             <AccordionTrigger className="font-headline font-semibold text-base hover:no-underline py-5">
-              {fm.body_label ?? 'Behind the paper — collaborative process notes'}
+              {fm.body_label ?? 'Behind the paper, collaborative process notes'}
             </AccordionTrigger>
             <AccordionContent>
               <div

@@ -99,12 +99,12 @@ export default function OuaOrientationRedesignPage() {
           <CaseStudyTOC items={[
             { href: '#overview', label: 'Overview' },
             { href: '#plan_methods', label: 'Plan & methods' },
-            { href: '#phase1', label: 'Phase 1 — Evaluation' },
+            { href: '#phase1', label: 'Phase 1: Evaluation' },
             { href: '#collab_figma', label: 'Collaborative design (Figma)' },
-            { href: '#phase2', label: 'Phase 2 — Student engagement' },
-            { href: '#phase3', label: 'Phase 3 — Workshop development' },
+            { href: '#phase2', label: 'Phase 2: Student engagement' },
+            { href: '#phase3', label: 'Phase 3: Workshop development' },
             { href: '#workshop_action', label: 'Workshop in action' },
-            { href: '#phase4', label: 'Phase 4 — Synthesis & decisions' },
+            { href: '#phase4', label: 'Phase 4: Synthesis & decisions' },
             { href: '#wireframes', label: 'Wireframes & implementation notes' },
             { href: '#iterations', label: 'Iterations beyond the workshop' },
             { href: '#assessments_modules', label: 'Assessment overview & module pages' },
@@ -124,20 +124,20 @@ export default function OuaOrientationRedesignPage() {
                 <h2 className="cs-h2">Plan & methods</h2>
                 <h3 className="font-semibold text-lg mb-2">Plan</h3>
                 <ol className="list-decimal list-outside space-y-2 pl-5 text-foreground/80">
-                    <li>Phase 1 — Evaluation: Critique the current orientation sequence and its fitness for OUA students.</li>
-                    <li>Phase 2 — Student engagement: Form a Students as Partners focus group.</li>
-                    <li>Phase 3 — Workshop development & facilitation: Build a Miro-based session and run it on Zoom.</li>
-                    <li>Phase 4 — Data synthesis & iteration: Turn insights into prototypes, then refine.</li>
-                    <li>Phase 5 — Implementation & review: Hand off clear specs; establish a feedback loop.</li>
+                    <li>Phase 1, Evaluation: Critique the current orientation sequence and its fitness for OUA students.</li>
+                    <li>Phase 2, Student engagement: Form a Students as Partners focus group.</li>
+                    <li>Phase 3, Workshop development & facilitation: Build a Miro-based session and run it on Zoom.</li>
+                    <li>Phase 4, Data synthesis & iteration: Turn insights into prototypes, then refine.</li>
+                    <li>Phase 5, Implementation & review: Hand off clear specs; establish a feedback loop.</li>
                 </ol>
                 <h3 className="font-semibold text-lg mt-4 mb-2">Methodologies & Tools</h3>
                 <p className="text-foreground/80">Surveys, Focus group (Students as Partners), Miro, Jira, Canvas LMS, Zoom, Google Docs/Forms.</p>
             </section>
             <section id="phase1" className="cs-section">
-                <h2 className="cs-h2">Phase 1 — Evaluation</h2>
+                <h2 className="cs-h2">Phase 1: Evaluation</h2>
                 <p className="text-foreground/80">Current OUA MyUni Orientation (critique)</p>
                 <Image src="https://i.imgur.com/gWovhCt.png" alt="Critique of current OUA orientation sequences" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/gWovhCt.png'))} />
-                <p className="text-foreground/80 mt-4">Sinead produced a detailed review covering copy, videos, visuals, HTML, and Google comment threads. Together we captured strengths, gaps, and actionable fixes—becoming the foundation for our redesign plan.</p>
+                <p className="text-foreground/80 mt-4">Sinead produced a detailed review covering copy, videos, visuals, HTML, and Google comment threads. Together we captured strengths, gaps, and actionable fixes, becoming the foundation for our redesign plan.</p>
                 <h3 className="font-semibold text-lg mt-4 mb-2">Ideas for iteration</h3>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
                     <li>Calendar buttons for iCal/Outlook/Gmail to add dates easily</li>
@@ -155,12 +155,12 @@ export default function OuaOrientationRedesignPage() {
                 </div>
             </section>
             <section id="phase2" className="cs-section">
-                <h2 className="cs-h2">Phase 2 — Student engagement</h2>
+                <h2 className="cs-h2">Phase 2: Student engagement</h2>
                 <Image src="https://i.imgur.com/2CoZxAy.png" alt="Requirements scoped for Students as Partners" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/2CoZxAy.png'))} />
                 <p className="text-foreground/80 mt-4">We scoped collaboration with a Students as Partners cohort reflecting our OUA audience to ground decisions in authentic needs and expectations.</p>
             </section>
             <section id="phase3" className="cs-section">
-                <h2 className="cs-h2">Phase 3 — Workshop development & facilitation</h2>
+                <h2 className="cs-h2">Phase 3: Workshop development & facilitation</h2>
                  <Image src="https://i.imgur.com/c8GRodH.png" alt="Workshop preparation plan and materials" width={800} height={450} className="mt-4 rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/c8GRodH.png'))} />
                 <p className="text-foreground/80 mt-4">We prepared pre-workshop quizzes, a facilitator script, and a Miro activity board stored in a shared drive. Activities included:</p>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
@@ -178,7 +178,7 @@ export default function OuaOrientationRedesignPage() {
                 <p className="text-foreground/80 mt-4">Nine students joined online. Keeping cameras on helped sustain engagement and let us read reactions in real time.</p>
             </section>
             <section id="phase4" className="cs-section">
-              <h2 className="cs-h2">Phase 4 — Data synthesis & design decisions</h2>
+              <h2 className="cs-h2">Phase 4: Data synthesis & design decisions</h2>
               <div className="space-y-4 my-4">
                   <Image src="https://i.imgur.com/o4fCNH3.png" alt="Sinead's insights" width={800} height={450} className="rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/o4fCNH3.png'))} />
                   <Image src="https://i.imgur.com/bREUY4l.jpeg" alt="Rich's insights" width={800} height={450} className="rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/bREUY4l.jpeg'))} />
@@ -186,8 +186,8 @@ export default function OuaOrientationRedesignPage() {
               </div>
               <h3 className="font-semibold text-lg mt-4 mb-2">Key takeaways from students</h3>
               <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
-                  <li>Welcome video works — keep it.</li>
-                  <li>Simplify the home/orientation page — remove module boxes; streamline the start.</li>
+                  <li>Welcome video works, keep it.</li>
+                  <li>Simplify the home/orientation page, remove module boxes; streamline the start.</li>
                   <li>Prioritise critical links at the top (orientation, modules, assignment help).</li>
                   <li>Make important help persistent on the home hub.</li>
                   <li>Headings & typography need stronger hierarchy; rename "About this Course" → "Orientation".</li>
@@ -211,7 +211,7 @@ export default function OuaOrientationRedesignPage() {
             </section>
             <section id="iterations" className="cs-section">
                 <h2 className="cs-h2">Iterations beyond the workshop</h2>
-                <p className="text-foreground/80 mb-4">The work continued—technology and policy shifted, so did the UX. We introduced cue boxes, refined assessment timelines, and explored ChatGPT integration for targeted student support.</p>
+                <p className="text-foreground/80 mb-4">The work continued, technology and policy shifted, so did the UX. We introduced cue boxes, refined assessment timelines, and explored ChatGPT integration for targeted student support.</p>
                 <div className="iphone-row">
                     <Image src="https://i.imgur.com/8X3YxWz.png" alt="Iteration 1" width={200} height={400} className="rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/8X3YxWz.png'))} />
                     <Image src="https://i.imgur.com/7gGaVp3.png" alt="Iteration 2" width={200} height={400} className="rounded-lg shadow-md cursor-pointer" onClick={() => handleImageClick(findImageIndex('https://i.imgur.com/7gGaVp3.png'))} />
@@ -235,7 +235,7 @@ export default function OuaOrientationRedesignPage() {
             </section>
             <section id="learnings" className="cs-section">
               <h2 className="cs-h2">Learnings, appreciation & reflection</h2>
-              <p className="text-foreground/80">This project was an exercise in iterative design (Buxton, 2007), grounded in a students-as-partners approach (Healey et al., 2016) and guided by principles of simplicity (Hick's Law, 2007) and user-centred thinking (Norman, 2013). The feedback loops informed every enhancement, and the partnership with students provided an evidence base that elevated the final experience. It proved that virtual environments can foster deep, meaningful collaboration—a learning that now informs my entire design practice. I am particularly grateful to my colleague Sinead, whose expertise and collaborative spirit were invaluable, and to Marziah for her crucial role in organising student engagement. My thanks also go to the Media team, Learning Designers, and Digital Education Officers whose collective efforts were pivotal to the project's success.</p>
+              <p className="text-foreground/80">This project was an exercise in iterative design (Buxton, 2007), grounded in a students-as-partners approach (Healey et al., 2016) and guided by principles of simplicity (Hick's Law, 2007) and user-centred thinking (Norman, 2013). The feedback loops informed every enhancement, and the partnership with students provided an evidence base that elevated the final experience. It proved that virtual environments can foster deep, meaningful collaboration, a learning that now informs my entire design practice. I am particularly grateful to my colleague Sinead, whose expertise and collaborative spirit were invaluable, and to Marziah for her crucial role in organising student engagement. My thanks also go to the Media team, Learning Designers, and Digital Education Officers whose collective efforts were pivotal to the project's success.</p>
             </section>
              <section id="references" className="cs-section">
                 <h2 className="cs-h2">References</h2>

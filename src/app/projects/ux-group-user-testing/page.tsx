@@ -80,7 +80,7 @@ export default function UxGroupUserTestingPage() {
         <main className="lg:col-span-2 space-y-12">
             <section id="background">
                 <h2 className="cs-h2">Project background</h2>
-                <p className="text-foreground/80">In early 2025 our UX subgroup formed to address a long-standing pain point: page titling and navigation clarity in Canvas, particularly where numbers couldn't be used because of stackable curriculum requirements.<br/><br/>We met weekly in Miro to collect examples, frame a shared design challenge, and prototype naming conventions that improved readability, accessibility, and wayfinding. As those explorations progressed, Tim Churchward produced an early Dynamic Home concept—an integrated course home page that surfaces the essentials (course info, modules, assessments) without forcing students to detour through Modules.<br/><br/>That pivot set us up to validate four approaches directly with students and let the evidence guide the next iteration of the template.</p>
+                <p className="text-foreground/80">In early 2025 our UX subgroup formed to address a long-standing pain point: page titling and navigation clarity in Canvas, particularly where numbers couldn't be used because of stackable curriculum requirements.<br/><br/>We met weekly in Miro to collect examples, frame a shared design challenge, and prototype naming conventions that improved readability, accessibility, and wayfinding. As those explorations progressed, Tim Churchward produced an early Dynamic Home concept, an integrated course home page that surfaces the essentials (course info, modules, assessments) without forcing students to detour through Modules.<br/><br/>That pivot set us up to validate four approaches directly with students and let the evidence guide the next iteration of the template.</p>
             </section>
             
             <Separator />
@@ -115,10 +115,10 @@ export default function UxGroupUserTestingPage() {
                 <h2 className="cs-h2">What we tested</h2>
                 <p className="text-foreground/80 mb-4">We put four elements in front of students:</p>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
-                    <li><strong>Home page variants</strong> — the current template, a numbered/home variant, and Tim's Dynamic Home.</li>
-                    <li><strong>Course information</strong> — a three-separate-pages pattern vs a single tabbed page.</li>
-                    <li><strong>Course roadmap</strong> — a table showing weeks, events, and assessments.</li>
-                    <li><strong>Banners</strong> — five banner treatments and image-type preferences.</li>
+                    <li><strong>Home page variants</strong>: the current template, a numbered/home variant, and Tim's Dynamic Home.</li>
+                    <li><strong>Course information</strong>: a three-separate-pages pattern vs a single tabbed page.</li>
+                    <li><strong>Course roadmap</strong>: a table showing weeks, events, and assessments.</li>
+                    <li><strong>Banners</strong>: five banner treatments and image-type preferences.</li>
                 </ul>
             </section>
             
@@ -138,7 +138,7 @@ export default function UxGroupUserTestingPage() {
                      <div>
                         <h3 className="cs-h3">Course information</h3>
                         <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-2">
-                            <li>80% preferred the tabbed page over three separate pages—fewer clicks, easier scanning.</li>
+                            <li>80% preferred the tabbed page over three separate pages, fewer clicks, easier scanning.</li>
                             <li>Usability tests showed why: routing via the Modules page added an unexpected middle step and cognitive load.</li>
                             <li>Improvements students asked for: CLOs above PLOs, clearer table typography, and consistent list styles.</li>
                         </ul>
@@ -155,7 +155,7 @@ export default function UxGroupUserTestingPage() {
                         <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-2">
                             <li>No single visual winner. Many students preferred no image or authentic course-related images over marketing/stock.</li>
                             <li>Strong expectation that the course code appears on the banner.</li>
-                            <li>Overall sentiment: banners are nice-to-have, not a priority—get structure/navigation right first.</li>
+                            <li>Overall sentiment: banners are nice-to-have, not a priority, get structure/navigation right first.</li>
                         </ul>
                     </div>
                 </div>
@@ -185,7 +185,7 @@ export default function UxGroupUserTestingPage() {
                         </ol>
                     </li>
                     <li>Bring stimulus sheets for group discussions to focus conversation (screens/printouts).</li>
-                    <li>Treat "don't make me think" as a design constraint—every extra hop or ambiguous label compounds cognitive load.</li>
+                    <li>Treat "don't make me think" as a design constraint, every extra hop or ambiguous label compounds cognitive load.</li>
                 </ul>
             </section>
             
@@ -227,10 +227,10 @@ export default function UxGroupUserTestingPage() {
                     <h3 className="font-semibold mb-1">Team & roles</h3>
                     <p className="text-muted-foreground">
                         <strong>UX subgroup contributors:</strong><br/>
-                        Tim Churchward — lead designer for the Dynamic Home<br/>
-                        Rich Bartlett — research and facilitation<br/>
-                        Kelli Knuth — research and facilitation<br/>
-                        Alex Price — research and facilitation<br/><br/>
+                        Tim Churchward, lead designer for the Dynamic Home<br/>
+                        Rich Bartlett, research and facilitation<br/>
+                        Kelli Knuth, research and facilitation<br/>
+                        Alex Price, research and facilitation<br/><br/>
                         <strong>Reference/team coordination:</strong><br/>
                         Kat Alchin, Josh Cramp, Andrew Beatton
                     </p>

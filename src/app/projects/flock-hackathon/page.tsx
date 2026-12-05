@@ -25,7 +25,7 @@ import { CaseStudyTOC } from '@/components/case-study-toc';
 import { CaseStudyHeader } from '@/components/case-study-header';
 
 const projectContent = {
-  brief: `Design an equitable, cooperative online platform for creators—an alternative to extractive models (Patreon-style)—grounded in feminist principles and 'care before code'.`,
+  brief: `Design an equitable, cooperative online platform for creators, an alternative to extractive models (Patreon-style), grounded in feminist principles and 'care before code'.`,
   problem: [
     `Layered fees and extractive economics disadvantage creators.`,
     `Creators bring audiences yet lack governance power and upside.`,
@@ -84,7 +84,7 @@ function calculateReadingTime(text: string) {
 const Testimonial = ({ quote, author, company }: { quote: string, author: string, company?: string }) => (
     <blockquote>
         <p>{quote}</p>
-        <cite>— {author}{company && `, ${company}`}</cite>
+        <cite>{author}{company && `, ${company}`}</cite>
     </blockquote>
 );
 
@@ -172,7 +172,7 @@ export default function FlockHackathonProjectPage() {
             <Separator />
 
             <section id="concept" className="cs-section">
-                <h2 className="cs-h2">The concept — Flock (working name: "Matreon")</h2>
+                <h2 className="cs-h2">The concept: Flock (working name: "Matreon")</h2>
                 <ol className="list-decimal list-outside space-y-2 pl-5 text-foreground/80">
                    {projectContent.concept.map((item, i) => 
                      <li key={i} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') }} />
@@ -240,7 +240,7 @@ export default function FlockHackathonProjectPage() {
             <CardContent className="space-y-4 text-sm">
                 <div>
                     <h3 className="font-semibold mb-1">Event</h3>
-                    <p className="text-muted-foreground">Hen House Hackathon — Lot 14 / Stone & Chalk (Adelaide)</p>
+                    <p className="text-muted-foreground">Hen House Hackathon, Lot 14 / Stone & Chalk (Adelaide)</p>
                 </div>
                 <Separator />
                  <div>

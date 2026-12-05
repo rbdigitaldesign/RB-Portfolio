@@ -5,7 +5,7 @@ import { ArrowRight, ExternalLink } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About — Rich Bartlett',
+  title: 'About: Rich Bartlett',
   description:
     'Learning Designer and UX practitioner based in Adelaide, Australia. 15+ years across tech and education.',
 };
@@ -37,19 +37,19 @@ const TOOLS = [
 ];
 
 const INTERESTS = [
-  { emoji: '🏋️', text: 'CrossFit and Weightlifting — my main outlet for clearing the head. I compete casually with myself, chase PRs, and generally enjoy feeling broken the next morning.' },
+  { emoji: '🏋️', text: 'CrossFit and Weightlifting, my main outlet for clearing the head. I compete casually with myself, chase PRs, and generally enjoy feeling broken the next morning.' },
   { emoji: '⛺', text: 'Camping with family and friends across SA. There\'s something about unplugging in the Flinders Ranges or on the Eyre Peninsula that resets everything.' },
-  { emoji: '🐕', text: 'Beach runs and park sessions with Jerry Boi Seinfeld — a Kelpie cross with strong opinions, selective hearing, and an inexhaustible need to fetch.' },
+  { emoji: '🐕', text: 'Beach runs and park sessions with Jerry Boi Seinfeld, a Kelpie cross with strong opinions, selective hearing, and an inexhaustible need to fetch.' },
   { emoji: '🎧', text: 'Podcast rotation: Heavyweight, Science Vs, How I Built This, Diary of a CEO (Steve Bartlett, no relation). Always learning something on the school run.' },
   { emoji: '🎸', text: 'Slowly learning guitar. Very slowly. Currently in a three-year standoff with F chord.' },
   { emoji: '🍺', text: 'A good beer with good people. Preferably a local craft pale ale on a Friday afternoon, ideally somewhere with a view.' },
   { emoji: '💍', text: 'Married to an incredible Nursey wifey who keeps the whole show running and somehow still finds time to laugh at my jokes.' },
-  { emoji: '👧', text: 'Proud Girl Dad to Maggie — and another bub on the way in July 2026 (gender TBD, chaos guaranteed).' },
+  { emoji: '👧', text: 'Proud Girl Dad to Maggie, and another bub on the way in July 2026 (gender TBD, chaos guaranteed).' },
 ];
 
 const LIFE_LEFT = [
   { src: '/life-guitar.jpg', alt: 'Playing guitar with my daughter' },
-  { src: '/life-beer.jpg', alt: 'A cold beer — priorities intact' },
+  { src: '/life-beer.jpg', alt: 'A cold beer, priorities intact' },
   { src: '/life-crossfit.jpg', alt: 'CrossFit box jump' },
   { src: '/life-camping.jpg', alt: 'Camping across SA' },
 ];
@@ -119,8 +119,8 @@ export default function AboutPage() {
           </p>
           <p>
             My practice combines systems thinking, iterative design, and a genuine curiosity for
-            how things work. I work collaboratively with academics, developers, and media specialists
-            — because the best results come from shared insight and diverse perspectives.
+            how things work. I work collaboratively with academics, developers, and media specialists,
+            because the best results come from shared insight and diverse perspectives.
           </p>
         </div>
         <div className="space-y-4">

@@ -95,7 +95,7 @@ export default function Home() {
               className="group block border-t border-border hover:bg-muted/20 transition-colors"
             >
               <div className="max-w-7xl mx-auto px-6 md:px-16 py-10 md:py-14 grid md:grid-cols-2 gap-8 md:gap-16 items-center">
-                {/* Image — alternates side on desktop */}
+                {/* Image, alternates side on desktop */}
                 <div
                   className={`relative aspect-[16/10] overflow-hidden bg-muted rounded-sm ${
                     i % 2 === 1 ? 'md:order-2' : ''

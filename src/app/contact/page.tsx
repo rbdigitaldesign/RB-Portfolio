@@ -2,8 +2,8 @@ import { ContactForm } from '@/components/contact-form';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Contact — Rich Bartlett',
-  description: 'Get in touch with Rich Bartlett — learning design, UX projects, or just a conversation.',
+  title: 'Contact: Rich Bartlett',
+  description: 'Get in touch with Rich Bartlett, learning design, UX projects, or just a conversation.',
 };
 
 export default function ContactPage() {

@@ -2,8 +2,8 @@ import { ArrowRight } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Résumé — Rich Bartlett',
-  description: 'Download the résumé of Rich Bartlett — LDX Designer based in Australia.',
+  title: 'Résumé: Rich Bartlett',
+  description: 'Download the résumé of Rich Bartlett, LDX Designer based in Australia.',
 };
 
 export default function ResumePage() {
@@ -18,7 +18,7 @@ export default function ResumePage() {
 
       <div className="max-w-xl space-y-6">
         <p className="text-muted-foreground leading-relaxed">
-          My résumé covers my experience across Australia's technology and education sectors —
+          My résumé covers my experience across Australia's technology and education sectors, 
           from instructional design and curriculum development to UX research and product design.
         </p>
         <a

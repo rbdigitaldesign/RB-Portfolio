@@ -99,7 +99,7 @@ export default function UxSurveyCaseStudyPage() {
         </div>
         <div className="text-center">
             <p className="text-4xl md:text-5xl font-bold font-headline text-primary dark:text-primary-foreground mb-2">
-              UX Survey of Learning Design Practice — LEI & TIU 2025
+              UX Survey of Learning Design Practice, LEI & TIU 2025
             </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
               A quick pulse on practices, confidence, barriers, and platform preferences

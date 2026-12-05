@@ -5,7 +5,7 @@ import { getAllPublications } from '@/lib/content';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Publications — Rich Bartlett',
+  title: 'Publications: Rich Bartlett',
   description: 'Academic papers and conference publications by Rich Bartlett.',
 };
 
@@ -42,7 +42,7 @@ export default function PublicationsPage() {
                 {pub.venue && <> · {pub.venue}</>}
               </p>
 
-              {/* Title — links to internal detail page */}
+              {/* Title, links to internal detail page */}
               <h2 className="font-headline font-semibold text-xl leading-snug mb-2">
                 <Link
                   href={`/publications/${pub.slug}`}

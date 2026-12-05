@@ -23,7 +23,7 @@ import {
 // AU brand colour config per discipline
 // Bright Blue  #1448FF  AI & Computing
 // N.T. Purple  #836BFF  Sciences & Engineering
-// Teal         #0D9488  Health & Life Sciences (complementary — AU palette has no green)
+// Teal         #0D9488  Health & Life Sciences (complementary, AU palette has no green)
 // Dark Blue    #140F50  Humanities, Law & Business (with purple accent)
 // ---------------------------------------------------------------------------
 
@@ -36,7 +36,7 @@ type DiscConfig = {
 }
 
 const DISC_CONFIG: Record<Discipline, DiscConfig> = {
-  // Bright Blue — matches AU brand
+  // Bright Blue, matches AU brand
   'AI & Computing': {
     gradient: 'linear-gradient(135deg, #1448FF 0%, #140F50 100%)',
     overlay:  'bg-[#1448FF]/60',
@@ -44,7 +44,7 @@ const DISC_CONFIG: Record<Discipline, DiscConfig> = {
     badge:    'bg-[#1448FF]/30 text-white backdrop-blur-sm',
     badgeLight: 'bg-[#1448FF]/15 text-[#1448FF] dark:text-blue-300',
   },
-  // North Terrace Purple — matches AU brand
+  // North Terrace Purple, matches AU brand
   'Sciences & Engineering': {
     gradient: 'linear-gradient(135deg, #836BFF 0%, #140F50 100%)',
     overlay:  'bg-[#836BFF]/60',
@@ -52,7 +52,7 @@ const DISC_CONFIG: Record<Discipline, DiscConfig> = {
     badge:    'bg-[#836BFF]/30 text-white backdrop-blur-sm',
     badgeLight: 'bg-[#836BFF]/15 text-[#836BFF] dark:text-violet-300',
   },
-  // Teal — complementary to AU palette (no native green in brand)
+  // Teal, complementary to AU palette (no native green in brand)
   'Health & Life Sciences': {
     gradient: 'linear-gradient(135deg, #0D9488 0%, #140F50 100%)',
     overlay:  'bg-teal-600/60',
@@ -60,7 +60,7 @@ const DISC_CONFIG: Record<Discipline, DiscConfig> = {
     badge:    'bg-teal-700/30 text-white backdrop-blur-sm',
     badgeLight: 'bg-teal-100 text-teal-800 dark:bg-teal-900/30 dark:text-teal-300',
   },
-  // Dark Blue — matches AU brand
+  // Dark Blue, matches AU brand
   'Humanities, Law & Business': {
     gradient: 'linear-gradient(135deg, #836BFF 0%, #140F50 100%)',
     overlay:  'bg-[#140F50]/65',
@@ -192,7 +192,7 @@ function ContributionDetail({ c }: { c: CourseContribution }) {
               <ul className="space-y-2">
                 {c.solution.interfaces.map((iface) => (
                   <li key={iface.name} className="text-sm text-muted-foreground">
-                    <strong className="text-foreground">{iface.name}</strong> — {iface.desc}
+                    <strong className="text-foreground">{iface.name}</strong>: {iface.desc}
                   </li>
                 ))}
               </ul>
@@ -362,7 +362,7 @@ function CourseModal({
 
         <div className="p-6 space-y-8">
 
-          {/* Key Activities — shown for standard courses */}
+          {/* Key Activities, shown for standard courses */}
           {course.activities.length > 0 && (
             <section>
               <h3 className="font-headline font-semibold text-lg mb-3">Key Activities</h3>
@@ -448,7 +448,7 @@ function CourseModal({
             )}
           </section>
 
-          {/* Screenshots placeholder — only when no contributions */}
+          {/* Screenshots placeholder. Only when no contributions */}
           {!course.contributions?.length && (
             <section>
               <h3 className="font-headline font-semibold text-lg mb-3">Screenshots &amp; Media</h3>

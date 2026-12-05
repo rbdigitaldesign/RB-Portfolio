@@ -103,7 +103,7 @@ export default function CanvasQuickNavPage() {
                     </p>
                 </div>
                  <StatusNote>
-                    Important context — This component was created as a custom solution for an academic request. It is not a standard university pattern, as a global navigation feature is planned for the LMS. This page demonstrates a collaborative coding solution.
+                    Important context. This component was created as a custom solution for an academic request. It is not a standard university pattern, as a global navigation feature is planned for the LMS. This page demonstrates a collaborative coding solution.
                 </StatusNote>
             </header>
 
@@ -176,9 +176,9 @@ export default function CanvasQuickNavPage() {
                     <section id="variants" className="cs-section">
                         <h2 className="cs-h2">Variants</h2>
                         <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80">
-                           <li>Topic rail — topics 1–10 with active state and prev/next</li>
-                           <li>Compact quick nav — home, topics, assignments, extra resources</li>
-                           <li>Instances view — repeated bars across pages to confirm consistency</li>
+                           <li>Topic rail, topics 1–10 with active state and prev/next</li>
+                           <li>Compact quick nav, home, topics, assignments, extra resources</li>
+                           <li>Instances view, repeated bars across pages to confirm consistency</li>
                         </ul>
                     </section>
                      <section id="accessibility" className="cs-section">
@@ -265,7 +265,7 @@ export default function CanvasQuickNavPage() {
                     <CardContent className="space-y-4 text-sm">
                         <div>
                             <h3 className="font-semibold mb-1">Context</h3>
-                            <p className="text-muted-foreground">Learning Enhancement & Innovation — University of Adelaide</p>
+                            <p className="text-muted-foreground">Learning Enhancement & Innovation, University of Adelaide</p>
                         </div>
                         <Separator />
                          <div>
