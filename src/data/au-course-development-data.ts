@@ -34,21 +34,21 @@ export const ATTAINMENT_PRINCIPLES: AttainmentPrinciple[] = [
     description:
       'Designing modular content structures in Canvas that support stackable credentials, micro-credentials, and varied student entry points.',
     example:
-      'For Bioinformatics: Sequencing Technologies I worked with the LMS Support team to build a differentiated content pathway using Canvas Learning Mastery — a first for the team. Students at different starting points accessed different resources based on quiz performance, with module prerequisites preventing out-of-sequence progression.',
+      'For Bioinformatics: Sequencing Technologies I worked with the LMS Support team to build a differentiated content pathway using Canvas Learning Mastery, a first for the team. Students at different starting points accessed different resources based on quiz performance, with module prerequisites preventing out-of-sequence progression.',
   },
   {
     title: 'Digital Richness',
     description:
       'Creating interactive, media-rich learning experiences through H5P activities, video, audio, and custom Canvas page design.',
     example:
-      'H5P was the main tool across most courses — quizzes, branching scenarios, drag-and-drop, and flashcards. For Applied AI & Machine Learning I embedded NotebookLM audio summaries into the course structure. Custom summary boxes and styled lesson pages were co-developed with the Media team across the AI & Computing cluster.',
+      'H5P was the main tool across most courses, quizzes, branching scenarios, drag-and-drop, and flashcards. For Applied AI & Machine Learning I embedded NotebookLM audio summaries into the course structure. Custom summary boxes and styled lesson pages were co-developed with the Media team across the AI & Computing cluster.',
   },
   {
     title: 'Work-Integrated Learning (WIL)',
     description:
       'Supporting authentic assessment design that connects coursework to professional practice, industry contexts, and real-world application.',
     example:
-      'Assessment design across Thinking By Design, Geochemistry 2, and the security courses focused on authentic professional tasks — from enterprise security scenario analysis to field report preparation. I helped ACDs move from generic task descriptions to discipline-specific, professionally-grounded assessment instructions.',
+      'Assessment design across Thinking By Design, Geochemistry 2, and the security courses focused on authentic professional tasks, from enterprise security scenario analysis to field report preparation. I helped ACDs move from generic task descriptions to discipline-specific, professionally-grounded assessment instructions.',
   },
   {
     title: 'AI Literacy',
@@ -62,7 +62,7 @@ export const ATTAINMENT_PRINCIPLES: AttainmentPrinciple[] = [
     description:
       'Contributing to the Adelaide Graduate Attribute framework by helping course developers align learning outcomes to graduate capabilities through constructive alignment.',
     example:
-      'Across most courses, the Course Details Form review was where graduate attribute alignment happened. I helped ACDs map CLOs to Adelaide Graduate Attributes — turning broad aspirational outcomes into measurable, assessable statements. The most productive conversations were often when an ACD realised their assessment didn\'t actually measure what their CLO claimed.',
+      'Across most courses, the Course Details Form review was where graduate attribute alignment happened. I helped ACDs map CLOs to Adelaide Graduate Attributes, turning broad aspirational outcomes into measurable, assessable statements. The most productive conversations were often when an ACD realised their assessment didn\'t actually measure what their CLO claimed.',
   },
 ]
 
@@ -75,37 +75,37 @@ export const ENVIRONMENT_PRINCIPLES: EnvironmentPrinciple[] = [
   {
     label: 'Students as active agents in their own learning',
     example:
-      'H5P branching scenarios — like the Cyber Threat Intelligence activity for Security Principles — gave students meaningful decisions with consequences, not just passive quiz questions. The Bioinformatics differentiated pathway let students determine their own route through content based on what they already knew.',
+      'H5P branching scenarios, like the Cyber Threat Intelligence activity for Security Principles, gave students meaningful decisions with consequences, not just passive quiz questions. The Bioinformatics differentiated pathway let students determine their own route through content based on what they already knew.',
   },
   {
     label: 'Learning is social and collaborative',
     example:
-      'Discussion forums and peer-review tasks were built with clear scaffolding — rubrics that rewarded thoughtful engagement rather than participation counts. For IHR I helped build a Google Forms topic allocation system so students could coordinate their own group work with less friction.',
+      'Discussion forums and peer-review tasks were built with clear scaffolding, rubrics that rewarded thoughtful engagement rather than participation counts. For IHR I helped build a Google Forms topic allocation system so students could coordinate their own group work with less friction.',
   },
   {
     label: 'Learning environments are inclusive and accessible',
     example:
-      'I aimed to apply AU\'s accessibility guidelines as consistently as possible — heading hierarchy, contrast, alt text, and keyboard-accessible H5P configurations — while recognising that accessibility is an ongoing practice rather than a one-time checklist. APA 7 referencing was applied across courses where I had the opportunity, and custom Canvas components were checked against the AU style guide.',
+      'I aimed to apply AU\'s accessibility guidelines as consistently as possible: heading hierarchy, contrast, alt text, and keyboard-accessible H5P configurations: while recognising that accessibility is an ongoing practice rather than a one-time checklist. APA 7 referencing was applied across courses where I had the opportunity, and custom Canvas components were checked against the AU style guide.',
   },
   {
     label: 'Content is contextualised and authentic',
     example:
-      'The most engaging pages connected content directly to students\' future practice — Geochemistry fieldwork contexts, enterprise security real-world scenarios, and AI applications in the student\'s own discipline. Generic content was the hardest to make stick; contextualised content wrote itself.',
+      'The most engaging pages connected content directly to students\' future practice, Geochemistry fieldwork contexts, enterprise security real-world scenarios, and AI applications in the student\'s own discipline. Generic content was the hardest to make stick; contextualised content wrote itself.',
   },
   {
     label: 'Assessment is meaningful and aligned',
     example:
-      'CDF reviews were fundamentally about alignment: every assessment was traceable to a CLO, and every CLO was assessable. When the chain broke — "analyse" in a CLO but only "describe" in the assessment — we fixed it before building, not after.',
+      'CDF reviews were fundamentally about alignment: every assessment was traceable to a CLO, and every CLO was assessable. When the chain broke, "analyse" in a CLO but only "describe" in the assessment. We fixed it before building, not after.',
   },
   {
     label: 'Feedback is timely, specific, and forward-looking',
     example:
-      'Rubric criteria were drafted to be genuinely formative — not just "good analysis" but "clearly identifies the mechanism and cites supporting evidence; next step is to connect this to the broader literature." Vague criteria were replaced with actionable descriptors at each grade band.',
+      'Rubric criteria were drafted to be genuinely formative, not just "good analysis" but "clearly identifies the mechanism and cites supporting evidence; next step is to connect this to the broader literature." Vague criteria were replaced with actionable descriptors at each grade band.',
   },
   {
     label: 'Technology enhances rather than replaces human connection',
     example:
-      'The principle I returned to most often. H5P and NotebookLM audio were chosen to free up synchronous time for deeper discussion, not as substitutes for academic presence. When a simpler tool served the learning need better, that\'s what we used — as the VibeCheck / Miro exploration showed.',
+      'The principle I returned to most often. H5P and NotebookLM audio were chosen to free up synchronous time for deeper discussion, not as substitutes for academic presence. When a simpler tool served the learning need better, that\'s what we used, as the VibeCheck / Miro exploration showed.',
   },
 ]
 
@@ -116,7 +116,7 @@ export type Discipline =
   | 'Humanities, Law & Business'
 
 // ---------------------------------------------------------------------------
-// Contribution types — discrete pieces of work documented within a course modal
+// Contribution types, discrete pieces of work documented within a course modal
 // ---------------------------------------------------------------------------
 
 export type ContributionType =
@@ -173,7 +173,7 @@ export interface AssessmentItem {
 
 export interface AssessmentInfo {
   items: AssessmentItem[]
-  gradingNote?: string  // e.g. 'Non-Graded Pass (NGP) — all items return pass or fail only'
+  gradingNote?: string  // e.g. 'Non-Graded Pass (NGP): all items return pass or fail only'
   notes?: string[]      // key characteristics as bullet points
 }
 
@@ -195,7 +195,7 @@ export interface CourseEntry {
   contributions?: CourseContribution[]
 }
 
-// Base URL helper — keeps line lengths manageable
+// Base URL helper, keeps line lengths manageable
 const UNS = (id: string) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=800&q=80`
 
@@ -212,11 +212,11 @@ export const COURSES: CourseEntry[] = [
       {
         title: 'Curriculum Lab',
         type: 'Tool',
-        summary: 'Real-time classroom facilitation tool for the Week 3 Discussion Task — assigns questions to tables, syncs live, generates QR codes.',
+        summary: 'Real-time classroom facilitation tool for the Week 3 Discussion Task, assigns questions to tables, syncs live, generates QR codes.',
         overview:
-          'Responsible AI: Bridging Ethics, Education and Industry is Adelaide University\'s AI Common Core — a shared unit taken by students across all disciplines. One of the ACDs, Walter, flagged a UX friction point in the Week 3 Discussion Task: tutors running large interactive workshops had no reliable way to coordinate structured group discussions across numbered tables without shouting across the room or printing handouts. I built a lightweight real-time facilitation tool to solve it.',
+          'Responsible AI: Bridging Ethics, Education and Industry is Adelaide University\'s AI Common Core, a shared unit taken by students across all disciplines. One of the ACDs, Walter, flagged a UX friction point in the Week 3 Discussion Task: tutors running large interactive workshops had no reliable way to coordinate structured group discussions across numbered tables without shouting across the room or printing handouts. I built a lightweight real-time facilitation tool to solve it.',
         problem:
-          'Tutors running large AI Common Core workshops needed to assign discussion questions to individual tables, push updates in real-time, and guide students through a structured framework — without relying on printing or verbal instruction across a large room. The solution needed to be lightweight enough for a single session yet flexible enough to reuse across different courses.',
+          'Tutors running large AI Common Core workshops needed to assign discussion questions to individual tables, push updates in real-time, and guide students through a structured framework, without relying on printing or verbal instruction across a large room. The solution needed to be lightweight enough for a single session yet flexible enough to reuse across different courses.',
         solution: {
           intro: 'Curriculum Lab is a lightweight web app with two interfaces:',
           interfaces: [
@@ -234,16 +234,16 @@ export const COURSES: CourseEntry[] = [
           { title: 'Real-time sync',                 desc: 'Assignments update instantly across all connected student devices via websocket subscriptions.' },
           { title: 'QR code generation',              desc: 'Tutors can display or print QR codes linking directly to each table\'s view.' },
           { title: 'Structured discussion framework',  desc: 'Four-step guided scaffold: Individual Reflection → Group Share → Find the Tension → Agree on Justification.' },
-          { title: 'Thematic imagery',                desc: 'Each question has a contextual background image at 10% opacity — engaging without competing with question text.' },
+          { title: 'Thematic imagery',                desc: 'Each question has a contextual background image at 10% opacity: engaging without competing with question text.' },
           { title: 'AU branding',                     desc: 'Full Adelaide University colour palette: Dark Blue #140F50, NT Purple #836BFF, Bright Blue #1448FF, South East Limestone #F8EFE0.' },
-          { title: 'Course-agnostic',                 desc: 'Questions, discussion steps, and table counts are all configurable — straightforward to adapt for any course or institution.' },
+          { title: 'Course-agnostic',                 desc: 'Questions, discussion steps, and table counts are all configurable: straightforward to adapt for any course or institution.' },
         ],
         techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'QRCode.react', 'Lovable'],
         screenshots: [
           {
             src: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80',
             alt: 'Students engaged in a large workshop discussion',
-            caption: 'AI Common Core Workshop — Week 3 Discussion Task',
+            caption: 'AI Common Core Workshop, Week 3 Discussion Task',
             objectFit: 'cover',
           },
           {
@@ -259,7 +259,7 @@ export const COURSES: CourseEntry[] = [
           },
         ],
         designDecisions: [
-          'Minimal student interface — just table number entry — to reduce friction in a live workshop setting.',
+          'Minimal student interface, just table number entry, to reduce friction in a live workshop setting.',
           'Background images kept at 10% opacity after testing showed higher values competed with question text.',
           'Discussion steps use a numbered timeline layout to create a sense of progression through the activity.',
           'Question content and discussion structure are centralised in a single store file, making it trivial to swap in a different course\'s content without touching UI code.',
@@ -283,9 +283,9 @@ export const COURSES: CourseEntry[] = [
         { name: 'Portfolio Checkpoint 3', weighting: '0%',   format: 'Pass/Fail', dueWeek: 'Week 7'  },
         { name: 'Portfolio (Final)',       weighting: '100%', format: 'Pass/Fail', dueWeek: 'Week 12' },
       ],
-      gradingNote: 'Non-Graded Pass (NGP) — all assessments return pass or fail only.',
+      gradingNote: 'Non-Graded Pass (NGP): all assessments return pass or fail only.',
       notes: [
-        'Final Portfolio is a competency hurdle — a pass is required to pass the course.',
+        'Final Portfolio is a competency hurdle, a pass is required to pass the course.',
         'All assessments are AI-assisted completion with human evaluation, designed to develop Generative AI Literacy.',
         'Checkpoints 1–3 are individual; the final Portfolio involves group work with individual grading.',
       ],
@@ -318,7 +318,7 @@ export const COURSES: CourseEntry[] = [
       'Duplicated course and imported content',
     ],
     notes:
-      'The Learning Mastery differentiated content setup was a first for the team — a technical and pedagogical challenge requiring close collaboration with LMS Support.',
+      'The Learning Mastery differentiated content setup was a first for the team, a technical and pedagogical challenge requiring close collaboration with LMS Support.',
   },
   {
     name: 'Security Principles',
@@ -348,7 +348,7 @@ export const COURSES: CourseEntry[] = [
     coverImage: UNS('1558494949-ef010cbdcc31'), // server room
     activities: [
       'Reworked H5P animation in Chapter 1 based on Media team feedback',
-      'Requested Media team H5P uplift for Chapter 3 — Endpoint Security Strategies and Architectures',
+      'Requested Media team H5P uplift for Chapter 3, Endpoint Security Strategies and Architectures',
     ],
   },
   {
@@ -387,7 +387,7 @@ export const COURSES: CourseEntry[] = [
       'Scoped out and contributed to the AHAH Aboriginal Knowledges project',
     ],
     notes:
-      'A broad scope of work — one of the more intensive courses I supported, spanning design, media, and an Indigenous knowledges initiative.',
+      'A broad scope of work, one of the more intensive courses I supported, spanning design, media, and an Indigenous knowledges initiative.',
   },
   {
     name: 'Geochemistry 2',
@@ -437,7 +437,7 @@ export const COURSES: CourseEntry[] = [
       'Coordinated with DED Zofia on H5P uplifts',
     ],
     notes:
-      'A highly collaborative project — spanning custom tooling, documentation systems, visual design, and media coordination.',
+      'A highly collaborative project, spanning custom tooling, documentation systems, visual design, and media coordination.',
   },
 
   // ── Humanities, Law & Business ───────────────────────────────────────────
@@ -515,6 +515,7 @@ export const TOC_ITEMS = [
   { href: '#attainment',   label: 'Attainment Model' },
   { href: '#deliverables', label: 'Key Deliverables' },
   { href: '#courses',      label: 'Courses' },
+  { href: '#interactives', label: 'Interactives' },
   { href: '#principles',   label: 'Learning Principles' },
   { href: '#reflections',  label: 'Reflections' },
 ]
