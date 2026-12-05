@@ -276,7 +276,11 @@ export default function AuCourseDevelopmentPage() {
               Two learning tools for Responsible AI: Bridging Ethics, Education and Industry, the AI common core
               course, started as prototypes I built in Lovable, then handed to the media team with a scoping
               document and a plain-language brief. Media Production rebuilt both and they are live in the course.
-              Each has its own case study.
+              Each has its own case study, and the course has a{' '}
+              <Link href="/projects/responsible-ai-common-core" className="underline underline-offset-4 hover:text-accent">
+                short project entry
+              </Link>{' '}
+              of its own.
             </p>
             <ul className="grid sm:grid-cols-2 gap-4 list-none pl-0">
               {[

@@ -227,6 +227,31 @@
     "methods": ["AI-assisted build", "Prototyping", "Facilitation"]
   },
   {
+    "slug": "responsible-ai-common-core",
+    "title": "Responsible AI common core: learning design and three interactive prototypes",
+    "category": "Learning Design",
+    "summary": "Learning design for Adelaide University's university-wide AI literacy course, Responsible AI: Bridging Ethics, Education and Industry, with 400+ enrolments. Three interactive prototypes built with AI tools, two rebuilt for production by the media team.",
+    "tags": ["Learning design", "AI literacy", "Lovable", "AI-assisted prototyping", "Canvas LMS", "Higher education"],
+    "coverImage": "/images/responsible-ai-common-core/cover.svg",
+    "gallery": [],
+    "overview": "Responsible AI: Bridging Ethics, Education and Industry is the AI common core at Adelaide University, a shared course taken by students across every discipline. I worked on it as a learning designer and built three interactive tools for it: the Big List of Tools, the AI and Society Explorer and Curriculum Lab.",
+    "problem": "A cohort spanning all disciplines needs learning activities that work for anyone, and some of those activities needed more than a Canvas page could offer.",
+    "process": "Scope each activity with the academic lead, build a working prototype in Lovable, test it in use, document it and hand it to the media team to rebuild for production.",
+    "outcomes": "Two of the three prototypes were rebuilt by Media Production and are embedded in the Canvas course. Curriculum Lab supports the Week 3 discussion task in large workshops.",
+    "role": "Learning designer; product owner and builder of three interactive prototypes",
+    "year": 2026,
+    "duration": "",
+    "team": "Academic team, Learning Enhancement and Innovation, Media Production",
+    "tools": ["Canvas LMS", "Lovable", "React", "TypeScript", "Supabase"],
+    "status": "published",
+    "featured": false,
+    "links": {
+      "page": "/projects/responsible-ai-common-core"
+    },
+    "platform": "Canvas LMS",
+    "methods": ["Learning design", "AI-assisted prototyping", "Handover documentation"]
+  },
+  {
     "slug": "big-list-of-tools",
     "title": "The Big List of Tools: an AI tools explorer for students",
     "category": "User Experience",

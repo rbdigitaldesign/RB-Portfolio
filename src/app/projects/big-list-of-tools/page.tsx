@@ -46,7 +46,7 @@ export default function BigListOfToolsPage() {
     <CaseStudyLayout>
       <CaseStudyHeader slug="big-list-of-tools" />
       <ProjectNavigation
-        prevProject={{ slug: 'rps-pod-battle' }}
+        prevProject={{ slug: 'responsible-ai-common-core' }}
         nextProject={{ slug: 'ai-society-explorer' }}
       />
 

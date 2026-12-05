@@ -128,7 +128,7 @@ export default function RpsPodBattlePage() {
       <CaseStudyHeader slug="rps-pod-battle" />
        <ProjectNavigation 
             prevProject={{slug: 'flock-hackathon'}}
-            nextProject={{slug: 'big-list-of-tools'}}
+            nextProject={{slug: 'responsible-ai-common-core'}}
         />
        <header className="mb-12">
         <div className="relative w-full aspect-video rounded-lg overflow-hidden shadow-strong mb-8">
