@@ -44,7 +44,7 @@ export default function AuCourseDevelopmentPage() {
             <h2 className="cs-h2">Course Development at Adelaide University</h2>
             <p className="cs-body mb-4">
               Adelaide University launched a new curriculum in 2024, built from the ground up to reflect the
-              Adelaide Attainment Model — a vision for graduates who are digitally capable,
+              Adelaide Attainment Model, a vision for graduates who are digitally capable,
               sustainability-minded, and equipped for work-integrated learning. Part 3 of this project is
               where that vision became reality: the active design and build of over 200 courses across
               disciplines.
@@ -52,7 +52,7 @@ export default function AuCourseDevelopmentPage() {
             <p className="cs-body mb-4">
               As a Learning Designer embedded in the Teaching &amp; Learning Innovation team, my role was to
               support Academic Course Developers (ACDs) through structured 10-week build cycles. Across 2025,
-              I worked on <strong>53 courses</strong> — advising on pedagogy, building in Canvas, creating
+              I worked on <strong>53 courses</strong>: advising on pedagogy, building in Canvas, creating
               H5P activities, coordinating with media teams, and helping ACDs translate their expertise into
               student-ready learning experiences.
             </p>
@@ -82,8 +82,8 @@ export default function AuCourseDevelopmentPage() {
             <h2 className="cs-h2">My Role as Learning Designer</h2>
             <p className="cs-body mb-4">
               Each Learning Designer was allocated a portfolio of courses per development cycle. For most
-              courses this meant a <strong>standard allocation of 15 hours</strong>; at-elbow courses —
-              where the ACD needed more intensive support — received <strong>20+ hours</strong> of LD time.
+              courses this meant a <strong>standard allocation of 15 hours</strong>; at-elbow courses, 
+              where the ACD needed more intensive support, received <strong>20+ hours</strong> of LD time.
               My primary contact window with ACDs was <strong>Weeks 4–8</strong> of each cycle, though I
               was often involved earlier for kick-off preparation and later for QA and handover.
             </p>
@@ -101,7 +101,7 @@ export default function AuCourseDevelopmentPage() {
             <div className="cs-callout">
               The rhythm of the role took time to internalise. In a typical week I might be reviewing CLO
               alignment for a week-1 kick-off course, building H5P activities for a week-7 course, and
-              completing handover documentation for a week-10 course — all concurrently. Getting comfortable
+              completing handover documentation for a week-10 course, all concurrently. Getting comfortable
               with that juggle, and knowing which conversations could wait versus which needed immediate
               attention, was the core professional challenge.
             </div>
@@ -133,7 +133,7 @@ export default function AuCourseDevelopmentPage() {
             </div>
 
             {/* Cycle dates table */}
-            <h3 className="cs-h3">Cycle Schedule — 2025</h3>
+            <h3 className="cs-h3">Cycle Schedule: 2025</h3>
             <div className="overflow-x-auto rounded-lg border mb-6">
               <table className="w-full text-sm">
                 <thead>
@@ -162,7 +162,7 @@ export default function AuCourseDevelopmentPage() {
             <div className="cs-callout">
               The most striking thing about the cycle schedule was how quickly Cycle 6 became Cycle 14. By the
               time a course reached its Final milestone, three newer cohorts had already kicked off. I kept a
-              personal tracker alongside Monday.com to visualise the full landscape — where each course sat,
+              personal tracker alongside Monday.com to visualise the full landscape, where each course sat,
               what was due, and where I had headspace to go deep versus where I needed to be efficient.
             </div>
           </section>
@@ -173,7 +173,7 @@ export default function AuCourseDevelopmentPage() {
             <p className="cs-body mb-6">
               The Adelaide Attainment Model is the pedagogical backbone of AU&apos;s new curriculum. Every
               course was expected to demonstrate alignment to its six principles. As an LD, I helped ACDs
-              interpret and apply these principles practically — in assessment design, content structure, and
+              interpret and apply these principles practically. In assessment design, content structure, and
               the choice of learning activities.
             </p>
             <div className="space-y-4">
@@ -196,7 +196,7 @@ export default function AuCourseDevelopmentPage() {
             <h2 className="cs-h2">Supporting Course Developers: Key Deliverables</h2>
             <p className="cs-body mb-6">
               The development cycle was structured around four key deliverables. My role as LD was to support
-              ACDs in meeting each one — not to build the course for them, but to provide the scaffolding,
+              ACDs in meeting each one, not to build the course for them, but to provide the scaffolding,
               expertise, and hands-on assistance they needed to do it well.
             </p>
 
@@ -210,7 +210,7 @@ export default function AuCourseDevelopmentPage() {
             <p className="cs-body mb-2">
               By the final week, the checklist was extensive: published modules, live assessments, embedded
               Panopto videos, accessible H5P, QA sign-off, and a completed handover tool. The courses I&apos;m
-              proudest of are the ones where the ACD reached Week 10 feeling confident — where support had
+              proudest of are the ones where the ACD reached Week 10 feeling confident, where support had
               been scaffolded rather than substituted.
             </p>
 
@@ -218,13 +218,13 @@ export default function AuCourseDevelopmentPage() {
             <p className="cs-body mb-4">
               The Course Details Form was a foundational document mapping Course Learning Outcomes (CLOs) to
               assessments, rubrics, and learning activities. I worked with ACDs to complete or review their
-              CDFs — ensuring CLOs were measurable, assessments were appropriately weighted, and content was
+              CDFs, ensuring CLOs were measurable, assessments were appropriately weighted, and content was
               genuinely aligned to what was being assessed.
             </p>
             <p className="cs-body mb-2">
               The CDF review was often where the real pedagogical conversation happened. Many academics who
               had been teaching face-to-face for years had tacit knowledge they&apos;d never articulated as
-              learning outcomes. The CDF forced that articulation — which was sometimes uncomfortable but
+              learning outcomes. The CDF forced that articulation, which was sometimes uncomfortable but
               always valuable. The most productive conversations happened when an ACD realised their assessment
               didn&apos;t actually measure what their CLO claimed.
             </p>
@@ -240,18 +240,18 @@ export default function AuCourseDevelopmentPage() {
               The build phase was where the abstract became concrete. A lesson page in Bioinformatics looked
               completely different from one in Administrative Law. Adapting to different disciplinary
               conventions while maintaining AU&apos;s visual and structural standards was a constant creative
-              challenge — and the part of the role I found most satisfying.
+              challenge, and the part of the role I found most satisfying.
             </p>
 
             <h3 className="cs-h3 mt-8">4. Course Readiness &amp; Handover Tool</h3>
             <p className="cs-body mb-4">
               Before a course could be marked complete, it needed to pass through the Course Readiness &amp;
-              Handover Tool — a structured checklist ensuring all components were in place for a smooth
+              Handover Tool, a structured checklist ensuring all components were in place for a smooth
               transition to delivery.
             </p>
             <p className="cs-body mb-2">
               A good handover was one where the ACD could describe their course confidently to a student. The
-              Handover Tool gave us a shared language for &quot;done&quot; — but the real test was whether the
+              Handover Tool gave us a shared language for &quot;done&quot;, but the real test was whether the
               course could stand alone. My role in the final handover was to push back gently where items were
               marked complete but weren&apos;t quite there yet, and to help ACDs close those gaps so we could
               sign off with genuine confidence.
@@ -263,10 +263,46 @@ export default function AuCourseDevelopmentPage() {
             <h2 className="cs-h2">Courses I Worked On</h2>
             <div className="cs-callout mb-8">
               Across 2025, I worked on <strong>53 courses</strong> spanning disciplines from AI and computing
-              to climate science, law, and the arts. Below are 18 courses I was most closely involved in —
+              to climate science, law, and the arts. Below are 18 courses I was most closely involved in, 
               click any tile to see key activities, CLOs, and assessments.
             </div>
             <AuCourseGrid />
+          </section>
+
+          {/* INTERACTIVES */}
+          <section id="interactives" className="cs-section">
+            <h2 className="cs-h2">Interactives built for the AI common core course</h2>
+            <p className="cs-body mb-6">
+              Two learning tools for Responsible AI: Bridging Ethics, Education and Industry, the AI common core
+              course, started as prototypes I built in Lovable, then handed to the media team with a scoping
+              document and a plain-language brief. Media Production rebuilt both and they are live in the course.
+              Each has its own case study.
+            </p>
+            <ul className="grid sm:grid-cols-2 gap-4 list-none pl-0">
+              {[
+                {
+                  href: '/projects/big-list-of-tools',
+                  title: 'The Big List of Tools',
+                  text: 'An explorer that helps students see how AI tools support their study and daily life. Rebuilt by Media Production and embedded in the course.',
+                },
+                {
+                  href: '/projects/ai-society-explorer',
+                  title: 'AI and Society Explorer',
+                  text: 'A four-step workshop preparation tool: choose a theme, explore the good, bad and ugly of AI in that area, save three cards, reflect and export.',
+                },
+              ].map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="block h-full rounded-xl border border-border p-5 hover:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    <span className="font-headline font-semibold block mb-1">{item.title}</span>
+                    <span className="text-sm text-muted-foreground">{item.text}</span>
+                    <span className="mt-3 block text-sm font-semibold text-accent">Read the case study</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </section>
 
           {/* PRINCIPLES */}
@@ -275,7 +311,7 @@ export default function AuCourseDevelopmentPage() {
             <p className="cs-body mb-6">
               Alongside the Attainment Model, AU&apos;s seven Learning Environment Principles guided how
               courses were designed and built. These principles informed the everyday decisions I made as an
-              LD — from how a lesson page was structured to how feedback was framed in an assessment rubric.
+              LD, from how a lesson page was structured to how feedback was framed in an assessment rubric.
             </p>
             <div className="space-y-6">
               {ENVIRONMENT_PRINCIPLES.map(({ label, example }, index) => (
@@ -315,23 +351,23 @@ export default function AuCourseDevelopmentPage() {
               The hardest part was the scope variation. A &quot;standard 15-hour course&quot; could range
               from a well-prepared ACD who just needed a Canvas build, to an academic who needed help
               conceptualising their course from scratch. The hours were fixed; the ambiguity wasn&apos;t.
-              Learning to scope honestly with ACDs early — and to be clear about what 15 hours could and
-              couldn&apos;t achieve — was essential.
+              Learning to scope honestly with ACDs early, and to be clear about what 15 hours could and
+              couldn&apos;t achieve, was essential.
             </p>
             <p className="cs-body mb-4">
-              The process was fundamentally academic-led — and the level of engagement varied enormously.
+              The process was fundamentally academic-led, and the level of engagement varied enormously.
               Some course developers arrived prepared and eager to collaborate; others were navigating
               significant competing pressures. Full teaching loads, active research commitments, unfamiliarity
               with online pedagogy, anxiety about committing to a public platform, and simple overcommitment
               all affected the pace and depth of collaboration available in any given cycle. There&apos;s no
-              clean solution to this — it&apos;s structural. But it meant that the same 15-hour allocation
+              clean solution to this. It&apos;s structural. But it meant that the same 15-hour allocation
               could produce very different outcomes depending on the working relationship, and building trust
               quickly became as important as any technical skill.
             </p>
             <p className="cs-body mb-4">
               Not having a complete set of tools and scaffolding resources made some engagements harder than
-              they needed to be. When an ACD was starting from a blank page — no existing course materials,
-              no content brief, no prior online equivalent — significant time went into helping them draft and
+              they needed to be. When an ACD was starting from a blank page. No existing course materials,
+              no content brief, no prior online equivalent, significant time went into helping them draft and
               structure content before any Canvas build could begin. Without a shared exemplar library,
               templated H5P structures tailored to different disciplines, or a bank of reusable course
               components, that scaffolding sometimes absorbed a disproportionate share of the allocation.
@@ -349,7 +385,7 @@ export default function AuCourseDevelopmentPage() {
               I&apos;d invest more time in the kick-off conversation. The courses that ran smoothest were
               the ones where I spent an extra 30–45 minutes in Week 1 establishing shared expectations:
               what the ACD wanted, what the course needed, and where the 15 hours would be best spent.
-              When that conversation was rushed or skipped, the misalignment showed up later — often at
+              When that conversation was rushed or skipped, the misalignment showed up later, often at
               the worst possible moment.
             </p>
             <p className="cs-body">
@@ -364,7 +400,7 @@ export default function AuCourseDevelopmentPage() {
 
         {/* ── Sidebar ─────────────────────────────────────────────────── */}
         <aside className="mt-12 lg:mt-0">
-          {/* TOC gets its own sticky wrapper — keeps it isolated from the
+          {/* TOC gets its own sticky wrapper, keeps it isolated from the
               info cards so the inner sticky nav inside CaseStudyTOC never
               overlaps the cards below it */}
           <div className="sticky top-24 mb-6">

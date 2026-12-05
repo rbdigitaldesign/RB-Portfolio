@@ -24,8 +24,8 @@ export async function joinWaitlist(formData: FormData) {
 
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
-    // Graceful fallback — log and return success so UX isn't broken during dev
-    console.warn('RESEND_API_KEY not set — waitlist entry not recorded:', { name, email });
+    // Graceful fallback, log and return success so UX isn't broken during dev
+    console.warn('RESEND_API_KEY not set, waitlist entry not recorded:', { name, email });
     return { success: true };
   }
 

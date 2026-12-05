@@ -9,7 +9,7 @@ import { ThemeProvider } from '@/components/theme-provider';
 import { cn } from '@/lib/utils';
 import { Analytics } from '@vercel/analytics/react';
 
-// Local fallback fonts — used as CSS variable base during build.
+// Local fallback fonts, used as CSS variable base during build.
 // Fraunces + Inter are loaded via Google Fonts <link> in <head> and
 // override these via CSS custom properties in globals.css.
 const fontHeadline = localFont({
@@ -31,11 +31,11 @@ const fontBody = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:9002'),
-  title: 'Rich Bartlett — Learning Designer & UX',
+  title: 'Rich Bartlett: Learning Designer & UX',
   description:
     'Portfolio of Rich Bartlett, an LDX Designer based in Australia. Learning Design, UX Research, and educational technology that actually works.',
   // Tab/app icons come from the app/ file convention (favicon.ico, icon0.svg,
-  // icon1.png, apple-icon.png) — Next emits the <link> tags for them.
+  // icon1.png, apple-icon.png): Next emits the <link> tags for them.
   manifest: '/site.webmanifest',
 };
 
@@ -51,7 +51,7 @@ export default function RootLayout({
         <meta name="msapplication-TileColor" content="#1A3C34" />
         <meta name="theme-color" content="#FAFAF8" />
         <meta name="apple-mobile-web-app-title" content="Rich Bartlett" />
-        {/* Fraunces + Inter loaded via Google Fonts — overrides CSS fallback vars */}
+        {/* Fraunces + Inter loaded via Google Fonts, overrides CSS fallback vars */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link

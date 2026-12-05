@@ -164,7 +164,7 @@ export function Header() {
               <LogoMark filterId="rb-logo-tc-mobile" />
               Rich Bartlett
             </Link>
-            {/* Only show close button on mobile — desktop uses the header button */}
+            {/* Only show close button on mobile, desktop uses the header button */}
             <button
               className="md:hidden p-2 -mr-2 text-foreground/60"
               onClick={closeMenu}

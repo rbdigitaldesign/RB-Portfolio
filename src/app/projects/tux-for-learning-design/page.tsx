@@ -62,7 +62,7 @@ export default function TuxForLearningDesignPage() {
     <CaseStudyLayout>
       <CaseStudyHeader slug="tux-for-learning-design" />
         <ProjectNavigation
-            prevProject={{slug: 'rps-pod-battle'}}
+            prevProject={{slug: 'ai-society-explorer'}}
             nextProject={{slug: 'canvas-quick-navigation'}}
         />
        <header className="mb-12">
@@ -86,7 +86,7 @@ export default function TuxForLearningDesignPage() {
              <p className="text-sm text-muted-foreground mt-2">Estimated reading time: {readingTime} minutes</p>
         </div>
          <StatusNote>
-          Phase 1 complete (GitHub Pages prototype). Phase 2 in progress — building out Canvas LMS course (Sep 2025–ongoing).
+          Phase 1 complete (GitHub Pages prototype). Phase 2 in progress, building out Canvas LMS course (Sep 2025–ongoing).
         </StatusNote>
       </header>
       
@@ -126,11 +126,11 @@ export default function TuxForLearningDesignPage() {
                 </ul>
             </section>
             <section id="solution" className="cs-section">
-                <h2 className="cs-h2">The solution — TUX</h2>
+                <h2 className="cs-h2">The solution: TUX</h2>
                 <ol className="list-decimal list-outside space-y-4 pl-5 text-foreground/80">
                    {projectContent.solution.map((item, i) => 
                      <li key={i}>
-                        <strong className="font-semibold text-foreground">{item.title}</strong> — {item.description}
+                        <strong className="font-semibold text-foreground">{item.title}</strong>: {item.description}
                      </li>
                    )}
                 </ol>
@@ -153,15 +153,15 @@ export default function TuxForLearningDesignPage() {
                 </div>
             </section>
             <section id="team" className="cs-section">
-                <h2 className="cs-h2">The team — &ldquo;Cheese Bags&rdquo;</h2>
+                <h2 className="cs-h2">The team: &ldquo;Cheese Bags&rdquo;</h2>
                 <p className="text-foreground/80 mb-4">
-                    Alex dropped a meme in the team chat — a box of &ldquo;Stay Fresh Cheese Bags&rdquo; with the caption &ldquo;Found something new to say when I leave a room.&rdquo; That was it. Nobody planned it, nobody voted on it. It just became the sign-off, the vibe, the whole thing. Practical, a bit absurd, always fresh. Tim, Kelli, Alex and Rich — aka Cheese Bags.
+                    Alex dropped a meme in the team chat, a box of &ldquo;Stay Fresh Cheese Bags&rdquo; with the caption &ldquo;Found something new to say when I leave a room.&rdquo; That was it. Nobody planned it, nobody voted on it. It just became the sign-off, the vibe, the whole thing. Practical, a bit absurd, always fresh. Tim, Kelli, Alex and Rich, aka Cheese Bags.
                 </p>
                 <div className="flex justify-center">
                     <div className="relative w-56 rounded-lg overflow-hidden shadow-medium">
                         <Image
                             src="/cheese-bags.jpg"
-                            alt="Stay Fresh Cheese Bags meme — Found something new to say when I leave a room"
+                            alt="Stay Fresh Cheese Bags meme, Found something new to say when I leave a room"
                             width={224}
                             height={224}
                             className="object-contain"
@@ -314,12 +314,12 @@ export default function TuxForLearningDesignPage() {
             {/* ── PHASE DIVIDER ─────────────────────────────────────── */}
             <div className="mt-16 mb-4 text-center space-y-3">
               <div className="inline-block px-4 py-1 rounded-full border border-border bg-muted text-muted-foreground text-xs font-semibold tracking-widest uppercase">
-                Phase 1 — GitHub Pages Prototype ↑
+                Phase 1, GitHub Pages Prototype ↑
               </div>
             </div>
             <div className="border-y-2 border-accent/30 bg-accent/5 rounded-lg px-6 py-5 text-center mb-4">
               <p className="text-accent font-headline font-bold text-lg tracking-wide uppercase">
-                Phase 2 — Canvas LMS Development (Sep 2025–ongoing)
+                Phase 2, Canvas LMS Development (Sep 2025–ongoing)
               </p>
               <p className="text-sm text-foreground/60 mt-1">
                 The toolkit evolves from a standalone prototype into an integrated institutional learning resource.
@@ -341,13 +341,13 @@ export default function TuxForLearningDesignPage() {
               <ol className="list-decimal list-outside space-y-4 pl-5 text-foreground/80">
                 {canvasContent.fiveSteps.map((item, i) => (
                   <li key={i}>
-                    <strong className="font-semibold text-foreground">{item.step}</strong> — {item.description}
+                    <strong className="font-semibold text-foreground">{item.step}</strong>: {item.description}
                   </li>
                 ))}
               </ol>
               <div className="mt-8">
                 <h3 className="cs-h3">Process planning board</h3>
-                <p className="text-foreground/80 mb-4 text-sm">The Miro board below shows the structural planning work underpinning the five-step flow — including module mapping, content sequencing, and the minimum viable testing pathway.</p>
+                <p className="text-foreground/80 mb-4 text-sm">The Miro board below shows the structural planning work underpinning the five-step flow, including module mapping, content sequencing, and the minimum viable testing pathway.</p>
                 <div className="rounded-lg overflow-hidden shadow-medium border border-border">
                   <iframe
                     width="768"
@@ -433,7 +433,7 @@ export default function TuxForLearningDesignPage() {
                 <Separator />
                 <div>
                     <h3 className="font-semibold mb-1">Role</h3>
-                    <p className="text-muted-foreground">Rich Bartlett — Toolkit Author, Facilitator, UX/LD Integration</p>
+                    <p className="text-muted-foreground">Rich Bartlett, Toolkit Author, Facilitator, UX/LD Integration</p>
                 </div>
                 <Separator />
                 <div>
@@ -448,7 +448,7 @@ export default function TuxForLearningDesignPage() {
                 <Separator />
                  <div>
                     <h3 className="font-semibold mb-1">Timeline</h3>
-                     <p className="text-muted-foreground">Ongoing — Phase 2 active (Sep 2025–present)</p>
+                     <p className="text-muted-foreground">Ongoing, Phase 2 active (Sep 2025–present)</p>
                 </div>
                  <Separator />
                  <div>
@@ -473,7 +473,7 @@ export default function TuxForLearningDesignPage() {
       {/* ── PHASE 2 CANVAS GALLERY ────────────────────────────────── */}
       <section id="canvas-gallery" className="mt-16">
         <div className="border-y border-accent/20 bg-accent/5 rounded-lg px-6 py-4 mb-6 text-center">
-          <h3 className="cs-h2 mb-0">Phase 2 — Canvas & planning screenshots</h3>
+          <h3 className="cs-h2 mb-0">Phase 2: Canvas & planning screenshots</h3>
           <p className="text-sm text-foreground/60 mt-1">Screenshots from the Canvas LMS sandpit and Miro planning boards (Oct 2025)</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">

@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import Image from 'next/image';
 
 /**
- * HeroParallax — wraps the homepage hero section with a parallax background image.
+ * HeroParallax: wraps the homepage hero section with a parallax background image.
  * The image translates at 30% of scroll speed, creating a depth effect.
  * Text content is passed as children and rendered above the background.
  */
@@ -23,7 +23,7 @@ export function HeroParallax({ children }: { children: React.ReactNode }) {
 
   return (
     <section className="relative min-h-[100svh] flex flex-col justify-between overflow-hidden border-b border-white/10">
-      {/* Parallax background layer — scales up slightly so translateY doesn't reveal edges */}
+      {/* Parallax background layer, scales up slightly so translateY doesn't reveal edges */}
       <div
         ref={bgRef}
         className="absolute inset-0 scale-[1.15]"

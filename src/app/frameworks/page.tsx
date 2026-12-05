@@ -24,7 +24,7 @@ export default function FrameworksPage() {
       </p>
       <p className="text-xs text-muted-foreground/60 mb-12 max-w-xl">
         Every framework here is one I&apos;ve genuinely encountered in my work or reading. The card
-        content was written with AI — which has actually been a useful way to deepen my own
+        content was written with AI, which has actually been a useful way to deepen my own
         understanding of each one. I&apos;ve reviewed every card for accuracy and edited where needed.
       </p>
       {frameworks.length === 0 ? (

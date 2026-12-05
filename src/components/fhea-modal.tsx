@@ -39,7 +39,7 @@ export function FheaModal({ animate }: { animate?: boolean }) {
           <div className="relative w-full aspect-[3/4]">
             <Image
               src="/fhea-certificate.png"
-              alt="FHEA Certificate — Richard Bartlett, Fellow of the Higher Education Academy, PR301996, 12/02/2025"
+              alt="FHEA Certificate, Richard Bartlett, Fellow of the Higher Education Academy, PR301996, 12/02/2025"
               fill
               className="object-contain rounded-sm"
               sizes="(max-width: 512px) 100vw, 512px"
@@ -73,7 +73,7 @@ export function FheaModal({ animate }: { animate?: boolean }) {
       >
         <p className="font-headline text-4xl md:text-5xl font-semibold text-accent mb-2 flex items-end gap-[1px] group-hover:opacity-80 transition-opacity">
           {animate ? (
-            /* Letter-by-letter flash — CSS classes injected by CredentialsStrip */
+            /* Letter-by-letter flash, CSS classes injected by CredentialsStrip */
             <>
               <span className="fhea-f inline-block">F</span>
               <span className="fhea-h inline-block">H</span>

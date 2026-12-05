@@ -25,4 +25,6 @@ export const CASE_STUDY_ORDER: CaseStudyMeta[] = [
   { slug: 'ux-group-user-testing',      title: 'UX Group User Testing' },
   { slug: 'flock-hackathon',            title: 'Flock Hackathon' },
   { slug: 'rps-pod-battle',             title: 'RPS Pod Battle' },
+  { slug: 'big-list-of-tools',          title: 'The Big List of Tools' },
+  { slug: 'ai-society-explorer',        title: 'AI and Society Explorer' },
 ]

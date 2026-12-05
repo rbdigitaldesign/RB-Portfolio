@@ -50,7 +50,7 @@ export default function Home() {
               View selected work <ArrowRight size={15} aria-hidden="true" />
             </Link>
             <div className="flex flex-wrap gap-x-5 gap-y-1 text-base font-medium text-white/90" style={{ textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-              <span>15+ years across tech, UX and learning</span>
+              <span>10+ years in tech, 5+ in UX and learning design</span>
               <span className="hidden sm:inline">·</span>
               <a
                 href="https://www.advance-he.ac.uk/fellowship"
@@ -95,7 +95,7 @@ export default function Home() {
               className="group block border-t border-border hover:bg-muted/20 transition-colors"
             >
               <div className="max-w-7xl mx-auto px-6 md:px-16 py-10 md:py-14 grid md:grid-cols-2 gap-8 md:gap-16 items-center">
-                {/* Image — alternates side on desktop */}
+                {/* Image, alternates side on desktop */}
                 <div
                   className={`relative aspect-[16/10] overflow-hidden bg-muted rounded-sm ${
                     i % 2 === 1 ? 'md:order-2' : ''
@@ -194,7 +194,8 @@ export default function Home() {
                 >
                   FHEA
                 </a>
-                ). 15+ years across Australia's tech and education sectors. Currently designing
+                ). 10+ years across Australia's technology and education sectors, the last 5+
+                in learning design and UX. Currently designing
                 engaging online courses at Adelaide University.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-8">

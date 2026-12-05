@@ -17,7 +17,7 @@ import { CaseStudyHeader } from '@/components/case-study-header';
 
 const projectContent = {
   brief: `A fast, tool-rich session for designers and educators showing how everyday UX practices translate directly into online learning design (LX).`,
-  context: `Part of Design For Humans—a local networking group (now disbanded). I co-presented with Tim Klapdor, where we shared our understanding of the parallels between UX design and Learning Design in a University Setting.`,
+  context: `Part of Design For Humans, a local networking group (now disbanded). I co-presented with Tim Klapdor, where we shared our understanding of the parallels between UX design and Learning Design in a University Setting.`,
   sessionOutline: {
     uxTranslations: [
         "Information Architecture → mapping & sequencing content (right info, right time).",
@@ -46,7 +46,7 @@ const projectContent = {
   activity: "Rapid sketch of a lesson using learning patterns: question → acquisition → practice → reflection; map media and feedback.",
   outcome: {
     miss: "Heavy rain + limited promotion = small audience.",
-    lesson: "Treat outreach as a design problem—value proposition, multi-channel promo, reminders, and a remote/recorded fallback.",
+    lesson: "Treat outreach as a design problem, value proposition, multi-channel promo, reminders, and a remote/recorded fallback.",
     wins: "The UX↔LX mapping and pattern library resonated; participants reported immediate applicability."
   },
   credits: "Thanks to Design For Humans for hosting (while it lasted), and Tim Klapdor for co-designing and co-presenting."
@@ -78,7 +78,7 @@ export default function EverydayToolsPage() {
               Everyday tools for the online Learning Designer
             </p>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-              A practical intro talk linking UX methods to online Learning Design (LX). We showed how to map & sequence content, design interactions, use H5P, and apply usability, schema theory and cognitive load. Attendance was low (torrential rain + light promo), which became a key lesson—great content still needs great distribution.
+              A practical intro talk linking UX methods to online Learning Design (LX). We showed how to map & sequence content, design interactions, use H5P, and apply usability, schema theory and cognitive load. Attendance was low (torrential rain + light promo), which became a key lesson, great content still needs great distribution.
             </p>
             <p className="text-sm text-muted-foreground mt-2">Published: 2022-08-23 | Reading time: 3 minutes</p>
         </div>
@@ -175,7 +175,7 @@ export default function EverydayToolsPage() {
                  <div>
                     <h3 className="font-semibold mb-1">Collaborators</h3>
                     <p className="text-muted-foreground">
-                        <a href="https://www.linkedin.com/in/timklapdor/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Tim Klapdor</a> — Co-presenter
+                        <a href="https://www.linkedin.com/in/timklapdor/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Tim Klapdor</a>Co-presenter
                     </p>
                 </div>
                 <Separator />

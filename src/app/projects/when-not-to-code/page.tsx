@@ -87,7 +87,7 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="context" className="cs-section">
-                <h2 className="cs-h2">Context — the prompt and the constraints</h2>
+                <h2 className="cs-h2">Context: the prompt and the constraints</h2>
                 <p className="text-foreground/80">Academics asked for a quick way to sense how a cohort was feeling during workshops. Needs:</p>
                 <ul className="list-disc list-outside space-y-2 pl-5 text-foreground/80 mt-4">
                     <li>Low friction for students;</li>
@@ -99,7 +99,7 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="mentimeter" className="cs-section">
-                <h2 className="cs-h2">Early approach — Mentimeter AI mocks</h2>
+                <h2 className="cs-h2">Early approach: Mentimeter AI mocks</h2>
                 <p className="text-foreground/80">Mentimeter's AI assistant produced a workable flow in minutes. It gave us slider-style prompts and optional reflection text.</p>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-4">
                     <img src="https://i.imgur.com/JuPBs0w.png" alt="Mentimeter mockup 1" className="rounded-md shadow-md" />
@@ -112,7 +112,7 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="firebase" className="cs-section">
-                <h2 className="cs-h2">Bespoke exploration — Firebase Studio "VibeCheck"</h2>
+                <h2 className="cs-h2">Bespoke exploration: Firebase Studio "VibeCheck"</h2>
                 <p className="text-foreground/80">In parallel I built a lightweight prototype to see what extra value a custom tool could offer: circumplex mood input, individual rows, class distribution, AI summary, and QR sharing.</p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
                     <img src="https://i.imgur.com/y6SH5D2.png" alt="VibeCheck first iteration home page" className="rounded-md shadow-md" />
@@ -136,7 +136,7 @@ export default function WhenNotToCodePage() {
             <Separator />
             
             <section id="miro" className="cs-section">
-                <h2 className="cs-h2">The parallel solution — Elysia's Miro board</h2>
+                <h2 className="cs-h2">The parallel solution: Elysia's Miro board</h2>
                 <p className="text-foreground/80">As a first-time Miro user, Elysia created a vibe-check board with draggable circles over gradient heat bars ("big bleh" → "11/10 awake & keen", "strong yikes" → "totally fine"). Students understood it instantly; it embedded into Canvas; QR sharing was trivial.</p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
                     <img src="https://i.imgur.com/aoNlNGl.png" alt="Miro heat maps overview" className="rounded-md shadow-md" />

@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import Image from 'next/image'
-import { Maximize2, Camera, ExternalLink, Github } from 'lucide-react'
+import { Maximize2, ExternalLink, Github } from 'lucide-react'
 import { Dialog, DialogContent } from '@/components/ui/dialog'
 import {
   Accordion,
@@ -23,7 +23,7 @@ import {
 // AU brand colour config per discipline
 // Bright Blue  #1448FF  AI & Computing
 // N.T. Purple  #836BFF  Sciences & Engineering
-// Teal         #0D9488  Health & Life Sciences (complementary — AU palette has no green)
+// Teal         #0D9488  Health & Life Sciences (complementary, AU palette has no green)
 // Dark Blue    #140F50  Humanities, Law & Business (with purple accent)
 // ---------------------------------------------------------------------------
 
@@ -36,7 +36,7 @@ type DiscConfig = {
 }
 
 const DISC_CONFIG: Record<Discipline, DiscConfig> = {
-  // Bright Blue — matches AU brand
+  // Bright Blue, matches AU brand
   'AI & Computing': {
     gradient: 'linear-gradient(135deg, #1448FF 0%, #140F50 100%)',
     overlay:  'bg-[#1448FF]/60',
@@ -44,7 +44,7 @@ const DISC_CONFIG: Record<Discipline, DiscConfig> = {
     badge:    'bg-[#1448FF]/30 text-white backdrop-blur-sm',
     badgeLight: 'bg-[#1448FF]/15 text-[#1448FF] dark:text-blue-300',
   },
-  // North Terrace Purple — matches AU brand
+  // North Terrace Purple, matches AU brand
   'Sciences & Engineering': {
     gradient: 'linear-gradient(135deg, #836BFF 0%, #140F50 100%)',
     overlay:  'bg-[#836BFF]/60',
@@ -52,7 +52,7 @@ const DISC_CONFIG: Record<Discipline, DiscConfig> = {
     badge:    'bg-[#836BFF]/30 text-white backdrop-blur-sm',
     badgeLight: 'bg-[#836BFF]/15 text-[#836BFF] dark:text-violet-300',
   },
-  // Teal — complementary to AU palette (no native green in brand)
+  // Teal, complementary to AU palette (no native green in brand)
   'Health & Life Sciences': {
     gradient: 'linear-gradient(135deg, #0D9488 0%, #140F50 100%)',
     overlay:  'bg-teal-600/60',
@@ -60,7 +60,7 @@ const DISC_CONFIG: Record<Discipline, DiscConfig> = {
     badge:    'bg-teal-700/30 text-white backdrop-blur-sm',
     badgeLight: 'bg-teal-100 text-teal-800 dark:bg-teal-900/30 dark:text-teal-300',
   },
-  // Dark Blue — matches AU brand
+  // Dark Blue, matches AU brand
   'Humanities, Law & Business': {
     gradient: 'linear-gradient(135deg, #836BFF 0%, #140F50 100%)',
     overlay:  'bg-[#140F50]/65',
@@ -87,7 +87,6 @@ const CONTRIBUTION_TYPE_STYLES: Record<ContributionType, string> = {
   'Other':              'bg-muted text-muted-foreground border border-border',
 }
 
-const IMAGE_SLOTS = 4
 
 // ---------------------------------------------------------------------------
 // Tile
@@ -192,7 +191,7 @@ function ContributionDetail({ c }: { c: CourseContribution }) {
               <ul className="space-y-2">
                 {c.solution.interfaces.map((iface) => (
                   <li key={iface.name} className="text-sm text-muted-foreground">
-                    <strong className="text-foreground">{iface.name}</strong> — {iface.desc}
+                    <strong className="text-foreground">{iface.name}</strong>: {iface.desc}
                   </li>
                 ))}
               </ul>
@@ -352,8 +351,11 @@ function CourseModal({
               </span>
             )}
           </div>
-          {course.instructors && (
-            <p className="text-sm text-white/70 mb-1">{course.instructors}</p>
+          {(course.code || course.instructors) && (
+            <p className="text-sm text-white/70 mb-1">
+              {course.code && <span className="font-mono mr-2">{course.code}</span>}
+              {course.instructors}
+            </p>
           )}
           <h2 className="font-headline font-bold text-2xl md:text-3xl text-white leading-snug">
             {course.name}
@@ -362,7 +364,7 @@ function CourseModal({
 
         <div className="p-6 space-y-8">
 
-          {/* Key Activities — shown for standard courses */}
+          {/* Key Activities, shown for standard courses */}
           {course.activities.length > 0 && (
             <section>
               <h3 className="font-headline font-semibold text-lg mb-3">Key Activities</h3>
@@ -380,9 +382,9 @@ function CourseModal({
           )}
 
           {/* CLOs */}
-          <section>
-            <h3 className="font-headline font-semibold text-lg mb-3">Course Learning Outcomes</h3>
-            {course.clos?.length ? (
+          {course.clos && course.clos.length > 0 && (
+            <section>
+              <h3 className="font-headline font-semibold text-lg mb-3">Course Learning Outcomes</h3>
               <ol className="space-y-3">
                 {course.clos.map((clo) => (
                   <li key={clo.code} className="flex gap-3 text-sm">
@@ -391,15 +393,11 @@ function CourseModal({
                   </li>
                 ))}
               </ol>
-            ) : (
-              <div className="rounded-xl border-2 border-dashed border-muted-foreground/25 bg-muted/30 p-8 text-center">
-                <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-2">Coming soon</p>
-                <p className="text-sm text-muted-foreground italic">Course Learning Outcomes (CLOs) will be added here</p>
-              </div>
-            )}
-          </section>
+            </section>
+          )}
 
           {/* Assessments */}
+          {course.assessmentInfo && (
           <section>
             <h3 className="font-headline font-semibold text-lg mb-3">Assessments</h3>
             {course.assessmentInfo ? (
@@ -440,31 +438,8 @@ function CourseModal({
                   </ul>
                 )}
               </>
-            ) : (
-              <div className="rounded-xl border-2 border-dashed border-muted-foreground/25 bg-muted/30 p-8 text-center">
-                <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-2">Coming soon</p>
-                <p className="text-sm text-muted-foreground italic">Assessment details and rubric highlights will be added here</p>
-              </div>
-            )}
+            ) : null}
           </section>
-
-          {/* Screenshots placeholder — only when no contributions */}
-          {!course.contributions?.length && (
-            <section>
-              <h3 className="font-headline font-semibold text-lg mb-3">Screenshots &amp; Media</h3>
-              <div className="grid grid-cols-2 gap-3">
-                {Array.from({ length: IMAGE_SLOTS }).map((_, i) => (
-                  <div
-                    key={i}
-                    className="aspect-video rounded-xl border-2 border-dashed border-muted-foreground/25 bg-muted/30
-                               flex flex-col items-center justify-center gap-2"
-                  >
-                    <Camera className="w-7 h-7 text-muted-foreground/40" />
-                    <p className="text-xs text-muted-foreground italic">Image {i + 1}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
           )}
 
           {/* Contributions accordion */}
